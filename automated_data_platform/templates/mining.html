@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block title %}Data Mining Engine Workbench - DWDM Platform{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12">
+        <h4 class="fw-bold">Automated Data Mining Engines</h4>
+        <p class="text-muted">Launch specialized machine learning algorithms: unsupervised K-Means clustering, supervised Decision Tree & Random Forest classifiers, and Apriori association rule mining.</p>
+    </div>
+</div>
+
+<div class="row g-4">
+    <!-- K-Means Clustering Card -->
+    <div class="col-md-4">
+        <div class="card-custom h-100">
+            <div class="card-header bg-primary text-white">
+                <i class="fa-solid fa-circle-nodes me-2"></i> 1. K-Means Clustering
+            </div>
+            <div class="card-body d-flex flex-column justify-content-between">
+                <div>
+                    <p class="text-muted small">
+                        Partition customers and sales transactions into cohesive clusters based on numerical attributes (e.g. Sales, Profit, Quantity). Includes <strong>Elbow Method</strong> inertia analysis and <strong>Silhouette Score</strong> evaluation.
+                    </p>
+                    <div class="badge bg-primary-subtle text-primary border border-primary mb-3">Unsupervised Learning</div>
+                </div>
+                <a href="{{ url_for('clustering_page') }}" class="btn btn-outline-primary w-100">
+                    <i class="fa-solid fa-arrow-right me-1"></i> Configure & Run K-Means
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Classification Card -->
+    <div class="col-md-4">
+        <div class="card-custom h-100">
+            <div class="card-header bg-success text-white">
+                <i class="fa-solid fa-network-wired me-2"></i> 2. Predictive Classification
+            </div>
+            <div class="card-body d-flex flex-column justify-content-between">
+                <div>
+                    <p class="text-muted small">
+                        Train and contrast <strong>Decision Tree</strong> vs. <strong>Random Forest</strong> models. Evaluates genuine model performance metrics (Accuracy, Weighted Precision, Recall, F1-Score) along with full Confusion Matrices.
+                    </p>
+                    <div class="badge bg-success-subtle text-success border border-success mb-3">Supervised Learning</div>
+                </div>
+                <a href="{{ url_for('classification_page') }}" class="btn btn-outline-success w-100">
+                    <i class="fa-solid fa-arrow-right me-1"></i> Run DT vs. RF Comparison
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Association Rules Card -->
+    <div class="col-md-4">
+        <div class="card-custom h-100">
+            <div class="card-header bg-warning text-dark">
+                <i class="fa-solid fa-link me-2"></i> 3. Association Rules (Apriori)
+            </div>
+            <div class="card-body d-flex flex-column justify-content-between">
+                <div>
+                    <p class="text-muted small">
+                        Discover cross-selling item dependencies and market basket patterns. Generates frequent itemsets and measures <strong>Support, Confidence, and Lift</strong> to extract actionable retail affinities.
+                    </p>
+                    <div class="badge bg-warning-subtle text-warning border border-warning mb-3">Pattern Mining</div>
+                </div>
+                <a href="{{ url_for('association_page') }}" class="btn btn-outline-warning text-dark w-100">
+                    <i class="fa-solid fa-arrow-right me-1"></i> Run Apriori Mining
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

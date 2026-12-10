@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Customer_Segment,Product_ID,Product_Name,Category,Subcategory,Region,State,Quantity,Sales,Profit
+ORD-2024-10001,2024-02-22,CUST-274,Customer 190,Home Office,PROD-OFF-21,Paper Model 7,Office Supplies,Paper,North,Delhi,5,23596.4,2776.71
+ORD-2024-10002,2024-10-14,CUST-151,Customer 184,Home Office,PROD-TEC-99,Phones Model 9,Technology,Phones,North,Delhi,4,17984.24,4361.99
+ORD-2024-10003,2024-03-22,CUST-279,Customer 109,Corporate,PROD-FUR-45,Chairs Model 3,Furniture,Chairs,West,Maharashtra,5,75110.55,6140.64
+ORD-2024-10004,2024-06-25,CUST-255,Customer 68,Consumer,PROD-TEC-68,Laptops Model 9,Technology,Laptops,North,Delhi,2,14367.34,2541.93
+ORD-2024-10005,2024-07-04,CUST-248,Customer 50,Home Office,PROD-TEC-18,Laptops Model 1,Technology,Laptops,North,Delhi,5,76933.2,19002.53
+ORD-2024-10006,2024-07-13,CUST-172,Customer 117,Home Office,PROD-OFF-56,Binders Model 3,Office Supplies,Binders,East,West Bengal,2,31719.1,9958.23
+ORD-2024-10007,2024-02-06,CUST-256,Customer 163,Consumer,PROD-FUR-78,Tables Model 4,Furniture,Tables,South,Karnataka,5,65291.1,17273.27
+ORD-2024-10008,2024-10-12,CUST-157,Customer 176,Corporate,PROD-TEC-17,Laptops Model 4,Technology,Laptops,West,Maharashtra,5,91544.0,23142.32
+ORD-2024-10009,2024-10-17,CUST-325,Customer 184,Corporate,PROD-TEC-37,Laptops Model 8,Technology,Laptops,West,Maharashtra,5,7289.7,2380.43
+ORD-2024-10010,2024-10-14,CUST-238,Customer 68,Home Office,PROD-FUR-84,Bookcases Model 7,Furniture,Bookcases,West,Maharashtra,3,15252.18,2235.81
+ORD-2024-10011,2024-09-09,CUST-124,Customer 194,Consumer,PROD-OFF-24,Art Model 3,Office Supplies,Art,East,West Bengal,4,73804.8,8660.96
+ORD-2024-10012,2024-08-27,CUST-236,Customer 65,Home Office,PROD-OFF-11,Binders Model 2,Office Supplies,Binders,West,Maharashtra,2,14544.0,3503.5
+ORD-2024-10013,2024-01-02,CUST-345,Customer 185,Home Office,PROD-OFF-43,Storage Model 9,Office Supplies,Storage,East,West Bengal,2,11212.76,1375.83
+ORD-2024-10014,2024-04-11,CUST-140,Customer 96,Consumer,PROD-TEC-79,Accessories Model 9,Technology,Accessories,North,Delhi,5,78052.35,16942.74
+ORD-2024-10015,2024-06-06,CUST-162,Customer 15,Consumer,PROD-TEC-82,Accessories Model 2,Technology,Accessories,East,West Bengal,8,4843.6,1602.54
+ORD-2024-10016,2024-03-05,CUST-133,Customer 169,Corporate,PROD-TEC-80,Accessories Model 3,Technology,Accessories,West,Maharashtra,2,36196.44,8101.87
+ORD-2024-10017,2024-12-19,CUST-152,Customer 183,Corporate,PROD-FUR-61,Bookcases Model 6,Furniture,Bookcases,Central,Madhya Pradesh,7,124947.34,41333.41
+ORD-2024-10018,2024-01-11,CUST-251,Customer 142,Consumer,PROD-FUR-85,Bookcases Model 4,Furniture,Bookcases,West,Maharashtra,2,9548.56,928.95
+ORD-2024-10019,2024-06-18,CUST-119,Customer 132,Consumer,PROD-TEC-45,Phones Model 8,Technology,Phones,North,Delhi,4,5920.24,523.83
+ORD-2024-10020,2024-07-27,CUST-149,Customer 25,Consumer,PROD-TEC-94,Accessories Model 7,Technology,Accessories,South,Karnataka,8,37477.6,7784.2
+ORD-2024-10021,2024-11-30,CUST-266,Customer 26,Consumer,PROD-FUR-61,Tables Model 6,Furniture,Tables,West,Maharashtra,8,128120.16,12123.53
+ORD-2024-10022,2024-04-03,CUST-172,Customer 119,Consumer,PROD-TEC-19,Phones Model 8,Technology,Phones,South,Karnataka,4,40148.88,4731.51
+ORD-2024-10023,2024-05-01,CUST-143,Customer 105,Corporate,PROD-OFF-71,Paper Model 4,Office Supplies,Paper,North,Delhi,1,17934.18,5920.42
+ORD-2024-10024,2024-08-20,CUST-174,Customer 109,Home Office,PROD-FUR-81,Chairs Model 8,Furniture,Chairs,South,Karnataka,7,2025.38,375.53
+ORD-2024-10025,2024-10-04,CUST-116,Customer 192,Corporate,PROD-TEC-17,Phones Model 1,Technology,Phones,East,West Bengal,4,71715.8,16952.09
+ORD-2024-10026,2024-04-05,CUST-118,Customer 153,Consumer,PROD-OFF-96,Art Model 4,Office Supplies,Art,Central,Madhya Pradesh,3,3864.15,838.96
+ORD-2024-10027,2024-02-11,CUST-208,Customer 169,Home Office,PROD-FUR-82,Chairs Model 9,Furniture,Chairs,Central,Madhya Pradesh,4,43261.08,3925.09
+ORD-2024-10028,2024-12-09,CUST-266,Customer 77,Corporate,PROD-FUR-50,Tables Model 2,Furniture,Tables,South,Karnataka,6,27636.12,5164.15
+ORD-2024-10029,2024-05-15,CUST-134,Customer 239,Corporate,PROD-TEC-18,Laptops Model 4,Technology,Laptops,Central,Madhya Pradesh,2,3174.02,436.59
+ORD-2024-10030,2024-11-09,CUST-307,Customer 168,Home Office,PROD-FUR-11,Tables Model 9,Furniture,Tables,South,Karnataka,8,123726.8,33400.76
+ORD-2024-10031,2024-10-10,CUST-140,Customer 70,Corporate,PROD-FUR-87,Bookcases Model 4,Furniture,Bookcases,North,Delhi,3,15229.5,4876.83
+ORD-2024-10032,2024-01-27,CUST-124,Customer 163,Corporate,PROD-OFF-45,Storage Model 1,Office Supplies,Storage,South,Karnataka,5,47368.6,7001.21
+ORD-2024-10033,2024-08-06,CUST-244,Customer 3,Consumer,PROD-TEC-19,Laptops Model 3,Technology,Laptops,South,Karnataka,5,15994.35,3187.6
+ORD-2024-10034,2024-07-05,CUST-331,Customer 239,Consumer,PROD-OFF-55,Paper Model 4,Office Supplies,Paper,East,West Bengal,3,24280.83,2216.69
+ORD-2024-10035,2024-07-27,CUST-350,Customer 159,Home Office,PROD-OFF-29,Binders Model 4,Office Supplies,Binders,North,Delhi,6,86922.72,27703.69
+ORD-2024-10036,2024-07-29,CUST-306,Customer 172,Home Office,PROD-TEC-41,Phones Model 5,Technology,Phones,West,Maharashtra,1,3523.33,1161.33
+ORD-2024-10037,2024-04-23,CUST-152,Customer 210,Corporate,PROD-TEC-54,Accessories Model 5,Technology,Accessories,North,Delhi,7,113169.28,35288.47
+ORD-2024-10038,2024-02-05,CUST-348,Customer 198,Corporate,PROD-TEC-54,Phones Model 9,Technology,Phones,North,Delhi,4,30088.0,4670.34
+ORD-2024-10039,2024-05-13,CUST-146,Customer 149,Corporate,PROD-FUR-14,Bookcases Model 2,Furniture,Bookcases,Central,Madhya Pradesh,6,104346.48,11597.3
+ORD-2024-10040,2024-02-29,CUST-199,Customer 231,Home Office,PROD-OFF-34,Art Model 5,Office Supplies,Art,East,West Bengal,6,49285.14,17040.03
+ORD-2024-10041,2024-12-17,CUST-285,Customer 241,Home Office,PROD-TEC-95,Accessories Model 4,Technology,Accessories,West,Maharashtra,1,9738.55,2899.73
+ORD-2024-10042,2024-03-04,CUST-285,Customer 231,Corporate,PROD-FUR-74,Tables Model 5,Furniture,Tables,North,Delhi,6,69735.54,18069.5
+ORD-2024-10043,2024-04-08,CUST-208,Customer 171,Corporate,PROD-OFF-96,Art Model 3,Office Supplies,Art,East,West Bengal,7,90818.35,20860.19
+ORD-2024-10044,2024-10-23,CUST-256,Customer 168,Corporate,PROD-OFF-69,Storage Model 8,Office Supplies,Storage,West,Maharashtra,1,5795.72,792.56
+ORD-2024-10045,2024-03-27,CUST-269,Customer 22,Corporate,PROD-FUR-75,Bookcases Model 6,Furniture,Bookcases,South,Karnataka,8,117885.36,39981.37
+ORD-2024-10046,2024-01-24,CUST-163,Customer 122,Home Office,PROD-TEC-19,Phones Model 8,Technology,Phones,East,West Bengal,4,59879.08,7172.65
+ORD-2024-10047,2024-07-23,CUST-163,Customer 38,Home Office,PROD-FUR-98,Bookcases Model 1,Furniture,Bookcases,Central,Madhya Pradesh,4,53439.24,9815.41
+ORD-2024-10048,2024-08-25,CUST-113,Customer 143,Consumer,PROD-TEC-25,Laptops Model 8,Technology,Laptops,South,Karnataka,3,44775.0,11995.05
+ORD-2024-10049,2024-11-09,CUST-309,Customer 185,Home Office,PROD-TEC-64,Laptops Model 9,Technology,Laptops,Central,Madhya Pradesh,6,105529.32,33841.67
+ORD-2024-10050,2024-11-22,CUST-171,Customer 197,Home Office,PROD-FUR-72,Chairs Model 4,Furniture,Chairs,West,Maharashtra,8,39842.0,5847.0
+ORD-2024-10051,2024-10-03,CUST-121,Customer 36,Consumer,PROD-FUR-39,Tables Model 7,Furniture,Tables,North,Delhi,5,22647.55,3865.46
+ORD-2024-10052,2024-08-26,CUST-207,Customer 16,Consumer,PROD-OFF-63,Binders Model 7,Office Supplies,Binders,South,Karnataka,2,15642.68,2648.9
+ORD-2024-10053,2024-06-01,CUST-293,Customer 100,Corporate,PROD-OFF-78,Paper Model 9,Office Supplies,Paper,Central,Madhya Pradesh,7,62684.16,20970.37
+ORD-2024-10054,2024-07-18,CUST-187,Customer 172,Home Office,PROD-OFF-61,Binders Model 3,Office Supplies,Binders,West,Maharashtra,4,20924.28,4417.6
+ORD-2024-10055,2024-12-05,CUST-107,Customer 22,Home Office,PROD-FUR-64,Chairs Model 3,Furniture,Chairs,Central,Madhya Pradesh,1,16801.45,4029.17
+ORD-2024-10056,2024-06-16,CUST-187,Customer 195,Corporate,PROD-FUR-45,Chairs Model 7,Furniture,Chairs,North,Delhi,5,35843.25,4915.84
+ORD-2024-10057,2024-06-28,CUST-158,Customer 167,Consumer,PROD-FUR-93,Chairs Model 1,Furniture,Chairs,West,Maharashtra,1,13919.69,1309.33
+ORD-2024-10058,2024-08-30,CUST-272,Customer 30,Home Office,PROD-TEC-37,Phones Model 8,Technology,Phones,South,Karnataka,1,11589.38,1673.59
+ORD-2024-10059,2024-02-28,CUST-300,Customer 210,Consumer,PROD-OFF-49,Storage Model 2,Office Supplies,Storage,East,West Bengal,3,33922.62,11540.76
+ORD-2024-10060,2024-02-08,CUST-252,Customer 177,Home Office,PROD-OFF-41,Paper Model 2,Office Supplies,Paper,East,West Bengal,7,52422.58,14314.19
+ORD-2024-10061,2024-01-22,CUST-189,Customer 137,Corporate,PROD-OFF-94,Storage Model 6,Office Supplies,Storage,Central,Madhya Pradesh,2,29562.3,6882.16
+ORD-2024-10062,2024-02-24,CUST-211,Customer 246,Corporate,PROD-TEC-91,Accessories Model 8,Technology,Accessories,East,West Bengal,1,15754.76,4758.4
+ORD-2024-10063,2024-05-18,CUST-258,Customer 207,Home Office,PROD-OFF-71,Binders Model 8,Office Supplies,Binders,West,Maharashtra,3,40925.28,13942.34
+ORD-2024-10064,2024-02-14,CUST-172,Customer 226,Corporate,PROD-FUR-41,Bookcases Model 8,Furniture,Bookcases,Central,Madhya Pradesh,5,30660.3,4485.1
+ORD-2024-10065,2024-09-06,CUST-155,Customer 91,Corporate,PROD-OFF-53,Art Model 5,Office Supplies,Art,East,West Bengal,1,9271.09,1555.26
+ORD-2024-10066,2024-05-03,CUST-285,Customer 105,Corporate,PROD-OFF-81,Storage Model 4,Office Supplies,Storage,Central,Madhya Pradesh,1,9678.45,1273.54
+ORD-2024-10067,2024-04-23,CUST-204,Customer 178,Consumer,PROD-OFF-49,Art Model 6,Office Supplies,Art,West,Maharashtra,8,117768.16,12380.31
+ORD-2024-10068,2024-06-18,CUST-191,Customer 180,Corporate,PROD-FUR-44,Bookcases Model 5,Furniture,Bookcases,Central,Madhya Pradesh,6,48092.64,13533.39
+ORD-2024-10069,2024-12-19,CUST-148,Customer 50,Consumer,PROD-FUR-71,Chairs Model 5,Furniture,Chairs,North,Delhi,4,24035.0,6743.69
+ORD-2024-10070,2024-06-03,CUST-104,Customer 182,Home Office,PROD-OFF-26,Storage Model 5,Office Supplies,Storage,North,Delhi,4,22626.0,4014.71
+ORD-2024-10071,2024-09-08,CUST-127,Customer 224,Consumer,PROD-TEC-83,Phones Model 5,Technology,Phones,Central,Madhya Pradesh,5,64889.35,7403.58
+ORD-2024-10072,2024-09-01,CUST-130,Customer 211,Consumer,PROD-FUR-61,Tables Model 8,Furniture,Tables,West,Maharashtra,6,21687.84,2035.87
+ORD-2024-10073,2024-06-04,CUST-122,Customer 64,Consumer,PROD-TEC-81,Accessories Model 7,Technology,Accessories,North,Delhi,3,8918.58,2068.81
+ORD-2024-10074,2024-10-28,CUST-210,Customer 79,Home Office,PROD-OFF-89,Binders Model 1,Office Supplies,Binders,Central,Madhya Pradesh,7,59303.23,11833.05
+ORD-2024-10075,2024-05-02,CUST-145,Customer 142,Consumer,PROD-OFF-30,Paper Model 1,Office Supplies,Paper,South,Karnataka,4,20319.16,2070.94
+ORD-2024-10076,2024-05-24,CUST-280,Customer 221,Corporate,PROD-FUR-19,Tables Model 4,Furniture,Tables,Central,Madhya Pradesh,8,44523.84,6344.58
+ORD-2024-10077,2024-11-27,CUST-139,Customer 233,Corporate,PROD-FUR-28,Bookcases Model 2,Furniture,Bookcases,Central,Madhya Pradesh,4,32035.16,7273.0
+ORD-2024-10078,2024-06-04,CUST-280,Customer 104,Corporate,PROD-TEC-74,Phones Model 9,Technology,Phones,East,West Bengal,5,41322.75,8535.15
+ORD-2024-10079,2024-11-05,CUST-165,Customer 7,Consumer,PROD-FUR-39,Tables Model 1,Furniture,Tables,North,Delhi,1,16481.97,4587.33
+ORD-2024-10080,2024-09-22,CUST-267,Customer 114,Corporate,PROD-OFF-33,Storage Model 7,Office Supplies,Storage,Central,Madhya Pradesh,1,14176.74,1804.72
+ORD-2024-10081,2024-12-09,CUST-127,Customer 220,Consumer,PROD-OFF-52,Art Model 7,Office Supplies,Art,North,Delhi,8,52802.32,8976.04
+ORD-2024-10082,2024-08-20,CUST-123,Customer 81,Corporate,PROD-OFF-51,Art Model 2,Office Supplies,Art,East,West Bengal,7,105683.06,24151.34
+ORD-2024-10083,2024-07-04,CUST-260,Customer 194,Corporate,PROD-FUR-90,Bookcases Model 8,Furniture,Bookcases,North,Delhi,8,62334.16,8143.79
+ORD-2024-10084,2024-12-23,CUST-225,Customer 32,Consumer,PROD-TEC-90,Phones Model 4,Technology,Phones,East,West Bengal,3,51540.09,10219.95
+ORD-2024-10085,2024-02-28,CUST-219,Customer 243,Consumer,PROD-OFF-92,Binders Model 3,Office Supplies,Binders,East,West Bengal,1,10328.59,1086.22
+ORD-2024-10086,2024-08-29,CUST-163,Customer 117,Home Office,PROD-FUR-28,Bookcases Model 7,Furniture,Bookcases,East,West Bengal,5,39163.5,8235.1
+ORD-2024-10087,2024-07-31,CUST-188,Customer 240,Home Office,PROD-TEC-44,Accessories Model 1,Technology,Accessories,Central,Madhya Pradesh,3,48055.47,7428.74
+ORD-2024-10088,2024-09-04,CUST-189,Customer 86,Home Office,PROD-FUR-79,Bookcases Model 7,Furniture,Bookcases,East,West Bengal,8,128328.08,25738.48
+ORD-2024-10089,2024-07-29,CUST-112,Customer 82,Home Office,PROD-FUR-70,Tables Model 7,Furniture,Tables,South,Karnataka,4,42741.24,6114.64
+ORD-2024-10090,2024-10-29,CUST-185,Customer 223,Consumer,PROD-FUR-66,Bookcases Model 2,Furniture,Bookcases,South,Karnataka,8,142864.4,16298.9
+ORD-2024-10091,2024-03-20,CUST-120,Customer 121,Corporate,PROD-OFF-53,Art Model 7,Office Supplies,Art,North,Delhi,3,23196.33,5956.61
+ORD-2024-10092,2024-09-06,CUST-324,Customer 139,Consumer,PROD-OFF-89,Paper Model 2,Office Supplies,Paper,East,West Bengal,7,123641.35,30815.85
+ORD-2024-10093,2024-02-20,CUST-295,Customer 163,Home Office,PROD-TEC-22,Accessories Model 8,Technology,Accessories,East,West Bengal,4,55513.96,10945.82
+ORD-2024-10094,2024-05-30,CUST-192,Customer 96,Corporate,PROD-TEC-28,Accessories Model 4,Technology,Accessories,East,West Bengal,1,1089.34,321.31
+ORD-2024-10095,2024-07-14,CUST-259,Customer 175,Consumer,PROD-OFF-73,Art Model 3,Office Supplies,Art,Central,Madhya Pradesh,3,10056.6,1018.95
+ORD-2024-10096,2024-08-26,CUST-331,Customer 74,Home Office,PROD-TEC-79,Laptops Model 3,Technology,Laptops,East,West Bengal,8,39277.68,3241.87
+ORD-2024-10097,2024-05-08,CUST-217,Customer 217,Corporate,PROD-TEC-35,Laptops Model 7,Technology,Laptops,East,West Bengal,5,59553.15,11586.86
+ORD-2024-10098,2024-12-24,CUST-176,Customer 6,Home Office,PROD-FUR-60,Chairs Model 5,Furniture,Chairs,South,Karnataka,7,74813.13,17595.99
+ORD-2024-10099,2024-04-27,CUST-256,Customer 206,Corporate,PROD-TEC-38,Accessories Model 4,Technology,Accessories,North,Delhi,8,123594.48,40018.96
+ORD-2024-10100,2024-06-07,CUST-302,Customer 113,Consumer,PROD-OFF-84,Storage Model 6,Office Supplies,Storage,South,Karnataka,2,33474.24,8519.59
+ORD-2024-10101,2024-04-12,CUST-134,Customer 202,Home Office,PROD-OFF-56,Binders Model 9,Office Supplies,Binders,North,Delhi,5,31063.1,5969.89
+ORD-2024-10102,2024-05-31,CUST-292,Customer 223,Corporate,PROD-OFF-24,Storage Model 8,Office Supplies,Storage,South,Karnataka,5,84656.95,28354.21
+ORD-2024-10103,2024-07-06,CUST-124,Customer 203,Corporate,PROD-TEC-11,Phones Model 5,Technology,Phones,South,Karnataka,7,125318.69,37249.56
+ORD-2024-10104,2024-10-26,CUST-198,Customer 211,Home Office,PROD-OFF-57,Paper Model 2,Office Supplies,Paper,West,Maharashtra,6,75174.72,19660.6
+ORD-2024-10105,2024-06-16,CUST-335,Customer 157,Consumer,PROD-OFF-92,Binders Model 2,Office Supplies,Binders,West,Maharashtra,1,11556.73,3867.53
+ORD-2024-10106,2024-01-20,CUST-178,Customer 127,Consumer,PROD-OFF-22,Art Model 4,Office Supplies,Art,East,West Bengal,7,16655.38,1536.35
+ORD-2024-10107,2024-12-22,CUST-343,Customer 139,Corporate,PROD-OFF-85,Binders Model 3,Office Supplies,Binders,West,Maharashtra,8,56167.68,18891.03
+ORD-2024-10108,2024-05-23,CUST-109,Customer 177,Corporate,PROD-FUR-37,Bookcases Model 8,Furniture,Bookcases,North,Delhi,8,91885.2,30647.79
+ORD-2024-10109,2024-11-26,CUST-192,Customer 16,Corporate,PROD-FUR-45,Chairs Model 4,Furniture,Chairs,East,West Bengal,2,36303.86,6504.94
+ORD-2024-10110,2024-01-11,CUST-113,Customer 202,Corporate,PROD-TEC-41,Laptops Model 3,Technology,Laptops,North,Delhi,4,47844.44,11541.49
+ORD-2024-10111,2024-04-29,CUST-185,Customer 199,Consumer,PROD-OFF-86,Binders Model 1,Office Supplies,Binders,North,Delhi,4,43805.96,13120.95
+ORD-2024-10112,2024-01-14,CUST-134,Customer 4,Corporate,PROD-FUR-40,Chairs Model 6,Furniture,Chairs,South,Karnataka,5,74114.4,8128.88
+ORD-2024-10113,2024-02-28,CUST-291,Customer 17,Corporate,PROD-TEC-67,Phones Model 6,Technology,Phones,East,West Bengal,1,2563.34,496.41
+ORD-2024-10114,2024-12-03,CUST-234,Customer 78,Corporate,PROD-OFF-92,Paper Model 1,Office Supplies,Paper,West,Maharashtra,4,70015.36,6421.01
+ORD-2024-10115,2024-08-15,CUST-119,Customer 231,Consumer,PROD-TEC-51,Laptops Model 3,Technology,Laptops,West,Maharashtra,7,89398.96,18985.89
+ORD-2024-10116,2024-05-30,CUST-217,Customer 130,Home Office,PROD-TEC-65,Phones Model 2,Technology,Phones,East,West Bengal,6,43209.06,10426.16
+ORD-2024-10117,2024-07-30,CUST-187,Customer 212,Corporate,PROD-OFF-61,Paper Model 7,Office Supplies,Paper,Central,Madhya Pradesh,4,32395.12,10359.46
+ORD-2024-10118,2024-03-19,CUST-276,Customer 237,Corporate,PROD-OFF-18,Paper Model 2,Office Supplies,Paper,East,West Bengal,7,41674.92,6202.07
+ORD-2024-10119,2024-03-07,CUST-243,Customer 16,Home Office,PROD-TEC-81,Phones Model 9,Technology,Phones,West,Maharashtra,2,27677.5,4998.96
+ORD-2024-10120,2024-08-04,CUST-323,Customer 235,Home Office,PROD-FUR-16,Bookcases Model 5,Furniture,Bookcases,North,Delhi,7,46922.12,12182.95
+ORD-2024-10121,2024-12-02,CUST-224,Customer 58,Consumer,PROD-OFF-54,Storage Model 9,Office Supplies,Storage,East,West Bengal,2,21594.02,2967.87
+ORD-2024-10122,2024-11-14,CUST-258,Customer 173,Home Office,PROD-FUR-81,Chairs Model 1,Furniture,Chairs,East,West Bengal,4,59927.16,18469.06
+ORD-2024-10123,2024-06-22,CUST-190,Customer 2,Consumer,PROD-OFF-28,Storage Model 7,Office Supplies,Storage,North,Delhi,3,15711.54,4491.15
+ORD-2024-10124,2024-08-02,CUST-217,Customer 88,Consumer,PROD-TEC-57,Phones Model 5,Technology,Phones,North,Delhi,2,27733.08,3829.55
+ORD-2024-10125,2024-11-12,CUST-113,Customer 173,Consumer,PROD-OFF-44,Storage Model 8,Office Supplies,Storage,Central,Madhya Pradesh,2,32741.98,3994.74
+ORD-2024-10126,2024-09-19,CUST-130,Customer 89,Corporate,PROD-OFF-24,Art Model 5,Office Supplies,Art,West,Maharashtra,8,62470.8,8633.69
+ORD-2024-10127,2024-11-02,CUST-115,Customer 2,Consumer,PROD-OFF-48,Art Model 4,Office Supplies,Art,Central,Madhya Pradesh,5,5394.35,1007.24
+ORD-2024-10128,2024-08-08,CUST-145,Customer 34,Corporate,PROD-TEC-78,Laptops Model 4,Technology,Laptops,East,West Bengal,6,14638.26,3136.89
+ORD-2024-10129,2024-01-10,CUST-218,Customer 236,Consumer,PROD-OFF-50,Storage Model 7,Office Supplies,Storage,North,Delhi,7,111840.4,10224.63
+ORD-2024-10130,2024-06-15,CUST-144,Customer 206,Home Office,PROD-OFF-68,Art Model 6,Office Supplies,Art,West,Maharashtra,5,11759.55,1006.99
+ORD-2024-10131,2024-02-10,CUST-202,Customer 223,Corporate,PROD-TEC-53,Laptops Model 4,Technology,Laptops,North,Delhi,4,32804.4,6171.21
+ORD-2024-10132,2024-06-27,CUST-190,Customer 187,Home Office,PROD-FUR-28,Chairs Model 4,Furniture,Chairs,North,Delhi,2,19867.08,2629.49
+ORD-2024-10133,2024-12-01,CUST-120,Customer 46,Home Office,PROD-TEC-73,Phones Model 8,Technology,Phones,East,West Bengal,4,13665.44,1657.27
+ORD-2024-10134,2024-03-18,CUST-213,Customer 18,Corporate,PROD-OFF-66,Art Model 5,Office Supplies,Art,Central,Madhya Pradesh,6,96135.06,23971.15
+ORD-2024-10135,2024-08-19,CUST-110,Customer 15,Corporate,PROD-FUR-46,Bookcases Model 2,Furniture,Bookcases,North,Delhi,6,57053.4,9345.92
+ORD-2024-10136,2024-01-22,CUST-216,Customer 233,Home Office,PROD-OFF-93,Paper Model 4,Office Supplies,Paper,Central,Madhya Pradesh,7,60861.43,13977.77
+ORD-2024-10137,2024-06-24,CUST-283,Customer 22,Home Office,PROD-FUR-92,Bookcases Model 3,Furniture,Bookcases,West,Maharashtra,3,53185.29,10724.35
+ORD-2024-10138,2024-07-05,CUST-196,Customer 235,Corporate,PROD-TEC-59,Phones Model 7,Technology,Phones,West,Maharashtra,8,78514.0,19208.25
+ORD-2024-10139,2024-02-03,CUST-185,Customer 25,Home Office,PROD-FUR-96,Bookcases Model 7,Furniture,Bookcases,Central,Madhya Pradesh,1,14653.39,3733.28
+ORD-2024-10140,2024-03-13,CUST-335,Customer 90,Corporate,PROD-FUR-93,Tables Model 7,Furniture,Tables,Central,Madhya Pradesh,3,19001.58,4509.83
+ORD-2024-10141,2024-06-17,CUST-309,Customer 33,Home Office,PROD-TEC-99,Accessories Model 9,Technology,Accessories,North,Delhi,5,52251.65,13258.5
+ORD-2024-10142,2024-04-19,CUST-188,Customer 243,Corporate,PROD-TEC-34,Accessories Model 4,Technology,Accessories,West,Maharashtra,6,3496.26,571.27
+ORD-2024-10143,2024-10-03,CUST-314,Customer 190,Home Office,PROD-TEC-14,Phones Model 6,Technology,Phones,North,Delhi,5,78304.1,8402.66
+ORD-2024-10144,2024-12-20,CUST-298,Customer 160,Consumer,PROD-OFF-66,Binders Model 1,Office Supplies,Binders,Central,Madhya Pradesh,7,21455.77,2764.11
+ORD-2024-10145,2024-08-17,CUST-160,Customer 137,Consumer,PROD-FUR-49,Tables Model 8,Furniture,Tables,South,Karnataka,8,91146.96,25807.86
+ORD-2024-10146,2024-07-14,CUST-229,Customer 136,Corporate,PROD-TEC-30,Laptops Model 4,Technology,Laptops,Central,Madhya Pradesh,8,69405.28,10832.66
+ORD-2024-10147,2024-10-10,CUST-340,Customer 27,Home Office,PROD-OFF-76,Binders Model 2,Office Supplies,Binders,East,West Bengal,1,11951.52,3776.82
+ORD-2024-10148,2024-08-11,CUST-124,Customer 243,Consumer,PROD-FUR-67,Chairs Model 6,Furniture,Chairs,South,Karnataka,5,42250.4,9236.16
+ORD-2024-10149,2024-02-11,CUST-196,Customer 58,Consumer,PROD-TEC-50,Laptops Model 2,Technology,Laptops,North,Delhi,7,65881.41,9464.53
+ORD-2024-10150,2024-08-29,CUST-279,Customer 213,Consumer,PROD-OFF-70,Storage Model 8,Office Supplies,Storage,South,Karnataka,3,2847.09,932.98
+ORD-2024-10151,2024-10-07,CUST-341,Customer 187,Home Office,PROD-OFF-77,Paper Model 7,Office Supplies,Paper,North,Delhi,1,4920.61,1502.95
+ORD-2024-10152,2024-11-23,CUST-304,Customer 160,Corporate,PROD-TEC-18,Laptops Model 2,Technology,Laptops,South,Karnataka,5,12368.65,1785.77
+ORD-2024-10153,2024-03-14,CUST-175,Customer 110,Consumer,PROD-FUR-88,Bookcases Model 6,Furniture,Bookcases,Central,Madhya Pradesh,1,11783.18,2772.14
+ORD-2024-10154,2024-07-03,CUST-118,Customer 245,Home Office,PROD-TEC-79,Accessories Model 9,Technology,Accessories,West,Maharashtra,3,37124.34,3828.1
+ORD-2024-10155,2024-07-10,CUST-165,Customer 192,Consumer,PROD-OFF-55,Paper Model 2,Office Supplies,Paper,West,Maharashtra,8,8356.0,1541.33
+ORD-2024-10156,2024-06-22,CUST-309,Customer 165,Consumer,PROD-FUR-97,Chairs Model 8,Furniture,Chairs,North,Delhi,6,16108.38,2820.91
+ORD-2024-10157,2024-08-22,CUST-110,Customer 76,Consumer,PROD-OFF-15,Art Model 4,Office Supplies,Art,South,Karnataka,3,4204.74,1217.57
+ORD-2024-10158,2024-05-09,CUST-110,Customer 193,Home Office,PROD-TEC-34,Laptops Model 5,Technology,Laptops,East,West Bengal,7,128110.43,29032.17
+ORD-2024-10159,2024-07-23,CUST-291,Customer 113,Corporate,PROD-FUR-53,Chairs Model 3,Furniture,Chairs,East,West Bengal,5,12608.35,2261.5
+ORD-2024-10160,2024-02-12,CUST-287,Customer 109,Consumer,PROD-FUR-65,Bookcases Model 3,Furniture,Bookcases,West,Maharashtra,6,102712.02,22617.65
+ORD-2024-10161,2024-06-05,CUST-215,Customer 155,Home Office,PROD-OFF-64,Storage Model 3,Office Supplies,Storage,East,West Bengal,2,3422.52,884.54
+ORD-2024-10162,2024-06-29,CUST-258,Customer 112,Corporate,PROD-OFF-91,Art Model 1,Office Supplies,Art,East,West Bengal,8,8183.84,2577.17
+ORD-2024-10163,2024-03-22,CUST-344,Customer 8,Consumer,PROD-TEC-87,Accessories Model 8,Technology,Accessories,West,Maharashtra,6,57682.92,16293.84
+ORD-2024-10164,2024-07-15,CUST-344,Customer 146,Consumer,PROD-TEC-87,Phones Model 3,Technology,Phones,North,Delhi,4,57831.64,10346.58
+ORD-2024-10165,2024-03-11,CUST-236,Customer 94,Corporate,PROD-OFF-50,Art Model 5,Office Supplies,Art,East,West Bengal,6,50111.34,5049.17
+ORD-2024-10166,2024-10-14,CUST-131,Customer 68,Corporate,PROD-TEC-67,Phones Model 4,Technology,Phones,North,Delhi,3,28072.65,5179.03
+ORD-2024-10167,2024-08-19,CUST-145,Customer 231,Home Office,PROD-OFF-66,Storage Model 2,Office Supplies,Storage,West,Maharashtra,4,9952.52,3087.9
+ORD-2024-10168,2024-06-02,CUST-318,Customer 41,Home Office,PROD-OFF-99,Storage Model 3,Office Supplies,Storage,East,West Bengal,2,20574.9,3259.02
+ORD-2024-10169,2024-05-01,CUST-303,Customer 127,Consumer,PROD-FUR-56,Bookcases Model 9,Furniture,Bookcases,South,Karnataka,2,36457.34,10713.27
+ORD-2024-10170,2024-06-07,CUST-202,Customer 184,Home Office,PROD-OFF-71,Storage Model 9,Office Supplies,Storage,West,Maharashtra,3,34254.18,3537.71
+ORD-2024-10171,2024-02-07,CUST-216,Customer 120,Home Office,PROD-FUR-76,Tables Model 6,Furniture,Tables,Central,Madhya Pradesh,2,5074.42,840.31
+ORD-2024-10172,2024-09-14,CUST-334,Customer 223,Consumer,PROD-TEC-25,Accessories Model 9,Technology,Accessories,Central,Madhya Pradesh,3,42786.03,4913.5
+ORD-2024-10173,2024-06-26,CUST-343,Customer 241,Home Office,PROD-TEC-46,Laptops Model 2,Technology,Laptops,South,Karnataka,3,18415.68,5000.22
+ORD-2024-10174,2024-09-30,CUST-124,Customer 129,Home Office,PROD-FUR-31,Chairs Model 3,Furniture,Chairs,Central,Madhya Pradesh,5,12671.8,2049.82
+ORD-2024-10175,2024-01-15,CUST-121,Customer 12,Home Office,PROD-TEC-83,Accessories Model 5,Technology,Accessories,Central,Madhya Pradesh,6,93757.02,21768.21
+ORD-2024-10176,2024-11-17,CUST-240,Customer 75,Home Office,PROD-OFF-48,Binders Model 8,Office Supplies,Binders,Central,Madhya Pradesh,7,80713.36,7117.08
+ORD-2024-10177,2024-03-21,CUST-213,Customer 107,Corporate,PROD-TEC-69,Accessories Model 4,Technology,Accessories,West,Maharashtra,5,42635.9,11337.98
+ORD-2024-10178,2024-06-25,CUST-350,Customer 103,Consumer,PROD-FUR-57,Bookcases Model 9,Furniture,Bookcases,South,Karnataka,6,95832.6,15928.86
+ORD-2024-10179,2024-05-06,CUST-137,Customer 25,Consumer,PROD-OFF-47,Paper Model 7,Office Supplies,Paper,East,West Bengal,4,35052.48,5335.6
+ORD-2024-10180,2024-06-09,CUST-149,Customer 196,Consumer,PROD-OFF-73,Art Model 9,Office Supplies,Art,South,Karnataka,3,45287.91,15040.7
+ORD-2024-10181,2024-09-15,CUST-218,Customer 248,Consumer,PROD-FUR-37,Tables Model 6,Furniture,Tables,East,West Bengal,8,5383.76,1804.71
+ORD-2024-10182,2024-12-10,CUST-221,Customer 74,Home Office,PROD-TEC-11,Phones Model 2,Technology,Phones,East,West Bengal,8,89237.76,27446.8
+ORD-2024-10183,2024-07-24,CUST-114,Customer 146,Home Office,PROD-FUR-34,Chairs Model 6,Furniture,Chairs,East,West Bengal,6,85142.34,15223.71
+ORD-2024-10184,2024-05-23,CUST-312,Customer 160,Home Office,PROD-OFF-88,Storage Model 2,Office Supplies,Storage,North,Delhi,7,66168.62,18949.97
+ORD-2024-10185,2024-07-06,CUST-294,Customer 37,Consumer,PROD-TEC-87,Phones Model 9,Technology,Phones,West,Maharashtra,6,88541.22,15189.51
+ORD-2024-10186,2024-08-30,CUST-233,Customer 117,Consumer,PROD-FUR-87,Bookcases Model 9,Furniture,Bookcases,North,Delhi,1,960.18,261.81
+ORD-2024-10187,2024-06-02,CUST-252,Customer 87,Home Office,PROD-TEC-75,Laptops Model 9,Technology,Laptops,Central,Madhya Pradesh,6,19293.96,6704.0
+ORD-2024-10188,2024-06-18,CUST-273,Customer 29,Corporate,PROD-FUR-84,Bookcases Model 5,Furniture,Bookcases,Central,Madhya Pradesh,5,44583.95,3766.99
+ORD-2024-10189,2024-10-23,CUST-248,Customer 59,Home Office,PROD-OFF-16,Paper Model 8,Office Supplies,Paper,Central,Madhya Pradesh,8,40767.44,10477.62
+ORD-2024-10190,2024-01-17,CUST-247,Customer 243,Home Office,PROD-TEC-24,Accessories Model 4,Technology,Accessories,Central,Madhya Pradesh,7,20628.37,5441.69
+ORD-2024-10191,2024-07-29,CUST-229,Customer 199,Home Office,PROD-TEC-70,Laptops Model 1,Technology,Laptops,East,West Bengal,7,21095.34,5620.54
+ORD-2024-10192,2024-09-01,CUST-235,Customer 97,Corporate,PROD-OFF-32,Binders Model 8,Office Supplies,Binders,Central,Madhya Pradesh,4,41944.72,14659.39
+ORD-2024-10193,2024-12-14,CUST-265,Customer 206,Home Office,PROD-OFF-43,Storage Model 8,Office Supplies,Storage,Central,Madhya Pradesh,6,75507.6,23729.52
+ORD-2024-10194,2024-06-01,CUST-298,Customer 74,Home Office,PROD-TEC-36,Phones Model 8,Technology,Phones,East,West Bengal,5,21769.1,7459.96
+ORD-2024-10195,2024-10-05,CUST-198,Customer 230,Corporate,PROD-FUR-54,Tables Model 3,Furniture,Tables,East,West Bengal,5,27510.8,6460.6
+ORD-2024-10196,2024-05-11,CUST-292,Customer 123,Consumer,PROD-FUR-35,Chairs Model 9,Furniture,Chairs,East,West Bengal,2,13142.26,2621.11
+ORD-2024-10197,2024-05-02,CUST-163,Customer 13,Home Office,PROD-FUR-77,Bookcases Model 4,Furniture,Bookcases,East,West Bengal,3,6730.17,1884.72
+ORD-2024-10198,2024-02-21,CUST-275,Customer 198,Consumer,PROD-OFF-10,Binders Model 9,Office Supplies,Binders,North,Delhi,2,15585.5,4265.54
+ORD-2024-10199,2024-05-27,CUST-183,Customer 74,Home Office,PROD-TEC-17,Laptops Model 2,Technology,Laptops,West,Maharashtra,8,96978.64,27551.24
+ORD-2024-10200,2024-03-31,CUST-340,Customer 236,Consumer,PROD-OFF-60,Binders Model 8,Office Supplies,Binders,Central,Madhya Pradesh,1,16916.44,2152.91
+ORD-2024-10201,2024-02-24,CUST-338,Customer 86,Corporate,PROD-TEC-68,Accessories Model 9,Technology,Accessories,East,West Bengal,1,419.13,97.8
+ORD-2024-10202,2024-06-18,CUST-142,Customer 188,Corporate,PROD-OFF-92,Art Model 5,Office Supplies,Art,South,Karnataka,8,41834.24,12482.49
+ORD-2024-10203,2024-04-08,CUST-145,Customer 157,Home Office,PROD-OFF-61,Binders Model 7,Office Supplies,Binders,North,Delhi,6,88089.06,20551.26
+ORD-2024-10204,2024-03-12,CUST-223,Customer 83,Consumer,PROD-OFF-10,Storage Model 5,Office Supplies,Storage,North,Delhi,7,87247.44,11332.65
+ORD-2024-10205,2024-10-20,CUST-103,Customer 67,Home Office,PROD-FUR-56,Chairs Model 4,Furniture,Chairs,West,Maharashtra,5,88305.7,14263.61
+ORD-2024-10206,2024-09-14,CUST-337,Customer 230,Home Office,PROD-TEC-49,Accessories Model 2,Technology,Accessories,North,Delhi,8,46793.76,8865.66
+ORD-2024-10207,2024-03-19,CUST-217,Customer 192,Home Office,PROD-OFF-57,Storage Model 7,Office Supplies,Storage,East,West Bengal,4,16996.4,1972.66
+ORD-2024-10208,2024-11-01,CUST-324,Customer 202,Consumer,PROD-OFF-77,Art Model 8,Office Supplies,Art,Central,Madhya Pradesh,4,56615.76,14929.14
+ORD-2024-10209,2024-09-15,CUST-152,Customer 147,Home Office,PROD-OFF-29,Storage Model 3,Office Supplies,Storage,North,Delhi,2,2754.16,627.58
+ORD-2024-10210,2024-09-07,CUST-124,Customer 231,Home Office,PROD-FUR-67,Bookcases Model 1,Furniture,Bookcases,West,Maharashtra,2,25330.78,6929.69
+ORD-2024-10211,2024-08-24,CUST-273,Customer 207,Corporate,PROD-FUR-12,Chairs Model 7,Furniture,Chairs,Central,Madhya Pradesh,7,60105.99,5745.47
+ORD-2024-10212,2024-02-02,CUST-239,Customer 16,Consumer,PROD-FUR-70,Chairs Model 1,Furniture,Chairs,South,Karnataka,2,2153.08,372.53
+ORD-2024-10213,2024-11-26,CUST-347,Customer 108,Corporate,PROD-FUR-58,Tables Model 8,Furniture,Tables,South,Karnataka,3,42679.08,14688.0
+ORD-2024-10214,2024-04-01,CUST-238,Customer 101,Home Office,PROD-FUR-26,Tables Model 4,Furniture,Tables,North,Delhi,3,36531.0,6352.66
+ORD-2024-10215,2024-09-29,CUST-198,Customer 211,Consumer,PROD-TEC-41,Phones Model 8,Technology,Phones,East,West Bengal,8,100330.96,22775.15
+ORD-2024-10216,2024-02-27,CUST-109,Customer 208,Home Office,PROD-FUR-63,Chairs Model 1,Furniture,Chairs,East,West Bengal,4,69430.96,19146.04
+ORD-2024-10217,2024-12-10,CUST-281,Customer 224,Consumer,PROD-TEC-41,Phones Model 1,Technology,Phones,North,Delhi,2,22178.96,4447.75
+ORD-2024-10218,2024-03-12,CUST-229,Customer 75,Consumer,PROD-FUR-83,Tables Model 6,Furniture,Tables,South,Karnataka,4,56070.16,16234.4
+ORD-2024-10219,2024-09-23,CUST-157,Customer 106,Corporate,PROD-OFF-45,Storage Model 1,Office Supplies,Storage,South,Karnataka,5,81208.55,28109.35
+ORD-2024-10220,2024-11-25,CUST-272,Customer 98,Home Office,PROD-OFF-50,Binders Model 7,Office Supplies,Binders,West,Maharashtra,8,8845.04,1530.12
+ORD-2024-10221,2024-05-03,CUST-318,Customer 58,Corporate,PROD-FUR-28,Chairs Model 8,Furniture,Chairs,East,West Bengal,7,25240.53,5685.19
+ORD-2024-10222,2024-05-04,CUST-166,Customer 53,Corporate,PROD-TEC-92,Accessories Model 2,Technology,Accessories,West,Maharashtra,7,72943.36,8476.39
+ORD-2024-10223,2024-11-05,CUST-255,Customer 11,Consumer,PROD-FUR-34,Tables Model 9,Furniture,Tables,North,Delhi,4,4762.16,865.93
+ORD-2024-10224,2024-04-18,CUST-340,Customer 49,Home Office,PROD-TEC-25,Laptops Model 8,Technology,Laptops,South,Karnataka,6,34699.08,11292.07
+ORD-2024-10225,2024-06-13,CUST-299,Customer 73,Corporate,PROD-TEC-69,Accessories Model 9,Technology,Accessories,Central,Madhya Pradesh,4,29954.16,4331.95
+ORD-2024-10226,2024-08-26,CUST-126,Customer 206,Home Office,PROD-OFF-70,Storage Model 6,Office Supplies,Storage,East,West Bengal,5,34067.55,10845.72
+ORD-2024-10227,2024-03-15,CUST-105,Customer 67,Home Office,PROD-TEC-84,Laptops Model 7,Technology,Laptops,East,West Bengal,7,7590.17,2378.02
+ORD-2024-10228,2024-05-05,CUST-228,Customer 141,Home Office,PROD-FUR-97,Chairs Model 6,Furniture,Chairs,South,Karnataka,6,26687.04,6240.58
+ORD-2024-10229,2024-03-27,CUST-136,Customer 185,Home Office,PROD-FUR-72,Tables Model 3,Furniture,Tables,West,Maharashtra,8,26562.08,7826.34
+ORD-2024-10230,2024-12-08,CUST-113,Customer 196,Consumer,PROD-OFF-62,Paper Model 3,Office Supplies,Paper,Central,Madhya Pradesh,1,15563.0,1557.38
+ORD-2024-10231,2024-07-10,CUST-116,Customer 159,Home Office,PROD-OFF-95,Binders Model 8,Office Supplies,Binders,North,Delhi,3,1250.49,270.79
+ORD-2024-10232,2024-01-09,CUST-236,Customer 185,Corporate,PROD-OFF-78,Art Model 5,Office Supplies,Art,North,Delhi,1,9962.88,1903.52
+ORD-2024-10233,2024-03-17,CUST-162,Customer 50,Home Office,PROD-TEC-77,Accessories Model 5,Technology,Accessories,West,Maharashtra,3,6609.15,700.6
+ORD-2024-10234,2024-10-16,CUST-163,Customer 179,Consumer,PROD-FUR-48,Tables Model 2,Furniture,Tables,West,Maharashtra,2,14116.38,2676.85
+ORD-2024-10235,2024-01-29,CUST-264,Customer 3,Home Office,PROD-OFF-31,Paper Model 2,Office Supplies,Paper,North,Delhi,7,50200.99,11507.54
+ORD-2024-10236,2024-04-27,CUST-155,Customer 231,Home Office,PROD-FUR-82,Tables Model 8,Furniture,Tables,East,West Bengal,2,33159.88,10882.11
+ORD-2024-10237,2024-01-17,CUST-146,Customer 238,Corporate,PROD-FUR-12,Chairs Model 4,Furniture,Chairs,North,Delhi,5,83312.2,19340.73
+ORD-2024-10238,2024-10-17,CUST-314,Customer 218,Corporate,PROD-OFF-96,Binders Model 9,Office Supplies,Binders,West,Maharashtra,2,11423.6,2653.34
+ORD-2024-10239,2024-01-28,CUST-126,Customer 112,Consumer,PROD-FUR-19,Tables Model 6,Furniture,Tables,South,Karnataka,2,18778.94,6442.44
+ORD-2024-10240,2024-08-18,CUST-226,Customer 59,Corporate,PROD-OFF-80,Art Model 7,Office Supplies,Art,East,West Bengal,1,11822.74,3447.01
+ORD-2024-10241,2024-05-06,CUST-283,Customer 19,Consumer,PROD-FUR-44,Chairs Model 3,Furniture,Chairs,Central,Madhya Pradesh,7,12697.44,3136.6
+ORD-2024-10242,2024-01-03,CUST-342,Customer 79,Corporate,PROD-FUR-56,Bookcases Model 5,Furniture,Bookcases,South,Karnataka,7,42205.66,4590.66
+ORD-2024-10243,2024-09-19,CUST-205,Customer 27,Consumer,PROD-TEC-21,Phones Model 6,Technology,Phones,North,Delhi,3,24346.14,5609.01
+ORD-2024-10244,2024-07-30,CUST-200,Customer 200,Consumer,PROD-OFF-81,Paper Model 4,Office Supplies,Paper,Central,Madhya Pradesh,6,96077.16,8006.3
+ORD-2024-10245,2024-09-09,CUST-138,Customer 17,Consumer,PROD-OFF-65,Binders Model 5,Office Supplies,Binders,West,Maharashtra,3,8351.49,1347.14
+ORD-2024-10246,2024-11-16,CUST-227,Customer 153,Home Office,PROD-FUR-35,Tables Model 8,Furniture,Tables,West,Maharashtra,2,13681.06,4582.33
+ORD-2024-10247,2024-11-13,CUST-198,Customer 206,Corporate,PROD-TEC-66,Phones Model 6,Technology,Phones,East,West Bengal,1,17566.03,2980.93
+ORD-2024-10248,2024-12-21,CUST-152,Customer 123,Corporate,PROD-FUR-32,Bookcases Model 7,Furniture,Bookcases,Central,Madhya Pradesh,3,17198.82,4177.03
+ORD-2024-10249,2024-07-20,CUST-194,Customer 30,Home Office,PROD-FUR-35,Tables Model 9,Furniture,Tables,West,Maharashtra,4,24789.68,3859.28
+ORD-2024-10250,2024-04-17,CUST-213,Customer 205,Corporate,PROD-TEC-98,Accessories Model 2,Technology,Accessories,Central,Madhya Pradesh,1,17642.33,3610.29
+ORD-2024-10251,2024-12-03,CUST-140,Customer 184,Corporate,PROD-FUR-58,Bookcases Model 2,Furniture,Bookcases,West,Maharashtra,3,35425.14,5148.89
+ORD-2024-10252,2024-12-20,CUST-208,Customer 140,Consumer,PROD-FUR-56,Bookcases Model 9,Furniture,Bookcases,West,Maharashtra,7,70015.47,23059.16
+ORD-2024-10253,2024-11-27,CUST-257,Customer 12,Home Office,PROD-OFF-92,Paper Model 7,Office Supplies,Paper,North,Delhi,4,49004.92,8617.63
+ORD-2024-10254,2024-09-22,CUST-243,Customer 149,Home Office,PROD-FUR-83,Tables Model 4,Furniture,Tables,North,Delhi,1,2049.57,286.82
+ORD-2024-10255,2024-09-13,CUST-139,Customer 89,Consumer,PROD-FUR-71,Tables Model 2,Furniture,Tables,West,Maharashtra,8,114762.0,27418.86
+ORD-2024-10256,2024-06-27,CUST-180,Customer 88,Corporate,PROD-FUR-36,Tables Model 9,Furniture,Tables,North,Delhi,2,30843.1,8547.88
+ORD-2024-10257,2024-06-12,CUST-118,Customer 77,Consumer,PROD-FUR-24,Tables Model 1,Furniture,Tables,West,Maharashtra,2,16493.06,4422.22
+ORD-2024-10258,2024-09-21,CUST-145,Customer 142,Consumer,PROD-FUR-52,Bookcases Model 9,Furniture,Bookcases,North,Delhi,3,51663.24,14462.2
+ORD-2024-10259,2024-12-02,CUST-211,Customer 102,Consumer,PROD-FUR-88,Tables Model 4,Furniture,Tables,South,Karnataka,7,82201.91,10712.92
+ORD-2024-10260,2024-05-22,CUST-293,Customer 181,Consumer,PROD-FUR-83,Bookcases Model 2,Furniture,Bookcases,West,Maharashtra,7,2318.47,319.94
+ORD-2024-10261,2024-12-09,CUST-321,Customer 126,Home Office,PROD-OFF-91,Binders Model 6,Office Supplies,Binders,East,West Bengal,6,23079.66,2556.48
+ORD-2024-10262,2024-08-22,CUST-259,Customer 45,Home Office,PROD-OFF-48,Art Model 2,Office Supplies,Art,Central,Madhya Pradesh,7,76739.88,13348.11
+ORD-2024-10263,2024-07-10,CUST-278,Customer 37,Home Office,PROD-OFF-59,Binders Model 7,Office Supplies,Binders,East,West Bengal,2,9207.9,1027.38
+ORD-2024-10264,2024-10-02,CUST-278,Customer 236,Home Office,PROD-OFF-32,Binders Model 9,Office Supplies,Binders,Central,Madhya Pradesh,7,55793.22,11794.74
+ORD-2024-10265,2024-11-13,CUST-114,Customer 222,Corporate,PROD-TEC-11,Laptops Model 8,Technology,Laptops,East,West Bengal,3,10993.65,3378.74
+ORD-2024-10266,2024-08-15,CUST-226,Customer 43,Consumer,PROD-TEC-82,Phones Model 1,Technology,Phones,West,Maharashtra,8,61733.6,13134.81
+ORD-2024-10267,2024-08-22,CUST-245,Customer 191,Corporate,PROD-TEC-80,Laptops Model 9,Technology,Laptops,North,Delhi,5,21766.95,3437.89
+ORD-2024-10268,2024-07-06,CUST-239,Customer 211,Consumer,PROD-TEC-66,Accessories Model 9,Technology,Accessories,North,Delhi,5,71979.05,21758.28
+ORD-2024-10269,2024-08-18,CUST-168,Customer 90,Consumer,PROD-TEC-66,Laptops Model 2,Technology,Laptops,North,Delhi,4,22732.76,7952.25
+ORD-2024-10270,2024-08-07,CUST-143,Customer 158,Consumer,PROD-TEC-36,Phones Model 4,Technology,Phones,Central,Madhya Pradesh,6,95784.84,23445.32
+ORD-2024-10271,2024-12-26,CUST-175,Customer 75,Home Office,PROD-TEC-44,Accessories Model 9,Technology,Accessories,East,West Bengal,5,55713.25,6989.89
+ORD-2024-10272,2024-12-01,CUST-133,Customer 180,Consumer,PROD-OFF-41,Paper Model 3,Office Supplies,Paper,South,Karnataka,7,119122.71,41451.28
+ORD-2024-10273,2024-05-17,CUST-261,Customer 107,Corporate,PROD-OFF-67,Storage Model 2,Office Supplies,Storage,South,Karnataka,7,64278.34,15163.57
+ORD-2024-10274,2024-08-20,CUST-344,Customer 125,Corporate,PROD-OFF-84,Paper Model 1,Office Supplies,Paper,West,Maharashtra,5,64641.7,20483.38
+ORD-2024-10275,2024-07-22,CUST-156,Customer 248,Corporate,PROD-OFF-37,Paper Model 8,Office Supplies,Paper,West,Maharashtra,6,94586.64,27887.27
+ORD-2024-10276,2024-09-05,CUST-302,Customer 88,Home Office,PROD-FUR-16,Tables Model 1,Furniture,Tables,East,West Bengal,6,61430.52,7080.51
+ORD-2024-10277,2024-08-13,CUST-217,Customer 1,Corporate,PROD-TEC-35,Accessories Model 3,Technology,Accessories,West,Maharashtra,1,2517.33,784.31
+ORD-2024-10278,2024-02-12,CUST-196,Customer 171,Home Office,PROD-OFF-31,Storage Model 1,Office Supplies,Storage,South,Karnataka,5,9767.25,1731.9
+ORD-2024-10279,2024-02-18,CUST-101,Customer 55,Corporate,PROD-FUR-19,Bookcases Model 3,Furniture,Bookcases,East,West Bengal,4,32333.84,3382.89
+ORD-2024-10280,2024-03-02,CUST-321,Customer 109,Home Office,PROD-OFF-26,Binders Model 8,Office Supplies,Binders,Central,Madhya Pradesh,8,3355.92,898.75
+ORD-2024-10281,2024-06-09,CUST-195,Customer 226,Corporate,PROD-TEC-27,Phones Model 7,Technology,Phones,West,Maharashtra,2,27172.86,2925.3
+ORD-2024-10282,2024-11-28,CUST-143,Customer 113,Corporate,PROD-TEC-37,Accessories Model 3,Technology,Accessories,South,Karnataka,2,19863.56,1634.54
+ORD-2024-10283,2024-03-04,CUST-251,Customer 187,Corporate,PROD-FUR-54,Bookcases Model 7,Furniture,Bookcases,West,Maharashtra,4,7328.24,785.04
+ORD-2024-10284,2024-11-03,CUST-254,Customer 185,Home Office,PROD-FUR-46,Chairs Model 1,Furniture,Chairs,South,Karnataka,5,60071.65,8830.84
+ORD-2024-10285,2024-01-28,CUST-301,Customer 230,Consumer,PROD-OFF-73,Storage Model 7,Office Supplies,Storage,South,Karnataka,4,55592.6,8883.49
+ORD-2024-10286,2024-07-03,CUST-340,Customer 82,Consumer,PROD-TEC-59,Phones Model 7,Technology,Phones,West,Maharashtra,2,19782.46,6804.73
+ORD-2024-10287,2024-01-09,CUST-251,Customer 18,Consumer,PROD-FUR-43,Bookcases Model 4,Furniture,Bookcases,South,Karnataka,8,141350.16,40708.72
+ORD-2024-10288,2024-07-31,CUST-209,Customer 180,Corporate,PROD-TEC-20,Phones Model 9,Technology,Phones,West,Maharashtra,5,58607.1,12617.13
+ORD-2024-10289,2024-04-14,CUST-350,Customer 207,Consumer,PROD-OFF-78,Binders Model 6,Office Supplies,Binders,East,West Bengal,2,11811.6,2575.55
+ORD-2024-10290,2024-05-02,CUST-115,Customer 63,Consumer,PROD-FUR-65,Bookcases Model 2,Furniture,Bookcases,North,Delhi,5,65004.15,18011.92
+ORD-2024-10291,2024-03-30,CUST-131,Customer 4,Home Office,PROD-FUR-27,Bookcases Model 1,Furniture,Bookcases,Central,Madhya Pradesh,1,5894.54,1651.99
+ORD-2024-10292,2024-05-17,CUST-288,Customer 227,Consumer,PROD-TEC-13,Laptops Model 6,Technology,Laptops,East,West Bengal,5,16485.35,1883.8
+ORD-2024-10293,2024-11-17,CUST-120,Customer 128,Corporate,PROD-FUR-75,Tables Model 6,Furniture,Tables,Central,Madhya Pradesh,2,10097.66,3466.16
+ORD-2024-10294,2024-02-22,CUST-329,Customer 147,Home Office,PROD-TEC-24,Laptops Model 4,Technology,Laptops,Central,Madhya Pradesh,3,20880.9,3108.78
+ORD-2024-10295,2024-07-15,CUST-336,Customer 39,Consumer,PROD-OFF-14,Paper Model 9,Office Supplies,Paper,North,Delhi,1,4713.06,977.38
+ORD-2024-10296,2024-06-12,CUST-170,Customer 212,Consumer,PROD-OFF-83,Art Model 6,Office Supplies,Art,South,Karnataka,6,28684.8,9387.98
+ORD-2024-10297,2024-01-24,CUST-345,Customer 103,Consumer,PROD-TEC-69,Accessories Model 5,Technology,Accessories,North,Delhi,3,12969.39,2843.66
+ORD-2024-10298,2024-10-15,CUST-301,Customer 78,Home Office,PROD-FUR-89,Tables Model 4,Furniture,Tables,North,Delhi,8,3163.52,424.48
+ORD-2024-10299,2024-10-06,CUST-295,Customer 204,Consumer,PROD-FUR-29,Tables Model 1,Furniture,Tables,Central,Madhya Pradesh,8,147676.88,42750.86
+ORD-2024-10300,2024-01-05,CUST-344,Customer 86,Consumer,PROD-FUR-94,Chairs Model 7,Furniture,Chairs,South,Karnataka,6,71135.64,19009.89
+ORD-2024-10301,2024-09-08,CUST-347,Customer 16,Consumer,PROD-OFF-45,Storage Model 2,Office Supplies,Storage,North,Delhi,4,39676.44,5725.52
+ORD-2024-10302,2024-02-13,CUST-249,Customer 25,Home Office,PROD-TEC-27,Phones Model 7,Technology,Phones,Central,Madhya Pradesh,7,91283.22,16483.27
+ORD-2024-10303,2024-05-01,CUST-175,Customer 67,Corporate,PROD-TEC-60,Accessories Model 6,Technology,Accessories,Central,Madhya Pradesh,1,8188.44,2786.84
+ORD-2024-10304,2024-10-26,CUST-128,Customer 40,Consumer,PROD-FUR-31,Tables Model 8,Furniture,Tables,East,West Bengal,4,6452.2,869.32
+ORD-2024-10305,2024-04-16,CUST-216,Customer 79,Corporate,PROD-FUR-43,Tables Model 2,Furniture,Tables,West,Maharashtra,2,20061.24,6829.88
+ORD-2024-10306,2024-03-16,CUST-124,Customer 183,Consumer,PROD-TEC-55,Phones Model 7,Technology,Phones,East,West Bengal,1,4174.13,1299.3
+ORD-2024-10307,2024-07-26,CUST-319,Customer 116,Home Office,PROD-OFF-80,Paper Model 4,Office Supplies,Paper,East,West Bengal,5,76083.2,9658.33
+ORD-2024-10308,2024-04-23,CUST-134,Customer 51,Corporate,PROD-TEC-57,Laptops Model 2,Technology,Laptops,North,Delhi,3,7399.56,715.17
+ORD-2024-10309,2024-11-26,CUST-214,Customer 208,Consumer,PROD-OFF-21,Storage Model 6,Office Supplies,Storage,North,Delhi,1,18448.2,2460.85
+ORD-2024-10310,2024-07-21,CUST-228,Customer 8,Corporate,PROD-TEC-97,Phones Model 7,Technology,Phones,West,Maharashtra,1,3315.8,779.04
+ORD-2024-10311,2024-03-17,CUST-109,Customer 158,Home Office,PROD-TEC-88,Laptops Model 4,Technology,Laptops,South,Karnataka,3,15805.26,3167.74
+ORD-2024-10312,2024-02-14,CUST-172,Customer 99,Consumer,PROD-OFF-63,Storage Model 4,Office Supplies,Storage,West,Maharashtra,7,114524.97,23974.47
+ORD-2024-10313,2024-07-02,CUST-223,Customer 140,Corporate,PROD-OFF-54,Binders Model 9,Office Supplies,Binders,Central,Madhya Pradesh,1,18306.62,5329.37
+ORD-2024-10314,2024-01-16,CUST-330,Customer 208,Corporate,PROD-FUR-17,Tables Model 8,Furniture,Tables,East,West Bengal,3,2176.95,525.13
+ORD-2024-10315,2024-12-02,CUST-162,Customer 69,Home Office,PROD-OFF-17,Storage Model 4,Office Supplies,Storage,Central,Madhya Pradesh,4,72100.52,7717.37
+ORD-2024-10316,2024-12-23,CUST-192,Customer 234,Home Office,PROD-OFF-13,Art Model 6,Office Supplies,Art,East,West Bengal,3,10391.49,2493.75
+ORD-2024-10317,2024-09-09,CUST-239,Customer 80,Consumer,PROD-OFF-72,Binders Model 1,Office Supplies,Binders,Central,Madhya Pradesh,4,62078.88,18549.69
+ORD-2024-10318,2024-06-18,CUST-335,Customer 158,Consumer,PROD-TEC-26,Phones Model 6,Technology,Phones,South,Karnataka,4,2454.76,513.18
+ORD-2024-10319,2024-03-13,CUST-299,Customer 29,Home Office,PROD-OFF-56,Binders Model 2,Office Supplies,Binders,East,West Bengal,1,649.91,154.93
+ORD-2024-10320,2024-03-21,CUST-288,Customer 243,Corporate,PROD-FUR-91,Bookcases Model 8,Furniture,Bookcases,West,Maharashtra,2,12784.48,2136.32
+ORD-2024-10321,2024-03-30,CUST-197,Customer 79,Home Office,PROD-OFF-98,Storage Model 5,Office Supplies,Storage,South,Karnataka,6,25944.48,6201.16
+ORD-2024-10322,2024-10-17,CUST-109,Customer 47,Home Office,PROD-TEC-50,Phones Model 4,Technology,Phones,North,Delhi,7,110434.17,31818.76
+ORD-2024-10323,2024-06-26,CUST-182,Customer 43,Home Office,PROD-OFF-21,Paper Model 6,Office Supplies,Paper,West,Maharashtra,3,18881.46,1907.17
+ORD-2024-10324,2024-05-11,CUST-302,Customer 28,Home Office,PROD-FUR-10,Chairs Model 1,Furniture,Chairs,East,West Bengal,4,19216.48,1889.07
+ORD-2024-10325,2024-07-12,CUST-190,Customer 140,Corporate,PROD-FUR-22,Tables Model 8,Furniture,Tables,West,Maharashtra,3,49179.21,10481.67
+ORD-2024-10326,2024-05-30,CUST-106,Customer 82,Corporate,PROD-OFF-23,Binders Model 2,Office Supplies,Binders,South,Karnataka,8,12761.6,3935.11
+ORD-2024-10327,2024-02-17,CUST-187,Customer 153,Home Office,PROD-FUR-71,Chairs Model 1,Furniture,Chairs,West,Maharashtra,3,40826.19,9296.23
+ORD-2024-10328,2024-04-15,CUST-350,Customer 49,Corporate,PROD-FUR-99,Bookcases Model 9,Furniture,Bookcases,South,Karnataka,7,21819.98,2342.15
+ORD-2024-10329,2024-10-19,CUST-241,Customer 216,Corporate,PROD-OFF-29,Storage Model 1,Office Supplies,Storage,East,West Bengal,5,22926.3,2141.35
+ORD-2024-10330,2024-11-03,CUST-223,Customer 52,Consumer,PROD-FUR-13,Chairs Model 4,Furniture,Chairs,West,Maharashtra,2,11251.06,2911.16
+ORD-2024-10331,2024-07-22,CUST-221,Customer 126,Home Office,PROD-TEC-43,Accessories Model 2,Technology,Accessories,East,West Bengal,2,17785.32,1977.5
+ORD-2024-10332,2024-08-16,CUST-112,Customer 68,Corporate,PROD-OFF-69,Art Model 5,Office Supplies,Art,South,Karnataka,6,98461.44,17697.31
+ORD-2024-10333,2024-02-19,CUST-122,Customer 172,Corporate,PROD-TEC-79,Laptops Model 7,Technology,Laptops,Central,Madhya Pradesh,1,3008.13,806.32
+ORD-2024-10334,2024-08-02,CUST-348,Customer 138,Home Office,PROD-OFF-70,Binders Model 4,Office Supplies,Binders,Central,Madhya Pradesh,1,15594.55,4693.48
+ORD-2024-10335,2024-09-14,CUST-247,Customer 231,Home Office,PROD-FUR-83,Tables Model 3,Furniture,Tables,North,Delhi,7,117079.76,31946.68
+ORD-2024-10336,2024-03-05,CUST-111,Customer 109,Consumer,PROD-TEC-97,Laptops Model 7,Technology,Laptops,South,Karnataka,3,53976.03,16100.21
+ORD-2024-10337,2024-02-04,CUST-123,Customer 100,Home Office,PROD-TEC-60,Accessories Model 9,Technology,Accessories,South,Karnataka,5,30427.15,8407.56
+ORD-2024-10338,2024-12-24,CUST-260,Customer 151,Home Office,PROD-FUR-63,Tables Model 2,Furniture,Tables,Central,Madhya Pradesh,8,135905.6,11326.13
+ORD-2024-10339,2024-02-21,CUST-302,Customer 74,Home Office,PROD-FUR-54,Chairs Model 7,Furniture,Chairs,South,Karnataka,2,34259.88,7945.71
+ORD-2024-10340,2024-03-14,CUST-259,Customer 156,Home Office,PROD-FUR-98,Tables Model 7,Furniture,Tables,West,Maharashtra,8,7470.0,1153.08
+ORD-2024-10341,2024-05-17,CUST-330,Customer 96,Consumer,PROD-TEC-53,Laptops Model 5,Technology,Laptops,East,West Bengal,4,4598.24,957.85
+ORD-2024-10342,2024-06-02,CUST-350,Customer 191,Corporate,PROD-FUR-51,Tables Model 5,Furniture,Tables,West,Maharashtra,2,35996.12,5095.2
+ORD-2024-10343,2024-07-27,CUST-290,Customer 125,Home Office,PROD-OFF-57,Art Model 1,Office Supplies,Art,Central,Madhya Pradesh,2,7359.66,1008.83
+ORD-2024-10344,2024-09-25,CUST-326,Customer 146,Consumer,PROD-OFF-32,Binders Model 4,Office Supplies,Binders,North,Delhi,5,65998.2,12467.98
+ORD-2024-10345,2024-12-26,CUST-151,Customer 71,Corporate,PROD-TEC-69,Phones Model 9,Technology,Phones,South,Karnataka,1,8580.19,2813.17
+ORD-2024-10346,2024-08-16,CUST-146,Customer 246,Corporate,PROD-FUR-85,Bookcases Model 9,Furniture,Bookcases,North,Delhi,1,4665.37,988.93
+ORD-2024-10347,2024-05-25,CUST-108,Customer 99,Consumer,PROD-FUR-30,Tables Model 4,Furniture,Tables,South,Karnataka,5,69592.7,18510.94
+ORD-2024-10348,2024-01-11,CUST-322,Customer 200,Home Office,PROD-TEC-11,Accessories Model 8,Technology,Accessories,South,Karnataka,4,20643.12,3933.9
+ORD-2024-10349,2024-06-05,CUST-283,Customer 248,Home Office,PROD-TEC-92,Accessories Model 5,Technology,Accessories,South,Karnataka,1,4333.8,1058.54
+ORD-2024-10350,2024-12-12,CUST-234,Customer 212,Home Office,PROD-FUR-60,Tables Model 2,Furniture,Tables,East,West Bengal,8,38791.84,7991.45
+ORD-2024-10351,2024-02-02,CUST-187,Customer 71,Home Office,PROD-TEC-51,Accessories Model 5,Technology,Accessories,East,West Bengal,5,28485.95,3110.33
+ORD-2024-10352,2024-01-30,CUST-307,Customer 220,Home Office,PROD-FUR-61,Bookcases Model 6,Furniture,Bookcases,East,West Bengal,4,11944.84,3424.32
+ORD-2024-10353,2024-08-02,CUST-204,Customer 100,Home Office,PROD-OFF-14,Binders Model 4,Office Supplies,Binders,North,Delhi,8,147630.48,22151.23
+ORD-2024-10354,2024-09-16,CUST-177,Customer 217,Consumer,PROD-FUR-94,Bookcases Model 9,Furniture,Bookcases,South,Karnataka,8,134352.88,35120.45
+ORD-2024-10355,2024-10-13,CUST-296,Customer 234,Consumer,PROD-TEC-97,Laptops Model 6,Technology,Laptops,North,Delhi,8,20679.84,3098.58
+ORD-2024-10356,2024-08-03,CUST-302,Customer 228,Corporate,PROD-OFF-57,Paper Model 5,Office Supplies,Paper,South,Karnataka,6,25954.38,8183.07
+ORD-2024-10357,2024-10-25,CUST-249,Customer 242,Home Office,PROD-OFF-19,Storage Model 8,Office Supplies,Storage,West,Maharashtra,2,17674.58,5548.51
+ORD-2024-10358,2024-03-18,CUST-136,Customer 52,Corporate,PROD-TEC-62,Accessories Model 8,Technology,Accessories,North,Delhi,7,69436.85,13299.86
+ORD-2024-10359,2024-03-31,CUST-181,Customer 163,Consumer,PROD-TEC-10,Laptops Model 8,Technology,Laptops,South,Karnataka,2,18296.7,4581.11
+ORD-2024-10360,2024-02-15,CUST-134,Customer 158,Corporate,PROD-FUR-91,Chairs Model 7,Furniture,Chairs,South,Karnataka,3,27554.34,7885.05
+ORD-2024-10361,2024-07-10,CUST-344,Customer 4,Corporate,PROD-FUR-77,Tables Model 4,Furniture,Tables,West,Maharashtra,7,2346.47,525.89
+ORD-2024-10362,2024-06-08,CUST-134,Customer 27,Corporate,PROD-TEC-74,Accessories Model 5,Technology,Accessories,North,Delhi,4,17517.4,5549.27
+ORD-2024-10363,2024-09-23,CUST-253,Customer 135,Corporate,PROD-TEC-65,Phones Model 3,Technology,Phones,North,Delhi,5,87797.3,17831.64
+ORD-2024-10364,2024-07-25,CUST-105,Customer 59,Consumer,PROD-FUR-26,Tables Model 4,Furniture,Tables,East,West Bengal,4,13036.48,4235.05
+ORD-2024-10365,2024-01-20,CUST-197,Customer 225,Home Office,PROD-OFF-42,Paper Model 9,Office Supplies,Paper,Central,Madhya Pradesh,3,7493.13,2038.13
+ORD-2024-10366,2024-01-11,CUST-113,Customer 177,Consumer,PROD-OFF-63,Paper Model 8,Office Supplies,Paper,Central,Madhya Pradesh,1,12330.95,3162.44
+ORD-2024-10367,2024-12-21,CUST-276,Customer 162,Consumer,PROD-FUR-48,Chairs Model 7,Furniture,Chairs,Central,Madhya Pradesh,5,44538.65,5404.51
+ORD-2024-10368,2024-08-02,CUST-313,Customer 231,Consumer,PROD-OFF-75,Paper Model 2,Office Supplies,Paper,Central,Madhya Pradesh,5,58080.3,15634.99
+ORD-2024-10369,2024-05-14,CUST-313,Customer 134,Consumer,PROD-FUR-55,Chairs Model 7,Furniture,Chairs,North,Delhi,8,31002.4,4152.22
+ORD-2024-10370,2024-09-03,CUST-185,Customer 61,Consumer,PROD-FUR-11,Chairs Model 2,Furniture,Chairs,North,Delhi,8,134912.08,35861.66
+ORD-2024-10371,2024-02-08,CUST-286,Customer 186,Consumer,PROD-TEC-42,Accessories Model 4,Technology,Accessories,West,Maharashtra,3,52732.17,15317.22
+ORD-2024-10372,2024-01-21,CUST-319,Customer 75,Corporate,PROD-FUR-96,Tables Model 6,Furniture,Tables,East,West Bengal,8,9311.68,2789.39
+ORD-2024-10373,2024-01-05,CUST-319,Customer 36,Home Office,PROD-FUR-92,Bookcases Model 3,Furniture,Bookcases,North,Delhi,2,31570.48,10114.51
+ORD-2024-10374,2024-06-24,CUST-147,Customer 30,Corporate,PROD-FUR-61,Tables Model 8,Furniture,Tables,West,Maharashtra,5,81410.9,8556.03
+ORD-2024-10375,2024-02-27,CUST-134,Customer 179,Home Office,PROD-FUR-17,Tables Model 3,Furniture,Tables,West,Maharashtra,7,84640.15,24982.86
+ORD-2024-10376,2024-04-02,CUST-257,Customer 98,Corporate,PROD-TEC-88,Laptops Model 1,Technology,Laptops,Central,Madhya Pradesh,8,119130.64,31351.15
+ORD-2024-10377,2024-01-24,CUST-117,Customer 67,Home Office,PROD-OFF-50,Binders Model 1,Office Supplies,Binders,West,Maharashtra,8,18488.88,3532.24
+ORD-2024-10378,2024-09-03,CUST-189,Customer 170,Home Office,PROD-OFF-92,Binders Model 7,Office Supplies,Binders,East,West Bengal,2,16298.94,4501.7
+ORD-2024-10379,2024-09-15,CUST-318,Customer 121,Corporate,PROD-TEC-31,Accessories Model 2,Technology,Accessories,Central,Madhya Pradesh,1,462.52,153.69
+ORD-2024-10380,2024-04-24,CUST-241,Customer 165,Corporate,PROD-FUR-61,Tables Model 4,Furniture,Tables,South,Karnataka,6,107730.9,10083.04
+ORD-2024-10381,2024-06-10,CUST-131,Customer 128,Home Office,PROD-TEC-93,Laptops Model 1,Technology,Laptops,West,Maharashtra,8,14850.88,3186.75
+ORD-2024-10382,2024-02-16,CUST-303,Customer 155,Home Office,PROD-TEC-91,Laptops Model 5,Technology,Laptops,West,Maharashtra,1,10417.64,833.89
+ORD-2024-10383,2024-04-24,CUST-317,Customer 117,Corporate,PROD-OFF-81,Binders Model 8,Office Supplies,Binders,West,Maharashtra,6,41286.0,3907.9
+ORD-2024-10384,2024-01-02,CUST-188,Customer 91,Home Office,PROD-OFF-47,Storage Model 9,Office Supplies,Storage,West,Maharashtra,2,4056.46,1046.18
+ORD-2024-10385,2024-07-28,CUST-128,Customer 66,Home Office,PROD-OFF-35,Storage Model 4,Office Supplies,Storage,North,Delhi,1,16618.01,3538.87
+ORD-2024-10386,2024-06-22,CUST-128,Customer 194,Corporate,PROD-TEC-15,Laptops Model 2,Technology,Laptops,South,Karnataka,8,122384.88,16088.26
+ORD-2024-10387,2024-01-25,CUST-242,Customer 240,Corporate,PROD-FUR-84,Tables Model 8,Furniture,Tables,Central,Madhya Pradesh,3,53521.05,4344.37
+ORD-2024-10388,2024-07-17,CUST-269,Customer 154,Home Office,PROD-OFF-51,Binders Model 9,Office Supplies,Binders,Central,Madhya Pradesh,3,40744.59,4671.9
+ORD-2024-10389,2024-05-30,CUST-216,Customer 207,Consumer,PROD-FUR-27,Tables Model 7,Furniture,Tables,Central,Madhya Pradesh,4,20972.48,7134.21
+ORD-2024-10390,2024-11-19,CUST-156,Customer 52,Consumer,PROD-OFF-89,Storage Model 5,Office Supplies,Storage,Central,Madhya Pradesh,6,79450.26,26424.22
+ORD-2024-10391,2024-06-14,CUST-282,Customer 30,Corporate,PROD-OFF-81,Storage Model 8,Office Supplies,Storage,South,Karnataka,3,28338.18,7579.45
+ORD-2024-10392,2024-01-07,CUST-234,Customer 28,Consumer,PROD-OFF-58,Art Model 3,Office Supplies,Art,Central,Madhya Pradesh,5,81319.8,15779.65
+ORD-2024-10393,2024-05-26,CUST-275,Customer 65,Consumer,PROD-TEC-17,Accessories Model 5,Technology,Accessories,North,Delhi,4,20489.4,5984.82
+ORD-2024-10394,2024-12-11,CUST-290,Customer 144,Consumer,PROD-TEC-92,Accessories Model 9,Technology,Accessories,North,Delhi,6,90635.88,9758.73
+ORD-2024-10395,2024-07-14,CUST-200,Customer 107,Home Office,PROD-FUR-50,Chairs Model 9,Furniture,Chairs,Central,Madhya Pradesh,5,64480.4,5976.34
+ORD-2024-10396,2024-08-14,CUST-313,Customer 58,Home Office,PROD-TEC-92,Phones Model 6,Technology,Phones,East,West Bengal,4,46301.0,13466.63
+ORD-2024-10397,2024-02-08,CUST-148,Customer 247,Consumer,PROD-OFF-75,Binders Model 2,Office Supplies,Binders,South,Karnataka,5,42204.35,14582.97
+ORD-2024-10398,2024-10-26,CUST-317,Customer 66,Consumer,PROD-FUR-52,Chairs Model 8,Furniture,Chairs,West,Maharashtra,5,52039.6,5990.69
+ORD-2024-10399,2024-11-16,CUST-258,Customer 216,Home Office,PROD-OFF-48,Binders Model 8,Office Supplies,Binders,North,Delhi,3,51592.41,12441.91
+ORD-2024-10400,2024-09-23,CUST-118,Customer 202,Home Office,PROD-OFF-30,Storage Model 7,Office Supplies,Storage,North,Delhi,6,59030.76,19975.22
+ORD-2024-10401,2024-06-18,CUST-185,Customer 93,Corporate,PROD-OFF-37,Art Model 9,Office Supplies,Art,North,Delhi,6,25721.16,3539.37
+ORD-2024-10402,2024-11-24,CUST-258,Customer 236,Home Office,PROD-FUR-41,Bookcases Model 1,Furniture,Bookcases,North,Delhi,2,24916.26,4991.48
+ORD-2024-10403,2024-05-24,CUST-107,Customer 234,Home Office,PROD-OFF-57,Storage Model 9,Office Supplies,Storage,West,Maharashtra,2,14584.48,3294.11
+ORD-2024-10404,2024-06-13,CUST-232,Customer 22,Consumer,PROD-OFF-31,Art Model 9,Office Supplies,Art,West,Maharashtra,1,5659.92,1448.44
+ORD-2024-10405,2024-12-16,CUST-209,Customer 214,Consumer,PROD-OFF-36,Paper Model 9,Office Supplies,Paper,North,Delhi,4,49934.48,14424.43
+ORD-2024-10406,2024-01-20,CUST-123,Customer 19,Consumer,PROD-OFF-32,Art Model 5,Office Supplies,Art,North,Delhi,3,2050.47,560.92
+ORD-2024-10407,2024-08-18,CUST-262,Customer 104,Corporate,PROD-OFF-50,Paper Model 1,Office Supplies,Paper,Central,Madhya Pradesh,4,67502.0,12829.49
+ORD-2024-10408,2024-10-26,CUST-112,Customer 180,Consumer,PROD-FUR-55,Bookcases Model 9,Furniture,Bookcases,North,Delhi,1,11955.97,2952.58
+ORD-2024-10409,2024-07-14,CUST-202,Customer 211,Home Office,PROD-TEC-13,Laptops Model 8,Technology,Laptops,East,West Bengal,2,10775.38,3558.1
+ORD-2024-10410,2024-10-06,CUST-176,Customer 246,Home Office,PROD-TEC-28,Accessories Model 5,Technology,Accessories,South,Karnataka,3,41634.78,12287.59
+ORD-2024-10411,2024-11-01,CUST-201,Customer 138,Home Office,PROD-OFF-20,Storage Model 5,Office Supplies,Storage,North,Delhi,3,7497.12,609.95
+ORD-2024-10412,2024-09-19,CUST-137,Customer 42,Consumer,PROD-TEC-38,Accessories Model 5,Technology,Accessories,East,West Bengal,4,31123.76,7917.93
+ORD-2024-10413,2024-10-08,CUST-219,Customer 166,Home Office,PROD-TEC-19,Phones Model 5,Technology,Phones,South,Karnataka,1,15787.83,5237.45
+ORD-2024-10414,2024-06-18,CUST-192,Customer 33,Home Office,PROD-OFF-93,Paper Model 4,Office Supplies,Paper,East,West Bengal,2,7705.74,1824.42
+ORD-2024-10415,2024-08-18,CUST-185,Customer 158,Home Office,PROD-TEC-49,Laptops Model 3,Technology,Laptops,Central,Madhya Pradesh,2,33354.32,5530.22
+ORD-2024-10416,2024-04-23,CUST-283,Customer 190,Home Office,PROD-OFF-65,Storage Model 5,Office Supplies,Storage,East,West Bengal,7,23293.69,3833.4
+ORD-2024-10417,2024-06-05,CUST-225,Customer 142,Consumer,PROD-FUR-32,Chairs Model 2,Furniture,Chairs,East,West Bengal,8,69575.84,12305.2
+ORD-2024-10418,2024-02-09,CUST-287,Customer 20,Consumer,PROD-FUR-74,Chairs Model 1,Furniture,Chairs,Central,Madhya Pradesh,4,20216.12,6455.22
+ORD-2024-10419,2024-10-05,CUST-329,Customer 139,Corporate,PROD-OFF-93,Art Model 3,Office Supplies,Art,Central,Madhya Pradesh,4,67160.16,15375.0
+ORD-2024-10420,2024-02-16,CUST-202,Customer 94,Home Office,PROD-FUR-11,Tables Model 4,Furniture,Tables,South,Karnataka,5,13466.65,2899.41
+ORD-2024-10421,2024-10-16,CUST-269,Customer 224,Consumer,PROD-OFF-71,Binders Model 6,Office Supplies,Binders,Central,Madhya Pradesh,3,25180.56,3232.41
+ORD-2024-10422,2024-01-22,CUST-272,Customer 53,Home Office,PROD-TEC-56,Phones Model 7,Technology,Phones,West,Maharashtra,4,5588.88,1004.59
+ORD-2024-10423,2024-12-26,CUST-348,Customer 134,Home Office,PROD-FUR-45,Tables Model 5,Furniture,Tables,North,Delhi,1,18145.76,3039.4
+ORD-2024-10424,2024-02-09,CUST-233,Customer 65,Corporate,PROD-OFF-38,Binders Model 9,Office Supplies,Binders,West,Maharashtra,7,48416.69,12414.08
+ORD-2024-10425,2024-01-04,CUST-229,Customer 226,Consumer,PROD-FUR-66,Tables Model 3,Furniture,Tables,East,West Bengal,8,117728.0,37618.38
+ORD-2024-10426,2024-07-04,CUST-255,Customer 184,Consumer,PROD-TEC-94,Phones Model 4,Technology,Phones,Central,Madhya Pradesh,5,20550.95,2681.17
+ORD-2024-10427,2024-10-29,CUST-142,Customer 166,Corporate,PROD-FUR-12,Tables Model 4,Furniture,Tables,North,Delhi,8,100583.52,21055.72
+ORD-2024-10428,2024-10-20,CUST-138,Customer 15,Consumer,PROD-TEC-43,Phones Model 3,Technology,Phones,Central,Madhya Pradesh,3,8126.13,1774.86
+ORD-2024-10429,2024-05-25,CUST-343,Customer 22,Consumer,PROD-OFF-67,Art Model 8,Office Supplies,Art,Central,Madhya Pradesh,1,16282.79,4503.06
+ORD-2024-10430,2024-04-03,CUST-260,Customer 169,Home Office,PROD-FUR-43,Chairs Model 3,Furniture,Chairs,South,Karnataka,7,78507.17,23124.0
+ORD-2024-10431,2024-02-25,CUST-105,Customer 52,Home Office,PROD-OFF-74,Storage Model 7,Office Supplies,Storage,West,Maharashtra,2,8888.2,1636.09
+ORD-2024-10432,2024-01-20,CUST-325,Customer 201,Home Office,PROD-TEC-74,Accessories Model 2,Technology,Accessories,North,Delhi,3,26803.83,6593.26
+ORD-2024-10433,2024-11-28,CUST-211,Customer 134,Corporate,PROD-TEC-57,Laptops Model 1,Technology,Laptops,South,Karnataka,1,16619.68,4806.66
+ORD-2024-10434,2024-10-28,CUST-306,Customer 190,Home Office,PROD-OFF-83,Art Model 2,Office Supplies,Art,South,Karnataka,8,117275.12,21453.59
+ORD-2024-10435,2024-02-12,CUST-173,Customer 154,Home Office,PROD-FUR-62,Chairs Model 5,Furniture,Chairs,East,West Bengal,8,113815.36,37072.29
+ORD-2024-10436,2024-04-15,CUST-277,Customer 206,Corporate,PROD-TEC-62,Phones Model 6,Technology,Phones,North,Delhi,2,19471.3,3529.33
+ORD-2024-10437,2024-10-16,CUST-194,Customer 157,Corporate,PROD-TEC-97,Phones Model 7,Technology,Phones,West,Maharashtra,5,25093.9,5639.81
+ORD-2024-10438,2024-09-04,CUST-165,Customer 79,Home Office,PROD-TEC-54,Laptops Model 7,Technology,Laptops,Central,Madhya Pradesh,8,28093.04,6488.24
+ORD-2024-10439,2024-03-23,CUST-126,Customer 55,Home Office,PROD-OFF-61,Binders Model 6,Office Supplies,Binders,North,Delhi,4,33601.44,9032.54
+ORD-2024-10440,2024-02-16,CUST-311,Customer 38,Corporate,PROD-OFF-86,Paper Model 7,Office Supplies,Paper,South,Karnataka,7,124973.87,10176.43
+ORD-2024-10441,2024-07-15,CUST-339,Customer 103,Home Office,PROD-TEC-93,Phones Model 9,Technology,Phones,East,West Bengal,4,28070.96,6861.6
+ORD-2024-10442,2024-11-23,CUST-227,Customer 113,Consumer,PROD-FUR-35,Bookcases Model 9,Furniture,Bookcases,Central,Madhya Pradesh,1,17509.31,5278.39
+ORD-2024-10443,2024-07-03,CUST-162,Customer 168,Consumer,PROD-FUR-30,Chairs Model 2,Furniture,Chairs,North,Delhi,4,45908.88,12027.51
+ORD-2024-10444,2024-01-08,CUST-289,Customer 181,Consumer,PROD-FUR-21,Tables Model 9,Furniture,Tables,East,West Bengal,7,53546.36,7179.7
+ORD-2024-10445,2024-04-25,CUST-256,Customer 247,Consumer,PROD-FUR-68,Bookcases Model 7,Furniture,Bookcases,Central,Madhya Pradesh,6,39548.52,11872.03
+ORD-2024-10446,2024-02-07,CUST-229,Customer 76,Corporate,PROD-OFF-24,Paper Model 9,Office Supplies,Paper,East,West Bengal,3,23040.63,2505.57
+ORD-2024-10447,2024-10-15,CUST-224,Customer 198,Consumer,PROD-FUR-53,Bookcases Model 8,Furniture,Bookcases,Central,Madhya Pradesh,5,64595.0,22016.24
+ORD-2024-10448,2024-07-14,CUST-263,Customer 202,Consumer,PROD-OFF-96,Art Model 4,Office Supplies,Art,Central,Madhya Pradesh,1,9045.96,1353.38
+ORD-2024-10449,2024-05-27,CUST-124,Customer 103,Home Office,PROD-FUR-53,Tables Model 2,Furniture,Tables,East,West Bengal,1,13039.94,1970.39
+ORD-2024-10450,2024-05-17,CUST-147,Customer 243,Home Office,PROD-OFF-97,Binders Model 4,Office Supplies,Binders,West,Maharashtra,6,40212.42,12926.9
+ORD-2024-10451,2024-04-15,CUST-159,Customer 52,Consumer,PROD-FUR-89,Bookcases Model 6,Furniture,Bookcases,South,Karnataka,4,54686.32,17261.22
+ORD-2024-10452,2024-11-10,CUST-102,Customer 196,Home Office,PROD-TEC-15,Phones Model 8,Technology,Phones,North,Delhi,2,25167.14,6521.42
+ORD-2024-10453,2024-10-21,CUST-323,Customer 71,Corporate,PROD-FUR-33,Bookcases Model 9,Furniture,Bookcases,East,West Bengal,8,133125.68,42316.2
+ORD-2024-10454,2024-09-01,CUST-341,Customer 139,Consumer,PROD-FUR-74,Tables Model 6,Furniture,Tables,South,Karnataka,3,3714.6,1098.79
+ORD-2024-10455,2024-08-23,CUST-181,Customer 177,Consumer,PROD-FUR-11,Bookcases Model 4,Furniture,Bookcases,South,Karnataka,8,144570.08,38820.83
+ORD-2024-10456,2024-04-05,CUST-241,Customer 68,Consumer,PROD-FUR-44,Bookcases Model 8,Furniture,Bookcases,North,Delhi,6,41095.44,12850.44
+ORD-2024-10457,2024-12-24,CUST-293,Customer 96,Corporate,PROD-OFF-61,Storage Model 5,Office Supplies,Storage,East,West Bengal,3,28057.65,3839.51
+ORD-2024-10458,2024-02-21,CUST-285,Customer 70,Consumer,PROD-FUR-81,Chairs Model 7,Furniture,Chairs,Central,Madhya Pradesh,3,54365.16,14418.9
+ORD-2024-10459,2024-08-03,CUST-228,Customer 35,Home Office,PROD-FUR-76,Chairs Model 9,Furniture,Chairs,South,Karnataka,3,26646.03,2201.77
+ORD-2024-10460,2024-01-25,CUST-202,Customer 26,Home Office,PROD-OFF-30,Storage Model 1,Office Supplies,Storage,West,Maharashtra,5,24151.4,7530.3
+ORD-2024-10461,2024-07-03,CUST-193,Customer 144,Home Office,PROD-TEC-42,Laptops Model 6,Technology,Laptops,West,Maharashtra,2,16919.7,2882.39
+ORD-2024-10462,2024-04-11,CUST-248,Customer 148,Home Office,PROD-TEC-93,Laptops Model 9,Technology,Laptops,North,Delhi,6,96476.88,32806.14
+ORD-2024-10463,2024-08-16,CUST-328,Customer 21,Corporate,PROD-TEC-88,Laptops Model 5,Technology,Laptops,East,West Bengal,6,75214.62,15917.17
+ORD-2024-10464,2024-08-03,CUST-262,Customer 157,Home Office,PROD-FUR-61,Bookcases Model 2,Furniture,Bookcases,South,Karnataka,3,35821.8,11846.73
+ORD-2024-10465,2024-05-16,CUST-255,Customer 166,Corporate,PROD-TEC-44,Phones Model 8,Technology,Phones,East,West Bengal,4,23884.2,6121.84
+ORD-2024-10466,2024-01-12,CUST-133,Customer 187,Consumer,PROD-FUR-94,Bookcases Model 5,Furniture,Bookcases,Central,Madhya Pradesh,8,62442.4,8095.61
+ORD-2024-10467,2024-08-30,CUST-241,Customer 14,Consumer,PROD-OFF-60,Paper Model 9,Office Supplies,Paper,South,Karnataka,3,22488.24,2379.24
+ORD-2024-10468,2024-07-18,CUST-180,Customer 59,Consumer,PROD-TEC-46,Phones Model 8,Technology,Phones,East,West Bengal,3,5366.04,1779.0
+ORD-2024-10469,2024-06-15,CUST-322,Customer 122,Corporate,PROD-OFF-79,Binders Model 5,Office Supplies,Binders,South,Karnataka,3,2314.29,599.77
+ORD-2024-10470,2024-11-21,CUST-325,Customer 145,Corporate,PROD-OFF-77,Art Model 9,Office Supplies,Art,South,Karnataka,3,33097.98,6727.72
+ORD-2024-10471,2024-07-06,CUST-206,Customer 67,Consumer,PROD-FUR-48,Tables Model 1,Furniture,Tables,West,Maharashtra,4,59743.68,11907.05
+ORD-2024-10472,2024-12-18,CUST-337,Customer 126,Corporate,PROD-TEC-48,Accessories Model 1,Technology,Accessories,South,Karnataka,6,32900.46,7385.39
+ORD-2024-10473,2024-04-06,CUST-206,Customer 226,Home Office,PROD-FUR-65,Tables Model 7,Furniture,Tables,Central,Madhya Pradesh,4,59164.0,13490.42
+ORD-2024-10474,2024-11-16,CUST-162,Customer 133,Home Office,PROD-TEC-98,Phones Model 5,Technology,Phones,West,Maharashtra,7,29930.67,3034.57
+ORD-2024-10475,2024-04-03,CUST-135,Customer 75,Consumer,PROD-FUR-91,Bookcases Model 8,Furniture,Bookcases,Central,Madhya Pradesh,5,38927.5,12084.66
+ORD-2024-10476,2024-01-26,CUST-349,Customer 137,Consumer,PROD-OFF-33,Art Model 2,Office Supplies,Art,East,West Bengal,8,29417.28,2507.43
+ORD-2024-10477,2024-03-18,CUST-104,Customer 127,Consumer,PROD-FUR-53,Tables Model 7,Furniture,Tables,South,Karnataka,8,108157.6,15451.27
+ORD-2024-10478,2024-02-11,CUST-316,Customer 193,Consumer,PROD-FUR-17,Tables Model 5,Furniture,Tables,East,West Bengal,8,103752.48,9189.26
+ORD-2024-10479,2024-05-08,CUST-310,Customer 98,Consumer,PROD-FUR-25,Chairs Model 4,Furniture,Chairs,Central,Madhya Pradesh,8,28514.16,9176.96
+ORD-2024-10480,2024-02-18,CUST-234,Customer 171,Consumer,PROD-FUR-70,Tables Model 7,Furniture,Tables,South,Karnataka,1,3885.03,1082.13
+ORD-2024-10481,2024-10-08,CUST-234,Customer 32,Corporate,PROD-OFF-71,Storage Model 5,Office Supplies,Storage,East,West Bengal,3,35196.75,3216.64
+ORD-2024-10482,2024-08-10,CUST-184,Customer 4,Consumer,PROD-TEC-45,Laptops Model 2,Technology,Laptops,North,Delhi,4,72049.0,10354.22
+ORD-2024-10483,2024-12-18,CUST-253,Customer 40,Corporate,PROD-FUR-21,Chairs Model 4,Furniture,Chairs,North,Delhi,1,10854.66,2892.8
+ORD-2024-10484,2024-11-16,CUST-116,Customer 16,Corporate,PROD-TEC-92,Laptops Model 3,Technology,Laptops,North,Delhi,6,103427.94,36115.25
+ORD-2024-10485,2024-11-26,CUST-294,Customer 89,Corporate,PROD-OFF-34,Paper Model 1,Office Supplies,Paper,South,Karnataka,8,35970.48,12411.7
+ORD-2024-10486,2024-08-12,CUST-244,Customer 76,Home Office,PROD-OFF-99,Art Model 8,Office Supplies,Art,East,West Bengal,3,14475.63,1312.39
+ORD-2024-10487,2024-11-02,CUST-335,Customer 221,Home Office,PROD-TEC-30,Accessories Model 2,Technology,Accessories,South,Karnataka,6,36943.08,7627.51
+ORD-2024-10488,2024-08-20,CUST-101,Customer 199,Home Office,PROD-OFF-74,Binders Model 7,Office Supplies,Binders,West,Maharashtra,5,76021.95,17198.72
+ORD-2024-10489,2024-02-02,CUST-269,Customer 248,Home Office,PROD-OFF-59,Binders Model 4,Office Supplies,Binders,North,Delhi,6,86473.8,12493.07
+ORD-2024-10490,2024-11-24,CUST-183,Customer 29,Consumer,PROD-OFF-76,Art Model 2,Office Supplies,Art,Central,Madhya Pradesh,3,34313.91,5733.92
+ORD-2024-10491,2024-02-20,CUST-109,Customer 147,Home Office,PROD-TEC-59,Phones Model 8,Technology,Phones,South,Karnataka,1,3937.94,831.1
+ORD-2024-10492,2024-01-07,CUST-339,Customer 236,Consumer,PROD-OFF-93,Storage Model 8,Office Supplies,Storage,North,Delhi,6,25669.14,7028.68
+ORD-2024-10493,2024-07-31,CUST-311,Customer 95,Home Office,PROD-TEC-17,Laptops Model 5,Technology,Laptops,North,Delhi,6,62603.16,20867.25
+ORD-2024-10494,2024-09-22,CUST-125,Customer 26,Home Office,PROD-OFF-39,Paper Model 9,Office Supplies,Paper,North,Delhi,5,8361.6,1156.35
+ORD-2024-10495,2024-10-12,CUST-292,Customer 143,Corporate,PROD-FUR-23,Chairs Model 6,Furniture,Chairs,South,Karnataka,4,42612.0,14310.21
+ORD-2024-10496,2024-07-24,CUST-230,Customer 87,Home Office,PROD-OFF-30,Art Model 9,Office Supplies,Art,West,Maharashtra,2,6588.54,847.99
+ORD-2024-10497,2024-07-09,CUST-206,Customer 196,Home Office,PROD-OFF-65,Art Model 6,Office Supplies,Art,East,West Bengal,6,61733.88,21554.36
+ORD-2024-10498,2024-05-10,CUST-193,Customer 247,Corporate,PROD-OFF-67,Binders Model 7,Office Supplies,Binders,Central,Madhya Pradesh,4,28379.6,6486.57
+ORD-2024-10499,2024-06-03,CUST-102,Customer 77,Consumer,PROD-TEC-37,Accessories Model 6,Technology,Accessories,North,Delhi,5,55613.35,12221.29
+ORD-2024-10500,2024-03-20,CUST-136,Customer 68,Corporate,PROD-TEC-84,Accessories Model 4,Technology,Accessories,East,West Bengal,3,5912.22,1207.87
+ORD-2024-10501,2024-04-21,CUST-288,Customer 20,Home Office,PROD-TEC-51,Laptops Model 8,Technology,Laptops,East,West Bengal,2,21322.78,4982.01
+ORD-2024-10502,2024-10-22,CUST-198,Customer 21,Consumer,PROD-TEC-52,Laptops Model 6,Technology,Laptops,Central,Madhya Pradesh,2,22225.94,3580.74
+ORD-2024-10503,2024-01-06,CUST-263,Customer 200,Home Office,PROD-FUR-58,Tables Model 1,Furniture,Tables,North,Delhi,4,55580.56,17194.35
+ORD-2024-10504,2024-09-14,CUST-279,Customer 57,Consumer,PROD-FUR-16,Bookcases Model 7,Furniture,Bookcases,North,Delhi,6,60622.32,7298.12
+ORD-2024-10505,2024-07-20,CUST-138,Customer 34,Corporate,PROD-FUR-20,Bookcases Model 8,Furniture,Bookcases,Central,Madhya Pradesh,2,8606.12,1361.84
+ORD-2024-10506,2024-08-10,CUST-299,Customer 179,Consumer,PROD-OFF-27,Paper Model 8,Office Supplies,Paper,Central,Madhya Pradesh,7,35291.76,6620.82
+ORD-2024-10507,2024-11-11,CUST-289,Customer 135,Consumer,PROD-OFF-41,Binders Model 2,Office Supplies,Binders,West,Maharashtra,7,85074.71,11310.41
+ORD-2024-10508,2024-07-06,CUST-190,Customer 49,Corporate,PROD-FUR-54,Tables Model 1,Furniture,Tables,East,West Bengal,2,4607.34,883.08
+ORD-2024-10509,2024-04-29,CUST-152,Customer 176,Corporate,PROD-FUR-29,Chairs Model 2,Furniture,Chairs,East,West Bengal,8,92984.56,18496.97
+ORD-2024-10510,2024-05-27,CUST-104,Customer 88,Home Office,PROD-TEC-24,Accessories Model 5,Technology,Accessories,North,Delhi,4,70272.68,23205.23
+ORD-2024-10511,2024-04-14,CUST-240,Customer 134,Corporate,PROD-FUR-80,Tables Model 8,Furniture,Tables,North,Delhi,6,24386.52,5493.34
+ORD-2024-10512,2024-01-23,CUST-166,Customer 44,Consumer,PROD-OFF-46,Binders Model 4,Office Supplies,Binders,North,Delhi,7,76228.88,19754.92
+ORD-2024-10513,2024-07-17,CUST-270,Customer 70,Home Office,PROD-OFF-94,Storage Model 6,Office Supplies,Storage,North,Delhi,8,97594.64,8027.18
+ORD-2024-10514,2024-02-20,CUST-332,Customer 81,Corporate,PROD-TEC-86,Phones Model 9,Technology,Phones,East,West Bengal,7,31281.81,5717.98
+ORD-2024-10515,2024-01-21,CUST-164,Customer 237,Home Office,PROD-TEC-49,Phones Model 6,Technology,Phones,South,Karnataka,8,83860.4,22840.78
+ORD-2024-10516,2024-11-16,CUST-178,Customer 61,Home Office,PROD-FUR-45,Tables Model 1,Furniture,Tables,South,Karnataka,1,6578.73,1151.39
+ORD-2024-10517,2024-04-25,CUST-139,Customer 88,Corporate,PROD-OFF-94,Storage Model 3,Office Supplies,Storage,West,Maharashtra,1,17480.49,5878.01
+ORD-2024-10518,2024-08-06,CUST-349,Customer 80,Home Office,PROD-TEC-52,Accessories Model 8,Technology,Accessories,West,Maharashtra,4,31465.32,7384.36
+ORD-2024-10519,2024-04-13,CUST-321,Customer 36,Corporate,PROD-OFF-98,Binders Model 9,Office Supplies,Binders,South,Karnataka,3,32561.43,8618.79
+ORD-2024-10520,2024-03-01,CUST-148,Customer 82,Consumer,PROD-TEC-13,Laptops Model 6,Technology,Laptops,South,Karnataka,3,18132.93,4179.31
+ORD-2024-10521,2024-11-22,CUST-339,Customer 190,Corporate,PROD-FUR-29,Tables Model 4,Furniture,Tables,East,West Bengal,8,110859.04,33463.75
+ORD-2024-10522,2024-05-16,CUST-256,Customer 146,Home Office,PROD-TEC-39,Phones Model 4,Technology,Phones,South,Karnataka,1,14164.67,3473.67
+ORD-2024-10523,2024-03-09,CUST-229,Customer 217,Home Office,PROD-TEC-70,Accessories Model 6,Technology,Accessories,North,Delhi,6,10202.58,2964.39
+ORD-2024-10524,2024-01-17,CUST-205,Customer 196,Consumer,PROD-TEC-44,Laptops Model 7,Technology,Laptops,West,Maharashtra,8,22076.88,2918.13
+ORD-2024-10525,2024-08-12,CUST-322,Customer 158,Corporate,PROD-TEC-98,Accessories Model 6,Technology,Accessories,South,Karnataka,4,5827.96,1925.08
+ORD-2024-10526,2024-07-13,CUST-285,Customer 81,Corporate,PROD-FUR-88,Chairs Model 9,Furniture,Chairs,West,Maharashtra,7,100911.44,24636.63
+ORD-2024-10527,2024-01-22,CUST-325,Customer 63,Home Office,PROD-OFF-78,Paper Model 7,Office Supplies,Paper,Central,Madhya Pradesh,2,16983.76,5151.05
+ORD-2024-10528,2024-01-26,CUST-149,Customer 75,Corporate,PROD-OFF-60,Paper Model 5,Office Supplies,Paper,Central,Madhya Pradesh,7,67685.17,16939.91
+ORD-2024-10529,2024-12-19,CUST-233,Customer 232,Consumer,PROD-FUR-69,Tables Model 8,Furniture,Tables,South,Karnataka,7,39362.12,12916.24
+ORD-2024-10530,2024-12-22,CUST-240,Customer 35,Corporate,PROD-TEC-62,Accessories Model 6,Technology,Accessories,Central,Madhya Pradesh,2,7061.66,1681.18
+ORD-2024-10531,2024-04-13,CUST-326,Customer 117,Consumer,PROD-FUR-42,Chairs Model 6,Furniture,Chairs,South,Karnataka,8,88186.08,24022.88
+ORD-2024-10532,2024-07-04,CUST-122,Customer 135,Home Office,PROD-OFF-59,Binders Model 9,Office Supplies,Binders,North,Delhi,2,4667.02,939.65
+ORD-2024-10533,2024-06-20,CUST-245,Customer 224,Home Office,PROD-OFF-29,Binders Model 3,Office Supplies,Binders,West,Maharashtra,7,7359.03,928.26
+ORD-2024-10534,2024-08-16,CUST-174,Customer 161,Consumer,PROD-TEC-25,Phones Model 3,Technology,Phones,North,Delhi,7,41104.98,11391.99
+ORD-2024-10535,2024-09-12,CUST-240,Customer 207,Consumer,PROD-TEC-87,Phones Model 8,Technology,Phones,Central,Madhya Pradesh,5,2363.95,506.74
+ORD-2024-10536,2024-11-03,CUST-254,Customer 2,Consumer,PROD-TEC-80,Phones Model 5,Technology,Phones,Central,Madhya Pradesh,8,68245.84,13601.83
+ORD-2024-10537,2024-01-19,CUST-138,Customer 219,Consumer,PROD-OFF-95,Binders Model 5,Office Supplies,Binders,North,Delhi,3,8867.04,2273.37
+ORD-2024-10538,2024-12-10,CUST-173,Customer 157,Home Office,PROD-FUR-98,Chairs Model 9,Furniture,Chairs,North,Delhi,2,15718.92,2014.02
+ORD-2024-10539,2024-06-02,CUST-183,Customer 95,Corporate,PROD-TEC-18,Laptops Model 7,Technology,Laptops,Central,Madhya Pradesh,6,103497.06,10882.1
+ORD-2024-10540,2024-05-20,CUST-185,Customer 135,Corporate,PROD-OFF-77,Paper Model 4,Office Supplies,Paper,East,West Bengal,8,21643.68,5790.71
+ORD-2024-10541,2024-11-18,CUST-236,Customer 23,Corporate,PROD-OFF-98,Binders Model 5,Office Supplies,Binders,Central,Madhya Pradesh,1,2244.77,621.86
+ORD-2024-10542,2024-06-30,CUST-338,Customer 34,Home Office,PROD-FUR-82,Bookcases Model 8,Furniture,Bookcases,East,West Bengal,5,49191.95,17151.1
+ORD-2024-10543,2024-05-28,CUST-150,Customer 1,Consumer,PROD-OFF-13,Art Model 8,Office Supplies,Art,West,Maharashtra,3,49130.58,7017.56
+ORD-2024-10544,2024-10-13,CUST-307,Customer 164,Consumer,PROD-OFF-11,Paper Model 4,Office Supplies,Paper,South,Karnataka,7,54643.75,9296.21
+ORD-2024-10545,2024-06-14,CUST-297,Customer 2,Consumer,PROD-OFF-97,Storage Model 6,Office Supplies,Storage,East,West Bengal,2,11733.7,2543.94
+ORD-2024-10546,2024-06-22,CUST-337,Customer 173,Corporate,PROD-FUR-70,Tables Model 1,Furniture,Tables,Central,Madhya Pradesh,1,15434.78,2043.32
+ORD-2024-10547,2024-10-01,CUST-330,Customer 86,Corporate,PROD-OFF-62,Binders Model 1,Office Supplies,Binders,West,Maharashtra,3,35089.23,11258.58
+ORD-2024-10548,2024-10-22,CUST-276,Customer 85,Corporate,PROD-OFF-18,Storage Model 3,Office Supplies,Storage,Central,Madhya Pradesh,6,62291.88,5298.17
+ORD-2024-10549,2024-10-19,CUST-256,Customer 100,Consumer,PROD-FUR-86,Chairs Model 2,Furniture,Chairs,East,West Bengal,7,81786.74,25145.3
+ORD-2024-10550,2024-05-01,CUST-196,Customer 116,Corporate,PROD-FUR-37,Bookcases Model 9,Furniture,Bookcases,East,West Bengal,1,5204.83,538.36
+ORD-2024-10551,2024-02-17,CUST-214,Customer 130,Consumer,PROD-FUR-71,Chairs Model 9,Furniture,Chairs,North,Delhi,6,87451.38,25361.2
+ORD-2024-10552,2024-06-16,CUST-137,Customer 197,Consumer,PROD-TEC-76,Phones Model 3,Technology,Phones,East,West Bengal,8,108936.4,24116.29
+ORD-2024-10553,2024-02-29,CUST-102,Customer 80,Consumer,PROD-TEC-97,Accessories Model 2,Technology,Accessories,North,Delhi,8,58587.84,18367.21
+ORD-2024-10554,2024-06-08,CUST-106,Customer 148,Corporate,PROD-FUR-91,Tables Model 4,Furniture,Tables,North,Delhi,2,19501.08,5029.83
+ORD-2024-10555,2024-08-13,CUST-272,Customer 31,Corporate,PROD-FUR-29,Chairs Model 3,Furniture,Chairs,South,Karnataka,5,26494.25,4402.56
+ORD-2024-10556,2024-06-12,CUST-170,Customer 37,Home Office,PROD-FUR-46,Chairs Model 4,Furniture,Chairs,North,Delhi,2,8040.08,1403.68
+ORD-2024-10557,2024-01-15,CUST-221,Customer 232,Home Office,PROD-TEC-16,Phones Model 2,Technology,Phones,East,West Bengal,6,60693.18,5686.71
+ORD-2024-10558,2024-10-30,CUST-262,Customer 215,Home Office,PROD-FUR-99,Chairs Model 8,Furniture,Chairs,North,Delhi,7,51817.36,14004.31
+ORD-2024-10559,2024-12-09,CUST-308,Customer 137,Consumer,PROD-OFF-69,Storage Model 3,Office Supplies,Storage,East,West Bengal,6,91009.92,24798.62
+ORD-2024-10560,2024-08-26,CUST-221,Customer 60,Consumer,PROD-TEC-28,Accessories Model 5,Technology,Accessories,West,Maharashtra,2,17128.82,4535.87
+ORD-2024-10561,2024-08-20,CUST-225,Customer 8,Consumer,PROD-FUR-70,Tables Model 2,Furniture,Tables,South,Karnataka,6,87871.26,27964.95
+ORD-2024-10562,2024-10-21,CUST-133,Customer 131,Consumer,PROD-FUR-61,Tables Model 2,Furniture,Tables,West,Maharashtra,3,16203.6,2821.47
+ORD-2024-10563,2024-07-30,CUST-162,Customer 159,Consumer,PROD-FUR-80,Bookcases Model 3,Furniture,Bookcases,North,Delhi,5,49863.05,9385.25
+ORD-2024-10564,2024-08-08,CUST-301,Customer 112,Home Office,PROD-FUR-53,Tables Model 9,Furniture,Tables,North,Delhi,6,24302.1,6498.29
+ORD-2024-10565,2024-09-06,CUST-130,Customer 152,Home Office,PROD-OFF-69,Binders Model 6,Office Supplies,Binders,South,Karnataka,2,27486.9,7482.36
+ORD-2024-10566,2024-11-02,CUST-128,Customer 176,Home Office,PROD-OFF-58,Paper Model 6,Office Supplies,Paper,West,Maharashtra,3,17614.95,3339.17
+ORD-2024-10567,2024-10-24,CUST-332,Customer 194,Home Office,PROD-FUR-10,Bookcases Model 3,Furniture,Bookcases,North,Delhi,2,8442.82,992.09
+ORD-2024-10568,2024-04-10,CUST-153,Customer 175,Corporate,PROD-OFF-48,Binders Model 5,Office Supplies,Binders,West,Maharashtra,5,36835.9,8694.8
+ORD-2024-10569,2024-09-18,CUST-204,Customer 217,Consumer,PROD-FUR-47,Bookcases Model 1,Furniture,Bookcases,East,West Bengal,2,21769.54,5335.77
+ORD-2024-10570,2024-07-02,CUST-129,Customer 221,Corporate,PROD-FUR-13,Bookcases Model 4,Furniture,Bookcases,North,Delhi,1,13086.21,3946.85
+ORD-2024-10571,2024-07-26,CUST-198,Customer 112,Home Office,PROD-FUR-37,Bookcases Model 3,Furniture,Bookcases,Central,Madhya Pradesh,7,81621.12,22215.55
+ORD-2024-10572,2024-08-01,CUST-140,Customer 74,Home Office,PROD-FUR-26,Chairs Model 3,Furniture,Chairs,South,Karnataka,7,109485.11,19409.27
+ORD-2024-10573,2024-08-11,CUST-350,Customer 35,Consumer,PROD-TEC-27,Phones Model 7,Technology,Phones,North,Delhi,3,40243.32,8507.81
+ORD-2024-10574,2024-08-05,CUST-242,Customer 210,Corporate,PROD-FUR-59,Bookcases Model 6,Furniture,Bookcases,Central,Madhya Pradesh,7,81369.96,16492.59
+ORD-2024-10575,2024-05-01,CUST-283,Customer 129,Corporate,PROD-TEC-62,Phones Model 9,Technology,Phones,West,Maharashtra,1,10797.38,3332.47
+ORD-2024-10576,2024-02-27,CUST-249,Customer 124,Home Office,PROD-OFF-20,Storage Model 3,Office Supplies,Storage,North,Delhi,1,10618.73,2870.44
+ORD-2024-10577,2024-05-05,CUST-221,Customer 162,Home Office,PROD-OFF-94,Storage Model 2,Office Supplies,Storage,West,Maharashtra,2,19602.52,4797.11
+ORD-2024-10578,2024-01-06,CUST-221,Customer 117,Home Office,PROD-OFF-70,Storage Model 6,Office Supplies,Storage,Central,Madhya Pradesh,1,16740.43,3757.54
+ORD-2024-10579,2024-11-01,CUST-292,Customer 78,Home Office,PROD-FUR-82,Tables Model 5,Furniture,Tables,East,West Bengal,5,16535.1,4425.85
+ORD-2024-10580,2024-05-29,CUST-308,Customer 189,Home Office,PROD-TEC-13,Accessories Model 5,Technology,Accessories,West,Maharashtra,3,32114.07,8259.94
+ORD-2024-10581,2024-03-08,CUST-258,Customer 72,Corporate,PROD-FUR-42,Chairs Model 1,Furniture,Chairs,South,Karnataka,2,31577.76,4895.16
+ORD-2024-10582,2024-12-03,CUST-215,Customer 95,Consumer,PROD-OFF-43,Paper Model 4,Office Supplies,Paper,Central,Madhya Pradesh,3,50579.7,14138.1
+ORD-2024-10583,2024-03-15,CUST-253,Customer 240,Consumer,PROD-FUR-73,Chairs Model 7,Furniture,Chairs,Central,Madhya Pradesh,1,6506.98,668.84
+ORD-2024-10584,2024-06-25,CUST-114,Customer 165,Corporate,PROD-FUR-24,Chairs Model 1,Furniture,Chairs,West,Maharashtra,3,12294.42,3421.26
+ORD-2024-10585,2024-09-29,CUST-160,Customer 98,Home Office,PROD-TEC-59,Laptops Model 8,Technology,Laptops,West,Maharashtra,8,45999.6,12947.08
+ORD-2024-10586,2024-08-17,CUST-198,Customer 174,Corporate,PROD-FUR-77,Chairs Model 1,Furniture,Chairs,Central,Madhya Pradesh,7,3265.5,1078.76
+ORD-2024-10587,2024-05-19,CUST-186,Customer 70,Corporate,PROD-TEC-22,Accessories Model 5,Technology,Accessories,East,West Bengal,7,79739.52,20417.93
+ORD-2024-10588,2024-04-09,CUST-234,Customer 87,Home Office,PROD-OFF-98,Art Model 3,Office Supplies,Art,West,Maharashtra,4,54604.88,13048.14
+ORD-2024-10589,2024-02-20,CUST-235,Customer 27,Home Office,PROD-FUR-67,Bookcases Model 6,Furniture,Bookcases,North,Delhi,1,15428.33,1284.09
+ORD-2024-10590,2024-02-17,CUST-115,Customer 241,Home Office,PROD-TEC-94,Accessories Model 4,Technology,Accessories,East,West Bengal,5,18868.5,1630.22
+ORD-2024-10591,2024-12-02,CUST-296,Customer 231,Home Office,PROD-OFF-82,Paper Model 3,Office Supplies,Paper,North,Delhi,2,31760.1,3654.79
+ORD-2024-10592,2024-02-08,CUST-264,Customer 117,Corporate,PROD-TEC-64,Accessories Model 6,Technology,Accessories,South,Karnataka,5,28129.4,7266.64
+ORD-2024-10593,2024-06-19,CUST-116,Customer 67,Corporate,PROD-FUR-32,Chairs Model 8,Furniture,Chairs,North,Delhi,5,72160.9,13231.11
+ORD-2024-10594,2024-03-14,CUST-239,Customer 197,Corporate,PROD-TEC-37,Laptops Model 2,Technology,Laptops,South,Karnataka,7,24545.99,5224.75
+ORD-2024-10595,2024-05-08,CUST-299,Customer 115,Consumer,PROD-FUR-73,Bookcases Model 3,Furniture,Bookcases,East,West Bengal,2,1772.42,175.49
+ORD-2024-10596,2024-07-19,CUST-248,Customer 1,Home Office,PROD-OFF-72,Paper Model 8,Office Supplies,Paper,North,Delhi,7,35787.29,9627.31
+ORD-2024-10597,2024-09-03,CUST-132,Customer 146,Home Office,PROD-FUR-55,Tables Model 6,Furniture,Tables,North,Delhi,4,1241.44,419.14
+ORD-2024-10598,2024-02-16,CUST-194,Customer 137,Corporate,PROD-OFF-20,Storage Model 8,Office Supplies,Storage,West,Maharashtra,1,11788.97,3995.08
+ORD-2024-10599,2024-12-04,CUST-149,Customer 77,Home Office,PROD-FUR-59,Bookcases Model 2,Furniture,Bookcases,South,Karnataka,3,31107.54,10614.78
+ORD-2024-10600,2024-04-07,CUST-136,Customer 10,Consumer,PROD-OFF-13,Storage Model 4,Office Supplies,Storage,West,Maharashtra,2,32810.32,6504.83
+ORD-2024-10601,2024-08-18,CUST-348,Customer 5,Consumer,PROD-FUR-53,Tables Model 1,Furniture,Tables,North,Delhi,5,46846.2,15952.89
+ORD-2024-10602,2024-12-07,CUST-234,Customer 118,Home Office,PROD-FUR-78,Bookcases Model 3,Furniture,Bookcases,North,Delhi,7,16848.37,5019.43
+ORD-2024-10603,2024-01-10,CUST-221,Customer 233,Home Office,PROD-OFF-15,Binders Model 4,Office Supplies,Binders,North,Delhi,1,13672.14,2898.52
+ORD-2024-10604,2024-02-19,CUST-217,Customer 157,Consumer,PROD-OFF-85,Binders Model 2,Office Supplies,Binders,North,Delhi,3,35388.21,11474.94
+ORD-2024-10605,2024-06-21,CUST-308,Customer 214,Home Office,PROD-TEC-96,Phones Model 7,Technology,Phones,West,Maharashtra,4,5607.04,755.34
+ORD-2024-10606,2024-04-19,CUST-296,Customer 12,Home Office,PROD-FUR-32,Chairs Model 6,Furniture,Chairs,Central,Madhya Pradesh,3,18357.06,6249.97
+ORD-2024-10607,2024-07-08,CUST-242,Customer 43,Corporate,PROD-TEC-41,Phones Model 1,Technology,Phones,East,West Bengal,3,42225.87,5294.01
+ORD-2024-10608,2024-09-06,CUST-121,Customer 2,Consumer,PROD-TEC-32,Phones Model 2,Technology,Phones,Central,Madhya Pradesh,7,101096.24,8514.34
+ORD-2024-10609,2024-11-23,CUST-170,Customer 134,Corporate,PROD-OFF-62,Storage Model 4,Office Supplies,Storage,West,Maharashtra,8,103084.32,13984.75
+ORD-2024-10610,2024-02-15,CUST-261,Customer 212,Corporate,PROD-TEC-54,Accessories Model 7,Technology,Accessories,North,Delhi,3,40016.64,9814.22
+ORD-2024-10611,2024-02-18,CUST-259,Customer 93,Home Office,PROD-TEC-74,Accessories Model 4,Technology,Accessories,South,Karnataka,4,9578.08,2137.38
+ORD-2024-10612,2024-03-17,CUST-276,Customer 217,Corporate,PROD-FUR-73,Bookcases Model 3,Furniture,Bookcases,South,Karnataka,5,6092.55,672.76
+ORD-2024-10613,2024-08-10,CUST-165,Customer 86,Home Office,PROD-TEC-68,Accessories Model 1,Technology,Accessories,North,Delhi,1,12018.71,1886.55
+ORD-2024-10614,2024-09-20,CUST-130,Customer 19,Consumer,PROD-TEC-66,Accessories Model 6,Technology,Accessories,North,Delhi,3,9402.99,826.03
+ORD-2024-10615,2024-02-20,CUST-161,Customer 189,Corporate,PROD-FUR-35,Chairs Model 7,Furniture,Chairs,East,West Bengal,4,57865.2,9724.58
+ORD-2024-10616,2024-04-20,CUST-338,Customer 157,Corporate,PROD-TEC-32,Phones Model 7,Technology,Phones,West,Maharashtra,8,9933.52,1963.69
+ORD-2024-10617,2024-04-13,CUST-186,Customer 33,Consumer,PROD-FUR-98,Chairs Model 1,Furniture,Chairs,West,Maharashtra,4,47137.56,16187.04
+ORD-2024-10618,2024-06-24,CUST-157,Customer 227,Corporate,PROD-FUR-87,Chairs Model 3,Furniture,Chairs,North,Delhi,8,68952.56,8703.49
+ORD-2024-10619,2024-09-07,CUST-321,Customer 56,Home Office,PROD-OFF-70,Binders Model 8,Office Supplies,Binders,Central,Madhya Pradesh,4,7312.64,2277.03
+ORD-2024-10620,2024-04-23,CUST-329,Customer 238,Home Office,PROD-FUR-29,Chairs Model 1,Furniture,Chairs,West,Maharashtra,4,19091.68,3765.78
+ORD-2024-10621,2024-08-05,CUST-236,Customer 101,Corporate,PROD-FUR-99,Chairs Model 2,Furniture,Chairs,North,Delhi,8,109087.52,23578.0
+ORD-2024-10622,2024-07-27,CUST-344,Customer 56,Consumer,PROD-FUR-55,Tables Model 5,Furniture,Tables,South,Karnataka,2,20884.78,1740.83
+ORD-2024-10623,2024-12-26,CUST-218,Customer 220,Home Office,PROD-TEC-84,Accessories Model 1,Technology,Accessories,North,Delhi,1,9006.04,1461.73
+ORD-2024-10624,2024-11-16,CUST-219,Customer 181,Home Office,PROD-FUR-10,Tables Model 2,Furniture,Tables,South,Karnataka,7,25376.82,8001.79
+ORD-2024-10625,2024-12-23,CUST-343,Customer 157,Home Office,PROD-FUR-83,Bookcases Model 4,Furniture,Bookcases,East,West Bengal,1,5662.77,1604.15
+ORD-2024-10626,2024-12-11,CUST-194,Customer 228,Consumer,PROD-OFF-24,Paper Model 7,Office Supplies,Paper,Central,Madhya Pradesh,6,82065.78,7779.77
+ORD-2024-10627,2024-10-13,CUST-281,Customer 18,Home Office,PROD-FUR-36,Tables Model 3,Furniture,Tables,Central,Madhya Pradesh,1,6921.67,881.28
+ORD-2024-10628,2024-10-24,CUST-324,Customer 246,Home Office,PROD-FUR-36,Chairs Model 4,Furniture,Chairs,Central,Madhya Pradesh,2,24189.9,6751.22
+ORD-2024-10629,2024-06-25,CUST-216,Customer 125,Home Office,PROD-FUR-77,Tables Model 2,Furniture,Tables,East,West Bengal,7,37155.3,3608.14
+ORD-2024-10630,2024-12-10,CUST-343,Customer 178,Consumer,PROD-FUR-34,Bookcases Model 8,Furniture,Bookcases,Central,Madhya Pradesh,5,42493.05,7623.23
+ORD-2024-10631,2024-02-25,CUST-143,Customer 71,Consumer,PROD-TEC-99,Phones Model 3,Technology,Phones,West,Maharashtra,3,16538.4,5594.76
+ORD-2024-10632,2024-10-04,CUST-339,Customer 34,Corporate,PROD-FUR-54,Chairs Model 7,Furniture,Chairs,South,Karnataka,1,5600.34,1914.11
+ORD-2024-10633,2024-04-28,CUST-314,Customer 243,Home Office,PROD-FUR-92,Bookcases Model 6,Furniture,Bookcases,North,Delhi,5,18501.8,1590.23
+ORD-2024-10634,2024-09-28,CUST-316,Customer 141,Corporate,PROD-FUR-68,Bookcases Model 5,Furniture,Bookcases,East,West Bengal,6,54733.26,14218.66
+ORD-2024-10635,2024-07-09,CUST-349,Customer 74,Consumer,PROD-OFF-28,Binders Model 6,Office Supplies,Binders,East,West Bengal,3,43962.42,6208.86
+ORD-2024-10636,2024-03-30,CUST-315,Customer 182,Home Office,PROD-FUR-95,Tables Model 3,Furniture,Tables,South,Karnataka,3,39721.71,6236.97
+ORD-2024-10637,2024-08-13,CUST-167,Customer 95,Consumer,PROD-TEC-36,Phones Model 9,Technology,Phones,North,Delhi,1,18386.36,4323.03
+ORD-2024-10638,2024-03-24,CUST-237,Customer 78,Consumer,PROD-OFF-13,Paper Model 7,Office Supplies,Paper,East,West Bengal,6,17699.88,3559.02
+ORD-2024-10639,2024-10-06,CUST-350,Customer 130,Corporate,PROD-FUR-92,Chairs Model 5,Furniture,Chairs,West,Maharashtra,6,18587.82,6355.93
+ORD-2024-10640,2024-08-14,CUST-187,Customer 177,Consumer,PROD-FUR-71,Tables Model 1,Furniture,Tables,Central,Madhya Pradesh,3,44526.81,12320.87
+ORD-2024-10641,2024-04-22,CUST-215,Customer 92,Consumer,PROD-TEC-51,Accessories Model 1,Technology,Accessories,Central,Madhya Pradesh,2,11745.0,2213.23
+ORD-2024-10642,2024-04-10,CUST-106,Customer 22,Home Office,PROD-OFF-67,Binders Model 2,Office Supplies,Binders,Central,Madhya Pradesh,4,58033.68,16662.38
+ORD-2024-10643,2024-01-29,CUST-333,Customer 171,Corporate,PROD-OFF-60,Art Model 3,Office Supplies,Art,South,Karnataka,8,48392.64,11777.37
+ORD-2024-10644,2024-06-28,CUST-179,Customer 115,Home Office,PROD-OFF-21,Art Model 4,Office Supplies,Art,East,West Bengal,7,49379.19,7745.4
+ORD-2024-10645,2024-08-05,CUST-287,Customer 230,Corporate,PROD-OFF-27,Art Model 2,Office Supplies,Art,West,Maharashtra,8,44140.56,13133.21
+ORD-2024-10646,2024-06-20,CUST-117,Customer 239,Home Office,PROD-TEC-58,Phones Model 2,Technology,Phones,East,West Bengal,8,146303.84,32454.77
+ORD-2024-10647,2024-10-17,CUST-294,Customer 235,Consumer,PROD-TEC-35,Laptops Model 3,Technology,Laptops,East,West Bengal,7,24092.6,4933.5
+ORD-2024-10648,2024-10-26,CUST-178,Customer 127,Home Office,PROD-FUR-69,Tables Model 4,Furniture,Tables,Central,Madhya Pradesh,8,8166.0,2475.01
+ORD-2024-10649,2024-11-21,CUST-221,Customer 32,Home Office,PROD-TEC-95,Phones Model 5,Technology,Phones,South,Karnataka,5,28640.45,7244.6
+ORD-2024-10650,2024-09-09,CUST-349,Customer 18,Home Office,PROD-FUR-56,Chairs Model 8,Furniture,Chairs,West,Maharashtra,4,3076.32,881.29
+ORD-2024-10651,2024-07-10,CUST-232,Customer 188,Home Office,PROD-OFF-12,Art Model 5,Office Supplies,Art,East,West Bengal,8,144241.76,43407.51
+ORD-2024-10652,2024-03-10,CUST-192,Customer 42,Consumer,PROD-TEC-44,Accessories Model 6,Technology,Accessories,North,Delhi,3,18252.54,5788.71
+ORD-2024-10653,2024-02-09,CUST-232,Customer 50,Home Office,PROD-FUR-33,Bookcases Model 2,Furniture,Bookcases,East,West Bengal,1,5539.88,1235.37
+ORD-2024-10654,2024-12-16,CUST-305,Customer 78,Corporate,PROD-OFF-97,Binders Model 6,Office Supplies,Binders,Central,Madhya Pradesh,6,97032.54,29424.34
+ORD-2024-10655,2024-09-22,CUST-173,Customer 96,Corporate,PROD-TEC-62,Accessories Model 6,Technology,Accessories,Central,Madhya Pradesh,6,91653.0,7651.41
+ORD-2024-10656,2024-10-13,CUST-258,Customer 177,Home Office,PROD-TEC-78,Phones Model 9,Technology,Phones,South,Karnataka,3,28310.22,8621.17
+ORD-2024-10657,2024-03-08,CUST-337,Customer 5,Corporate,PROD-OFF-54,Paper Model 5,Office Supplies,Paper,West,Maharashtra,8,135740.56,15131.37
+ORD-2024-10658,2024-06-24,CUST-145,Customer 182,Corporate,PROD-OFF-13,Storage Model 2,Office Supplies,Storage,South,Karnataka,8,131900.08,31836.08
+ORD-2024-10659,2024-02-10,CUST-209,Customer 177,Consumer,PROD-TEC-19,Phones Model 1,Technology,Phones,South,Karnataka,4,23442.28,3203.55
+ORD-2024-10660,2024-09-19,CUST-252,Customer 16,Corporate,PROD-FUR-25,Tables Model 5,Furniture,Tables,North,Delhi,4,8870.68,2609.09
+ORD-2024-10661,2024-11-04,CUST-153,Customer 151,Consumer,PROD-TEC-33,Phones Model 6,Technology,Phones,East,West Bengal,1,14020.54,4083.34
+ORD-2024-10662,2024-03-23,CUST-319,Customer 129,Home Office,PROD-TEC-88,Phones Model 4,Technology,Phones,South,Karnataka,5,87827.25,15274.55
+ORD-2024-10663,2024-05-24,CUST-144,Customer 231,Home Office,PROD-OFF-10,Paper Model 2,Office Supplies,Paper,North,Delhi,1,9901.31,2705.72
+ORD-2024-10664,2024-12-10,CUST-346,Customer 28,Consumer,PROD-TEC-55,Accessories Model 7,Technology,Accessories,West,Maharashtra,6,77945.58,10131.68
+ORD-2024-10665,2024-06-09,CUST-132,Customer 120,Consumer,PROD-FUR-76,Chairs Model 3,Furniture,Chairs,Central,Madhya Pradesh,4,30753.2,8782.52
+ORD-2024-10666,2024-07-16,CUST-173,Customer 117,Home Office,PROD-FUR-49,Tables Model 8,Furniture,Tables,East,West Bengal,1,1751.02,373.5
+ORD-2024-10667,2024-02-05,CUST-330,Customer 216,Corporate,PROD-TEC-96,Accessories Model 6,Technology,Accessories,West,Maharashtra,5,91127.8,17820.01
+ORD-2024-10668,2024-12-12,CUST-122,Customer 31,Consumer,PROD-TEC-60,Phones Model 7,Technology,Phones,West,Maharashtra,2,14967.5,3309.6
+ORD-2024-10669,2024-04-12,CUST-253,Customer 217,Corporate,PROD-OFF-25,Paper Model 4,Office Supplies,Paper,South,Karnataka,2,13775.42,1842.51
+ORD-2024-10670,2024-10-30,CUST-170,Customer 194,Home Office,PROD-FUR-61,Bookcases Model 6,Furniture,Bookcases,West,Maharashtra,5,71039.55,20375.03
+ORD-2024-10671,2024-03-16,CUST-297,Customer 117,Consumer,PROD-FUR-25,Bookcases Model 5,Furniture,Bookcases,Central,Madhya Pradesh,7,127906.1,27894.01
+ORD-2024-10672,2024-02-04,CUST-228,Customer 174,Consumer,PROD-FUR-32,Tables Model 7,Furniture,Tables,South,Karnataka,3,2377.35,663.77
+ORD-2024-10673,2024-02-09,CUST-270,Customer 193,Home Office,PROD-OFF-73,Storage Model 8,Office Supplies,Storage,South,Karnataka,5,58004.45,6149.06
+ORD-2024-10674,2024-10-03,CUST-240,Customer 5,Consumer,PROD-TEC-65,Laptops Model 2,Technology,Laptops,West,Maharashtra,8,75700.0,17142.89
+ORD-2024-10675,2024-03-31,CUST-243,Customer 169,Corporate,PROD-FUR-31,Tables Model 8,Furniture,Tables,East,West Bengal,7,58286.55,5229.17
+ORD-2024-10676,2024-12-11,CUST-226,Customer 169,Home Office,PROD-FUR-97,Chairs Model 9,Furniture,Chairs,East,West Bengal,7,64022.35,7012.57
+ORD-2024-10677,2024-09-10,CUST-252,Customer 249,Corporate,PROD-OFF-88,Art Model 6,Office Supplies,Art,West,Maharashtra,3,28491.0,5290.04
+ORD-2024-10678,2024-07-06,CUST-190,Customer 208,Home Office,PROD-FUR-84,Tables Model 1,Furniture,Tables,North,Delhi,1,11025.96,1263.72
+ORD-2024-10679,2024-07-29,CUST-190,Customer 15,Home Office,PROD-OFF-41,Storage Model 4,Office Supplies,Storage,West,Maharashtra,2,16127.4,5609.52
+ORD-2024-10680,2024-06-05,CUST-130,Customer 87,Consumer,PROD-TEC-12,Accessories Model 9,Technology,Accessories,East,West Bengal,2,33729.2,3294.84
+ORD-2024-10681,2024-05-16,CUST-106,Customer 179,Corporate,PROD-FUR-85,Chairs Model 1,Furniture,Chairs,West,Maharashtra,7,74318.3,24033.1
+ORD-2024-10682,2024-09-07,CUST-126,Customer 177,Home Office,PROD-FUR-36,Tables Model 6,Furniture,Tables,Central,Madhya Pradesh,7,42939.33,4568.14
+ORD-2024-10683,2024-08-11,CUST-152,Customer 128,Home Office,PROD-FUR-19,Bookcases Model 9,Furniture,Bookcases,East,West Bengal,3,34411.83,6128.76
+ORD-2024-10684,2024-04-25,CUST-260,Customer 191,Consumer,PROD-TEC-84,Laptops Model 2,Technology,Laptops,East,West Bengal,1,5676.09,1333.03
+ORD-2024-10685,2024-08-06,CUST-154,Customer 89,Consumer,PROD-OFF-93,Storage Model 5,Office Supplies,Storage,East,West Bengal,2,21174.64,4730.14
+ORD-2024-10686,2024-11-15,CUST-232,Customer 117,Home Office,PROD-OFF-80,Storage Model 3,Office Supplies,Storage,West,Maharashtra,6,23408.4,4415.32
+ORD-2024-10687,2024-08-27,CUST-169,Customer 240,Home Office,PROD-TEC-78,Accessories Model 7,Technology,Accessories,Central,Madhya Pradesh,3,32332.17,4445.58
+ORD-2024-10688,2024-03-18,CUST-292,Customer 176,Corporate,PROD-OFF-65,Paper Model 7,Office Supplies,Paper,Central,Madhya Pradesh,4,27592.04,3308.03
+ORD-2024-10689,2024-03-23,CUST-166,Customer 176,Home Office,PROD-FUR-40,Chairs Model 7,Furniture,Chairs,South,Karnataka,7,35850.92,5646.59
+ORD-2024-10690,2024-06-07,CUST-219,Customer 125,Home Office,PROD-TEC-65,Phones Model 7,Technology,Phones,South,Karnataka,4,3022.4,892.22
+ORD-2024-10691,2024-05-22,CUST-269,Customer 141,Consumer,PROD-OFF-92,Paper Model 1,Office Supplies,Paper,South,Karnataka,3,15680.97,1377.86
+ORD-2024-10692,2024-11-04,CUST-177,Customer 222,Consumer,PROD-OFF-62,Art Model 6,Office Supplies,Art,North,Delhi,1,15937.41,1636.15
+ORD-2024-10693,2024-09-13,CUST-339,Customer 31,Home Office,PROD-OFF-95,Paper Model 9,Office Supplies,Paper,West,Maharashtra,3,13673.25,3201.77
+ORD-2024-10694,2024-06-09,CUST-185,Customer 214,Home Office,PROD-FUR-59,Tables Model 4,Furniture,Tables,North,Delhi,4,44786.96,12932.75
+ORD-2024-10695,2024-08-13,CUST-205,Customer 66,Home Office,PROD-FUR-17,Chairs Model 8,Furniture,Chairs,South,Karnataka,2,6893.14,2356.62
+ORD-2024-10696,2024-05-06,CUST-347,Customer 72,Consumer,PROD-OFF-56,Storage Model 8,Office Supplies,Storage,North,Delhi,6,61259.1,12754.79
+ORD-2024-10697,2024-01-18,CUST-316,Customer 190,Home Office,PROD-OFF-16,Storage Model 4,Office Supplies,Storage,East,West Bengal,1,12028.51,3902.19
+ORD-2024-10698,2024-12-16,CUST-132,Customer 137,Consumer,PROD-FUR-66,Bookcases Model 7,Furniture,Bookcases,West,Maharashtra,5,59554.1,16029.97
+ORD-2024-10699,2024-04-30,CUST-177,Customer 54,Consumer,PROD-TEC-66,Laptops Model 6,Technology,Laptops,East,West Bengal,5,9485.35,2865.82
+ORD-2024-10700,2024-09-08,CUST-221,Customer 189,Corporate,PROD-OFF-52,Art Model 7,Office Supplies,Art,North,Delhi,5,80313.05,24275.7
+ORD-2024-10701,2024-10-07,CUST-289,Customer 84,Corporate,PROD-TEC-98,Phones Model 1,Technology,Phones,East,West Bengal,2,13342.76,3236.57
+ORD-2024-10702,2024-07-24,CUST-152,Customer 161,Corporate,PROD-TEC-50,Accessories Model 2,Technology,Accessories,South,Karnataka,8,117488.8,13716.22
+ORD-2024-10703,2024-06-12,CUST-216,Customer 123,Home Office,PROD-TEC-27,Phones Model 5,Technology,Phones,South,Karnataka,3,47121.09,12494.32
+ORD-2024-10704,2024-07-31,CUST-195,Customer 47,Corporate,PROD-TEC-58,Accessories Model 4,Technology,Accessories,Central,Madhya Pradesh,6,89048.4,11900.36
+ORD-2024-10705,2024-04-11,CUST-168,Customer 180,Consumer,PROD-TEC-16,Phones Model 7,Technology,Phones,Central,Madhya Pradesh,4,67199.68,23050.46
+ORD-2024-10706,2024-03-28,CUST-343,Customer 146,Consumer,PROD-OFF-11,Art Model 9,Office Supplies,Art,Central,Madhya Pradesh,5,14869.15,5035.72
+ORD-2024-10707,2024-05-16,CUST-174,Customer 192,Corporate,PROD-FUR-58,Tables Model 3,Furniture,Tables,West,Maharashtra,2,8693.66,1172.33
+ORD-2024-10708,2024-12-12,CUST-149,Customer 108,Consumer,PROD-FUR-62,Chairs Model 3,Furniture,Chairs,Central,Madhya Pradesh,4,73650.16,11518.97
+ORD-2024-10709,2024-07-08,CUST-250,Customer 176,Home Office,PROD-TEC-68,Laptops Model 2,Technology,Laptops,East,West Bengal,4,46090.64,14978.47
+ORD-2024-10710,2024-04-18,CUST-283,Customer 99,Home Office,PROD-TEC-64,Laptops Model 5,Technology,Laptops,South,Karnataka,6,108196.68,20269.54
+ORD-2024-10711,2024-08-29,CUST-333,Customer 91,Home Office,PROD-TEC-95,Phones Model 1,Technology,Phones,Central,Madhya Pradesh,1,1201.06,398.02
+ORD-2024-10712,2024-07-08,CUST-134,Customer 248,Home Office,PROD-TEC-15,Laptops Model 3,Technology,Laptops,Central,Madhya Pradesh,7,40395.32,7536.48
+ORD-2024-10713,2024-03-08,CUST-123,Customer 82,Home Office,PROD-FUR-77,Chairs Model 7,Furniture,Chairs,Central,Madhya Pradesh,8,137827.76,43695.83
+ORD-2024-10714,2024-05-23,CUST-292,Customer 93,Corporate,PROD-TEC-46,Laptops Model 5,Technology,Laptops,North,Delhi,6,6335.76,725.6
+ORD-2024-10715,2024-09-08,CUST-296,Customer 244,Consumer,PROD-OFF-81,Storage Model 8,Office Supplies,Storage,Central,Madhya Pradesh,6,49217.4,6129.81
+ORD-2024-10716,2024-05-13,CUST-142,Customer 181,Corporate,PROD-TEC-65,Phones Model 2,Technology,Phones,South,Karnataka,1,4444.95,398.64
+ORD-2024-10717,2024-08-22,CUST-227,Customer 29,Home Office,PROD-FUR-28,Chairs Model 2,Furniture,Chairs,West,Maharashtra,6,109775.64,25405.46
+ORD-2024-10718,2024-09-17,CUST-311,Customer 70,Home Office,PROD-FUR-94,Chairs Model 4,Furniture,Chairs,South,Karnataka,5,17734.75,2224.64
+ORD-2024-10719,2024-09-12,CUST-274,Customer 25,Corporate,PROD-OFF-13,Paper Model 5,Office Supplies,Paper,Central,Madhya Pradesh,3,23548.95,2372.45
+ORD-2024-10720,2024-06-14,CUST-140,Customer 8,Consumer,PROD-OFF-68,Paper Model 8,Office Supplies,Paper,West,Maharashtra,6,66142.08,22278.59
+ORD-2024-10721,2024-11-14,CUST-344,Customer 116,Corporate,PROD-FUR-82,Bookcases Model 3,Furniture,Bookcases,East,West Bengal,1,6262.04,575.1
+ORD-2024-10722,2024-10-07,CUST-344,Customer 155,Corporate,PROD-TEC-21,Phones Model 7,Technology,Phones,East,West Bengal,6,88897.08,24964.61
+ORD-2024-10723,2024-03-24,CUST-200,Customer 200,Corporate,PROD-FUR-46,Chairs Model 3,Furniture,Chairs,South,Karnataka,7,13143.83,4076.34
+ORD-2024-10724,2024-12-16,CUST-255,Customer 34,Corporate,PROD-TEC-95,Laptops Model 2,Technology,Laptops,West,Maharashtra,7,95759.86,31491.49
+ORD-2024-10725,2024-05-17,CUST-245,Customer 154,Corporate,PROD-FUR-21,Bookcases Model 7,Furniture,Bookcases,South,Karnataka,8,67034.56,12386.93
+ORD-2024-10726,2024-09-19,CUST-188,Customer 250,Corporate,PROD-FUR-96,Bookcases Model 4,Furniture,Bookcases,South,Karnataka,7,82320.14,8651.5
+ORD-2024-10727,2024-09-01,CUST-177,Customer 39,Consumer,PROD-OFF-97,Binders Model 5,Office Supplies,Binders,West,Maharashtra,2,11110.66,2200.87
+ORD-2024-10728,2024-01-24,CUST-232,Customer 28,Home Office,PROD-TEC-64,Accessories Model 7,Technology,Accessories,West,Maharashtra,5,53128.9,12154.22
+ORD-2024-10729,2024-09-14,CUST-105,Customer 30,Home Office,PROD-TEC-94,Laptops Model 8,Technology,Laptops,Central,Madhya Pradesh,5,33685.5,8020.63
+ORD-2024-10730,2024-06-01,CUST-181,Customer 151,Home Office,PROD-TEC-68,Phones Model 8,Technology,Phones,West,Maharashtra,1,1770.05,560.62
+ORD-2024-10731,2024-11-05,CUST-167,Customer 224,Home Office,PROD-OFF-23,Storage Model 7,Office Supplies,Storage,East,West Bengal,3,12306.0,1244.38
+ORD-2024-10732,2024-09-01,CUST-218,Customer 178,Corporate,PROD-OFF-94,Paper Model 8,Office Supplies,Paper,North,Delhi,7,16655.66,2104.75
+ORD-2024-10733,2024-12-11,CUST-202,Customer 206,Corporate,PROD-FUR-21,Bookcases Model 3,Furniture,Bookcases,Central,Madhya Pradesh,6,77127.54,26227.08
+ORD-2024-10734,2024-04-06,CUST-320,Customer 7,Consumer,PROD-TEC-71,Phones Model 3,Technology,Phones,South,Karnataka,2,30282.84,8113.64
+ORD-2024-10735,2024-03-16,CUST-222,Customer 109,Consumer,PROD-OFF-24,Binders Model 3,Office Supplies,Binders,West,Maharashtra,4,7284.84,2096.76
+ORD-2024-10736,2024-10-26,CUST-163,Customer 52,Corporate,PROD-TEC-82,Accessories Model 7,Technology,Accessories,West,Maharashtra,8,70837.44,22111.56
+ORD-2024-10737,2024-07-31,CUST-318,Customer 127,Home Office,PROD-TEC-84,Laptops Model 9,Technology,Laptops,North,Delhi,2,23509.96,6407.29
+ORD-2024-10738,2024-11-09,CUST-340,Customer 174,Corporate,PROD-FUR-39,Chairs Model 1,Furniture,Chairs,West,Maharashtra,7,63849.38,15297.07
+ORD-2024-10739,2024-11-27,CUST-207,Customer 228,Corporate,PROD-OFF-24,Paper Model 8,Office Supplies,Paper,West,Maharashtra,6,62081.52,9456.21
+ORD-2024-10740,2024-04-08,CUST-221,Customer 89,Corporate,PROD-OFF-39,Storage Model 9,Office Supplies,Storage,West,Maharashtra,7,4408.11,695.44
+ORD-2024-10741,2024-07-18,CUST-346,Customer 107,Home Office,PROD-TEC-93,Accessories Model 6,Technology,Accessories,East,West Bengal,8,21149.12,3367.29
+ORD-2024-10742,2024-12-07,CUST-224,Customer 34,Consumer,PROD-FUR-35,Chairs Model 3,Furniture,Chairs,Central,Madhya Pradesh,4,21619.36,6103.12
+ORD-2024-10743,2024-04-30,CUST-154,Customer 143,Consumer,PROD-OFF-12,Art Model 6,Office Supplies,Art,North,Delhi,7,122225.25,26071.35
+ORD-2024-10744,2024-01-17,CUST-307,Customer 17,Corporate,PROD-FUR-65,Tables Model 2,Furniture,Tables,South,Karnataka,3,46080.18,14814.94
+ORD-2024-10745,2024-06-30,CUST-297,Customer 12,Home Office,PROD-OFF-44,Binders Model 3,Office Supplies,Binders,North,Delhi,4,36504.68,12714.18
+ORD-2024-10746,2024-02-26,CUST-350,Customer 28,Home Office,PROD-OFF-88,Paper Model 2,Office Supplies,Paper,North,Delhi,8,118652.08,40331.59
+ORD-2024-10747,2024-04-15,CUST-334,Customer 93,Consumer,PROD-OFF-47,Paper Model 8,Office Supplies,Paper,Central,Madhya Pradesh,2,6597.18,738.07
+ORD-2024-10748,2024-03-11,CUST-132,Customer 218,Consumer,PROD-OFF-66,Art Model 7,Office Supplies,Art,North,Delhi,3,36178.35,6162.77
+ORD-2024-10749,2024-05-16,CUST-196,Customer 184,Corporate,PROD-TEC-56,Phones Model 4,Technology,Phones,West,Maharashtra,6,32900.04,4153.32
+ORD-2024-10750,2024-07-28,CUST-330,Customer 118,Home Office,PROD-TEC-97,Accessories Model 6,Technology,Accessories,West,Maharashtra,4,11073.6,2168.01
+ORD-2024-10751,2024-02-05,CUST-122,Customer 87,Corporate,PROD-TEC-61,Laptops Model 3,Technology,Laptops,South,Karnataka,1,13346.67,2932.05
+ORD-2024-10752,2024-10-21,CUST-115,Customer 162,Home Office,PROD-FUR-94,Chairs Model 9,Furniture,Chairs,West,Maharashtra,1,12298.22,3113.86
+ORD-2024-10753,2024-06-25,CUST-103,Customer 212,Corporate,PROD-FUR-77,Tables Model 3,Furniture,Tables,West,Maharashtra,5,67091.55,11049.82
+ORD-2024-10754,2024-11-12,CUST-267,Customer 114,Home Office,PROD-OFF-54,Art Model 7,Office Supplies,Art,West,Maharashtra,4,65793.32,16354.71
+ORD-2024-10755,2024-03-05,CUST-234,Customer 139,Corporate,PROD-TEC-37,Laptops Model 2,Technology,Laptops,North,Delhi,1,10058.16,1863.76
+ORD-2024-10756,2024-01-15,CUST-328,Customer 204,Home Office,PROD-OFF-85,Storage Model 5,Office Supplies,Storage,Central,Madhya Pradesh,6,84396.6,10398.28
+ORD-2024-10757,2024-05-12,CUST-261,Customer 130,Corporate,PROD-TEC-25,Laptops Model 1,Technology,Laptops,West,Maharashtra,2,27217.5,8361.97
+ORD-2024-10758,2024-06-22,CUST-161,Customer 207,Home Office,PROD-OFF-84,Paper Model 9,Office Supplies,Paper,West,Maharashtra,5,53484.7,4354.06
+ORD-2024-10759,2024-10-20,CUST-273,Customer 36,Home Office,PROD-OFF-58,Binders Model 9,Office Supplies,Binders,East,West Bengal,5,27213.85,7943.54
+ORD-2024-10760,2024-07-03,CUST-217,Customer 26,Consumer,PROD-OFF-64,Binders Model 7,Office Supplies,Binders,North,Delhi,6,58051.5,7662.21
+ORD-2024-10761,2024-08-16,CUST-120,Customer 95,Home Office,PROD-TEC-77,Phones Model 7,Technology,Phones,North,Delhi,7,115257.03,24041.27
+ORD-2024-10762,2024-12-18,CUST-339,Customer 243,Corporate,PROD-OFF-63,Art Model 3,Office Supplies,Art,East,West Bengal,8,94923.36,33133.78
+ORD-2024-10763,2024-12-26,CUST-232,Customer 221,Home Office,PROD-TEC-25,Accessories Model 4,Technology,Accessories,South,Karnataka,8,105828.0,12163.24
+ORD-2024-10764,2024-03-01,CUST-255,Customer 219,Corporate,PROD-FUR-24,Tables Model 2,Furniture,Tables,North,Delhi,3,52437.81,9424.11
+ORD-2024-10765,2024-06-05,CUST-196,Customer 78,Corporate,PROD-FUR-72,Bookcases Model 1,Furniture,Bookcases,East,West Bengal,1,9790.69,1094.51
+ORD-2024-10766,2024-05-25,CUST-156,Customer 47,Home Office,PROD-TEC-72,Phones Model 1,Technology,Phones,Central,Madhya Pradesh,7,7965.16,2560.39
+ORD-2024-10767,2024-10-20,CUST-180,Customer 145,Corporate,PROD-TEC-53,Accessories Model 7,Technology,Accessories,East,West Bengal,2,32270.56,6220.0
+ORD-2024-10768,2024-08-23,CUST-295,Customer 116,Home Office,PROD-FUR-67,Bookcases Model 3,Furniture,Bookcases,Central,Madhya Pradesh,3,42466.83,9184.99
+ORD-2024-10769,2024-06-22,CUST-239,Customer 12,Home Office,PROD-OFF-66,Storage Model 5,Office Supplies,Storage,North,Delhi,7,51219.28,16547.21
+ORD-2024-10770,2024-06-07,CUST-244,Customer 166,Consumer,PROD-OFF-92,Paper Model 9,Office Supplies,Paper,South,Karnataka,1,10688.9,3152.83
+ORD-2024-10771,2024-08-31,CUST-229,Customer 230,Consumer,PROD-TEC-25,Phones Model 9,Technology,Phones,Central,Madhya Pradesh,1,17720.59,3914.01
+ORD-2024-10772,2024-10-23,CUST-214,Customer 22,Home Office,PROD-TEC-87,Phones Model 6,Technology,Phones,East,West Bengal,4,18905.92,5114.37
+ORD-2024-10773,2024-08-11,CUST-147,Customer 107,Consumer,PROD-FUR-77,Bookcases Model 6,Furniture,Bookcases,North,Delhi,8,127848.24,11030.88
+ORD-2024-10774,2024-05-26,CUST-137,Customer 47,Corporate,PROD-FUR-21,Tables Model 3,Furniture,Tables,North,Delhi,2,36262.2,8205.43
+ORD-2024-10775,2024-01-14,CUST-283,Customer 15,Corporate,PROD-FUR-59,Tables Model 2,Furniture,Tables,South,Karnataka,1,11464.18,1924.02
+ORD-2024-10776,2024-03-02,CUST-114,Customer 52,Consumer,PROD-FUR-86,Chairs Model 4,Furniture,Chairs,West,Maharashtra,6,29743.8,9941.15
+ORD-2024-10777,2024-06-11,CUST-219,Customer 142,Corporate,PROD-FUR-18,Bookcases Model 8,Furniture,Bookcases,Central,Madhya Pradesh,7,123030.39,18787.68
+ORD-2024-10778,2024-12-11,CUST-126,Customer 64,Home Office,PROD-TEC-93,Laptops Model 3,Technology,Laptops,South,Karnataka,1,5162.17,1755.85
+ORD-2024-10779,2024-04-14,CUST-301,Customer 248,Consumer,PROD-FUR-57,Bookcases Model 9,Furniture,Bookcases,West,Maharashtra,8,14250.64,3586.4
+ORD-2024-10780,2024-01-22,CUST-101,Customer 209,Corporate,PROD-TEC-89,Phones Model 5,Technology,Phones,Central,Madhya Pradesh,7,124562.76,28635.87
+ORD-2024-10781,2024-11-02,CUST-165,Customer 215,Home Office,PROD-OFF-58,Binders Model 6,Office Supplies,Binders,North,Delhi,1,17286.5,3633.45
+ORD-2024-10782,2024-10-15,CUST-118,Customer 77,Consumer,PROD-OFF-60,Binders Model 2,Office Supplies,Binders,Central,Madhya Pradesh,5,5400.5,1509.87
+ORD-2024-10783,2024-09-15,CUST-346,Customer 206,Corporate,PROD-TEC-97,Accessories Model 6,Technology,Accessories,Central,Madhya Pradesh,5,81393.0,11145.11
+ORD-2024-10784,2024-06-23,CUST-154,Customer 118,Home Office,PROD-OFF-52,Storage Model 1,Office Supplies,Storage,West,Maharashtra,5,23690.95,8183.23
+ORD-2024-10785,2024-03-29,CUST-206,Customer 143,Home Office,PROD-OFF-72,Binders Model 7,Office Supplies,Binders,North,Delhi,8,2624.8,216.77
+ORD-2024-10786,2024-08-15,CUST-273,Customer 32,Corporate,PROD-OFF-58,Paper Model 6,Office Supplies,Paper,North,Delhi,1,16539.44,4967.38
+ORD-2024-10787,2024-08-15,CUST-103,Customer 57,Home Office,PROD-FUR-12,Chairs Model 5,Furniture,Chairs,North,Delhi,2,17388.28,5786.59
+ORD-2024-10788,2024-04-23,CUST-160,Customer 127,Corporate,PROD-OFF-14,Storage Model 5,Office Supplies,Storage,South,Karnataka,2,30294.26,7537.63
+ORD-2024-10789,2024-11-22,CUST-202,Customer 29,Corporate,PROD-FUR-82,Bookcases Model 9,Furniture,Bookcases,Central,Madhya Pradesh,4,1520.88,525.85
+ORD-2024-10790,2024-12-15,CUST-255,Customer 145,Consumer,PROD-FUR-18,Chairs Model 3,Furniture,Chairs,Central,Madhya Pradesh,4,49168.2,11443.45
+ORD-2024-10791,2024-09-24,CUST-287,Customer 201,Corporate,PROD-OFF-34,Paper Model 1,Office Supplies,Paper,South,Karnataka,5,86437.65,26880.32
+ORD-2024-10792,2024-12-10,CUST-342,Customer 167,Consumer,PROD-OFF-51,Storage Model 7,Office Supplies,Storage,Central,Madhya Pradesh,8,2285.44,446.39
+ORD-2024-10793,2024-01-23,CUST-327,Customer 185,Consumer,PROD-FUR-16,Tables Model 5,Furniture,Tables,North,Delhi,8,74353.92,16332.53
+ORD-2024-10794,2024-02-11,CUST-326,Customer 147,Consumer,PROD-FUR-38,Bookcases Model 7,Furniture,Bookcases,West,Maharashtra,6,2064.96,273.7
+ORD-2024-10795,2024-11-16,CUST-125,Customer 8,Corporate,PROD-TEC-65,Phones Model 1,Technology,Phones,South,Karnataka,3,18775.05,1820.58
+ORD-2024-10796,2024-06-23,CUST-314,Customer 14,Corporate,PROD-OFF-76,Storage Model 4,Office Supplies,Storage,East,West Bengal,4,8872.36,1280.79
+ORD-2024-10797,2024-10-23,CUST-132,Customer 22,Consumer,PROD-TEC-14,Accessories Model 7,Technology,Accessories,Central,Madhya Pradesh,8,113558.4,28258.35
+ORD-2024-10798,2024-01-29,CUST-178,Customer 157,Home Office,PROD-FUR-65,Bookcases Model 2,Furniture,Bookcases,North,Delhi,3,4144.62,1229.48
+ORD-2024-10799,2024-02-19,CUST-259,Customer 193,Corporate,PROD-TEC-39,Accessories Model 1,Technology,Accessories,North,Delhi,1,5632.23,1030.66
+ORD-2024-10800,2024-06-22,CUST-267,Customer 241,Home Office,PROD-FUR-13,Tables Model 8,Furniture,Tables,West,Maharashtra,7,114162.09,28219.98
+ORD-2024-10801,2024-02-04,CUST-252,Customer 203,Consumer,PROD-OFF-83,Storage Model 3,Office Supplies,Storage,Central,Madhya Pradesh,4,8884.48,740.24
+ORD-2024-10802,2024-04-05,CUST-163,Customer 36,Consumer,PROD-OFF-17,Storage Model 3,Office Supplies,Storage,East,West Bengal,7,63248.78,15662.28
+ORD-2024-10803,2024-03-15,CUST-138,Customer 121,Corporate,PROD-FUR-87,Bookcases Model 6,Furniture,Bookcases,West,Maharashtra,6,35575.14,11348.82
+ORD-2024-10804,2024-10-13,CUST-320,Customer 14,Corporate,PROD-FUR-54,Tables Model 4,Furniture,Tables,North,Delhi,3,3888.15,843.41
+ORD-2024-10805,2024-12-21,CUST-278,Customer 120,Home Office,PROD-TEC-98,Accessories Model 6,Technology,Accessories,South,Karnataka,2,12966.64,3375.5
+ORD-2024-10806,2024-08-20,CUST-325,Customer 203,Consumer,PROD-OFF-73,Storage Model 4,Office Supplies,Storage,Central,Madhya Pradesh,5,39455.95,4885.26
+ORD-2024-10807,2024-09-03,CUST-289,Customer 197,Corporate,PROD-TEC-58,Accessories Model 4,Technology,Accessories,South,Karnataka,4,35057.2,4822.03
+ORD-2024-10808,2024-10-11,CUST-130,Customer 37,Corporate,PROD-FUR-66,Chairs Model 4,Furniture,Chairs,North,Delhi,6,2583.18,456.27
+ORD-2024-10809,2024-04-22,CUST-327,Customer 68,Home Office,PROD-OFF-32,Storage Model 6,Office Supplies,Storage,North,Delhi,1,3883.99,608.65
+ORD-2024-10810,2024-02-21,CUST-106,Customer 213,Home Office,PROD-OFF-27,Binders Model 7,Office Supplies,Binders,South,Karnataka,4,2568.92,790.14
+ORD-2024-10811,2024-07-09,CUST-270,Customer 44,Home Office,PROD-OFF-89,Paper Model 7,Office Supplies,Paper,East,West Bengal,4,23270.28,3370.48
+ORD-2024-10812,2024-04-07,CUST-150,Customer 137,Corporate,PROD-OFF-98,Paper Model 6,Office Supplies,Paper,North,Delhi,3,49079.1,5659.53
+ORD-2024-10813,2024-10-27,CUST-149,Customer 219,Home Office,PROD-FUR-47,Bookcases Model 3,Furniture,Bookcases,West,Maharashtra,4,68234.0,19517.12
+ORD-2024-10814,2024-10-26,CUST-327,Customer 126,Consumer,PROD-FUR-20,Chairs Model 8,Furniture,Chairs,North,Delhi,5,80897.7,25070.66
+ORD-2024-10815,2024-09-17,CUST-196,Customer 128,Home Office,PROD-OFF-69,Paper Model 3,Office Supplies,Paper,South,Karnataka,7,97729.59,24839.86
+ORD-2024-10816,2024-05-17,CUST-249,Customer 103,Home Office,PROD-FUR-84,Bookcases Model 1,Furniture,Bookcases,East,West Bengal,8,106484.88,22744.52
+ORD-2024-10817,2024-06-05,CUST-209,Customer 228,Corporate,PROD-TEC-83,Phones Model 3,Technology,Phones,South,Karnataka,8,128022.56,23926.52
+ORD-2024-10818,2024-08-15,CUST-233,Customer 91,Consumer,PROD-FUR-84,Tables Model 1,Furniture,Tables,Central,Madhya Pradesh,2,5403.06,554.83
+ORD-2024-10819,2024-07-28,CUST-195,Customer 206,Corporate,PROD-FUR-50,Bookcases Model 5,Furniture,Bookcases,Central,Madhya Pradesh,6,48158.22,9932.09
+ORD-2024-10820,2024-07-02,CUST-331,Customer 22,Corporate,PROD-FUR-74,Chairs Model 9,Furniture,Chairs,South,Karnataka,8,36133.36,9186.76
+ORD-2024-10821,2024-01-20,CUST-240,Customer 52,Corporate,PROD-OFF-35,Paper Model 6,Office Supplies,Paper,East,West Bengal,4,8183.88,812.37
+ORD-2024-10822,2024-10-05,CUST-334,Customer 67,Consumer,PROD-FUR-48,Tables Model 5,Furniture,Tables,East,West Bengal,4,52511.92,18350.75
+ORD-2024-10823,2024-03-17,CUST-322,Customer 102,Consumer,PROD-FUR-39,Tables Model 4,Furniture,Tables,West,Maharashtra,1,8864.07,1936.04
+ORD-2024-10824,2024-02-13,CUST-181,Customer 217,Consumer,PROD-FUR-64,Chairs Model 7,Furniture,Chairs,Central,Madhya Pradesh,8,107486.48,21989.4
+ORD-2024-10825,2024-03-06,CUST-179,Customer 242,Home Office,PROD-TEC-11,Laptops Model 8,Technology,Laptops,West,Maharashtra,1,7088.28,1672.32
+ORD-2024-10826,2024-07-25,CUST-296,Customer 200,Home Office,PROD-OFF-78,Storage Model 5,Office Supplies,Storage,East,West Bengal,4,31597.76,8378.33
+ORD-2024-10827,2024-06-18,CUST-246,Customer 162,Home Office,PROD-FUR-87,Bookcases Model 7,Furniture,Bookcases,North,Delhi,1,17079.13,2075.06
+ORD-2024-10828,2024-02-25,CUST-185,Customer 146,Corporate,PROD-FUR-91,Chairs Model 5,Furniture,Chairs,West,Maharashtra,2,20008.9,2618.19
+ORD-2024-10829,2024-09-07,CUST-107,Customer 48,Consumer,PROD-TEC-18,Phones Model 7,Technology,Phones,North,Delhi,3,2505.24,666.49
+ORD-2024-10830,2024-01-30,CUST-195,Customer 133,Consumer,PROD-FUR-31,Chairs Model 6,Furniture,Chairs,South,Karnataka,5,61435.75,6075.65
+ORD-2024-10831,2024-02-05,CUST-200,Customer 245,Consumer,PROD-FUR-26,Tables Model 4,Furniture,Tables,South,Karnataka,2,5213.52,1006.06
+ORD-2024-10832,2024-10-27,CUST-152,Customer 129,Home Office,PROD-FUR-97,Tables Model 8,Furniture,Tables,West,Maharashtra,3,33803.1,11275.76
+ORD-2024-10833,2024-11-05,CUST-307,Customer 64,Home Office,PROD-FUR-52,Chairs Model 8,Furniture,Chairs,North,Delhi,3,25153.8,7612.48
+ORD-2024-10834,2024-08-21,CUST-189,Customer 180,Home Office,PROD-FUR-48,Tables Model 7,Furniture,Tables,Central,Madhya Pradesh,1,13705.56,2161.86
+ORD-2024-10835,2024-08-09,CUST-218,Customer 99,Home Office,PROD-OFF-33,Binders Model 2,Office Supplies,Binders,West,Maharashtra,4,14109.2,3481.99
+ORD-2024-10836,2024-11-17,CUST-238,Customer 75,Home Office,PROD-FUR-18,Bookcases Model 4,Furniture,Bookcases,North,Delhi,4,65644.56,8050.76
+ORD-2024-10837,2024-02-23,CUST-230,Customer 197,Corporate,PROD-FUR-62,Tables Model 8,Furniture,Tables,Central,Madhya Pradesh,2,36829.04,3707.36
+ORD-2024-10838,2024-12-21,CUST-273,Customer 192,Corporate,PROD-TEC-58,Laptops Model 6,Technology,Laptops,South,Karnataka,1,8684.56,866.4
+ORD-2024-10839,2024-03-10,CUST-184,Customer 172,Home Office,PROD-OFF-69,Art Model 8,Office Supplies,Art,South,Karnataka,7,6575.73,971.0
+ORD-2024-10840,2024-08-29,CUST-311,Customer 72,Consumer,PROD-FUR-31,Chairs Model 1,Furniture,Chairs,North,Delhi,4,53091.44,10521.95
+ORD-2024-10841,2024-03-27,CUST-120,Customer 172,Consumer,PROD-OFF-96,Paper Model 5,Office Supplies,Paper,South,Karnataka,5,12578.8,3524.46
+ORD-2024-10842,2024-12-11,CUST-237,Customer 56,Corporate,PROD-TEC-99,Laptops Model 1,Technology,Laptops,East,West Bengal,3,12612.81,1126.33
+ORD-2024-10843,2024-01-25,CUST-298,Customer 97,Consumer,PROD-OFF-41,Paper Model 6,Office Supplies,Paper,West,Maharashtra,5,41763.8,10086.6
+ORD-2024-10844,2024-06-21,CUST-311,Customer 50,Home Office,PROD-TEC-95,Phones Model 2,Technology,Phones,North,Delhi,1,7945.71,2758.02
+ORD-2024-10845,2024-06-16,CUST-183,Customer 144,Home Office,PROD-TEC-34,Phones Model 4,Technology,Phones,South,Karnataka,3,3159.69,690.0
+ORD-2024-10846,2024-06-14,CUST-145,Customer 4,Corporate,PROD-OFF-93,Art Model 6,Office Supplies,Art,West,Maharashtra,2,8982.9,975.44
+ORD-2024-10847,2024-05-22,CUST-267,Customer 160,Corporate,PROD-TEC-15,Laptops Model 2,Technology,Laptops,South,Karnataka,8,34134.08,8794.63
+ORD-2024-10848,2024-10-01,CUST-303,Customer 237,Home Office,PROD-TEC-31,Laptops Model 5,Technology,Laptops,East,West Bengal,8,145532.96,15643.29
+ORD-2024-10849,2024-12-21,CUST-135,Customer 86,Consumer,PROD-TEC-91,Accessories Model 6,Technology,Accessories,East,West Bengal,7,88351.76,30263.93
+ORD-2024-10850,2024-08-17,CUST-198,Customer 131,Home Office,PROD-OFF-39,Art Model 9,Office Supplies,Art,North,Delhi,6,3432.54,1119.93
+ORD-2024-10851,2024-06-07,CUST-161,Customer 189,Corporate,PROD-OFF-41,Paper Model 2,Office Supplies,Paper,South,Karnataka,1,11498.36,3703.97
+ORD-2024-10852,2024-04-14,CUST-265,Customer 10,Consumer,PROD-TEC-86,Phones Model 8,Technology,Phones,East,West Bengal,8,45305.76,5479.78
+ORD-2024-10853,2024-01-21,CUST-234,Customer 203,Corporate,PROD-OFF-92,Storage Model 5,Office Supplies,Storage,South,Karnataka,5,30225.4,8840.39
+ORD-2024-10854,2024-12-06,CUST-164,Customer 206,Home Office,PROD-TEC-99,Phones Model 4,Technology,Phones,East,West Bengal,6,28026.24,6323.12
+ORD-2024-10855,2024-02-03,CUST-323,Customer 126,Consumer,PROD-OFF-34,Art Model 1,Office Supplies,Art,Central,Madhya Pradesh,6,21598.2,5400.44
+ORD-2024-10856,2024-04-14,CUST-161,Customer 130,Consumer,PROD-OFF-64,Binders Model 8,Office Supplies,Binders,South,Karnataka,3,5773.83,1385.78
+ORD-2024-10857,2024-06-04,CUST-174,Customer 148,Corporate,PROD-FUR-91,Chairs Model 4,Furniture,Chairs,South,Karnataka,4,31953.24,7783.16
+ORD-2024-10858,2024-08-13,CUST-209,Customer 130,Home Office,PROD-FUR-65,Tables Model 3,Furniture,Tables,North,Delhi,6,45107.76,5651.86
+ORD-2024-10859,2024-06-02,CUST-253,Customer 138,Consumer,PROD-FUR-80,Chairs Model 3,Furniture,Chairs,West,Maharashtra,7,110853.89,31581.36
+ORD-2024-10860,2024-11-06,CUST-224,Customer 19,Corporate,PROD-FUR-27,Tables Model 8,Furniture,Tables,West,Maharashtra,5,42641.3,7730.43
+ORD-2024-10861,2024-07-10,CUST-226,Customer 104,Corporate,PROD-TEC-60,Phones Model 6,Technology,Phones,South,Karnataka,1,484.23,104.2
+ORD-2024-10862,2024-03-04,CUST-199,Customer 239,Home Office,PROD-FUR-30,Tables Model 4,Furniture,Tables,East,West Bengal,2,15420.74,1395.32
+ORD-2024-10863,2024-01-30,CUST-267,Customer 99,Corporate,PROD-FUR-41,Tables Model 4,Furniture,Tables,East,West Bengal,8,94707.04,16991.27
+ORD-2024-10864,2024-05-13,CUST-255,Customer 117,Home Office,PROD-FUR-28,Chairs Model 5,Furniture,Chairs,East,West Bengal,1,12978.85,3299.74
+ORD-2024-10865,2024-11-25,CUST-283,Customer 235,Corporate,PROD-TEC-60,Accessories Model 2,Technology,Accessories,Central,Madhya Pradesh,3,1425.48,410.77
+ORD-2024-10866,2024-06-03,CUST-229,Customer 248,Home Office,PROD-OFF-94,Binders Model 7,Office Supplies,Binders,West,Maharashtra,3,46178.79,6847.17
+ORD-2024-10867,2024-06-25,CUST-309,Customer 37,Corporate,PROD-OFF-36,Storage Model 7,Office Supplies,Storage,West,Maharashtra,2,4488.5,1053.03
+ORD-2024-10868,2024-02-05,CUST-299,Customer 179,Corporate,PROD-OFF-77,Storage Model 7,Office Supplies,Storage,North,Delhi,3,45447.33,3655.16
+ORD-2024-10869,2024-03-09,CUST-151,Customer 125,Consumer,PROD-OFF-74,Storage Model 2,Office Supplies,Storage,West,Maharashtra,3,10407.96,1356.45
+ORD-2024-10870,2024-04-08,CUST-167,Customer 231,Corporate,PROD-FUR-66,Bookcases Model 2,Furniture,Bookcases,South,Karnataka,3,11751.51,3319.53
+ORD-2024-10871,2024-02-02,CUST-188,Customer 8,Home Office,PROD-OFF-40,Binders Model 8,Office Supplies,Binders,North,Delhi,5,9070.75,1031.02
+ORD-2024-10872,2024-01-04,CUST-271,Customer 150,Consumer,PROD-FUR-22,Bookcases Model 4,Furniture,Bookcases,North,Delhi,1,1364.28,386.07
+ORD-2024-10873,2024-06-21,CUST-255,Customer 110,Corporate,PROD-OFF-57,Paper Model 6,Office Supplies,Paper,West,Maharashtra,5,86306.7,17932.17
+ORD-2024-10874,2024-07-01,CUST-324,Customer 85,Consumer,PROD-FUR-10,Chairs Model 8,Furniture,Chairs,East,West Bengal,7,50095.15,4781.84
+ORD-2024-10875,2024-05-23,CUST-344,Customer 180,Consumer,PROD-OFF-57,Art Model 8,Office Supplies,Art,South,Karnataka,1,11234.84,3534.83
+ORD-2024-10876,2024-11-22,CUST-346,Customer 242,Corporate,PROD-OFF-12,Art Model 6,Office Supplies,Art,Central,Madhya Pradesh,7,86094.19,6960.27
+ORD-2024-10877,2024-11-09,CUST-304,Customer 21,Corporate,PROD-TEC-64,Accessories Model 8,Technology,Accessories,East,West Bengal,8,36099.6,7610.69
+ORD-2024-10878,2024-09-23,CUST-325,Customer 147,Home Office,PROD-OFF-74,Paper Model 1,Office Supplies,Paper,West,Maharashtra,5,56654.6,15422.76
+ORD-2024-10879,2024-08-27,CUST-144,Customer 230,Corporate,PROD-TEC-24,Laptops Model 8,Technology,Laptops,North,Delhi,5,77202.3,26943.78
+ORD-2024-10880,2024-12-24,CUST-123,Customer 28,Corporate,PROD-OFF-13,Binders Model 3,Office Supplies,Binders,South,Karnataka,4,13441.6,4502.08
+ORD-2024-10881,2024-12-09,CUST-132,Customer 171,Consumer,PROD-FUR-78,Tables Model 8,Furniture,Tables,East,West Bengal,4,53499.76,13899.34
+ORD-2024-10882,2024-11-03,CUST-117,Customer 165,Corporate,PROD-TEC-58,Accessories Model 7,Technology,Accessories,East,West Bengal,4,69019.92,19802.58
+ORD-2024-10883,2024-02-27,CUST-123,Customer 88,Home Office,PROD-OFF-85,Art Model 4,Office Supplies,Art,South,Karnataka,4,19913.84,3157.61
+ORD-2024-10884,2024-07-13,CUST-248,Customer 189,Consumer,PROD-OFF-49,Paper Model 1,Office Supplies,Paper,Central,Madhya Pradesh,6,15452.22,2543.6
+ORD-2024-10885,2024-12-13,CUST-340,Customer 204,Consumer,PROD-OFF-76,Binders Model 4,Office Supplies,Binders,West,Maharashtra,7,42584.36,7603.71
+ORD-2024-10886,2024-05-31,CUST-315,Customer 57,Corporate,PROD-TEC-97,Laptops Model 8,Technology,Laptops,North,Delhi,8,48125.2,14454.88
+ORD-2024-10887,2024-12-25,CUST-109,Customer 154,Corporate,PROD-TEC-49,Accessories Model 9,Technology,Accessories,East,West Bengal,3,41651.52,12881.33
+ORD-2024-10888,2024-05-29,CUST-281,Customer 248,Corporate,PROD-OFF-17,Paper Model 6,Office Supplies,Paper,East,West Bengal,8,94137.28,13013.57
+ORD-2024-10889,2024-04-01,CUST-320,Customer 125,Home Office,PROD-TEC-60,Accessories Model 5,Technology,Accessories,South,Karnataka,4,52129.76,4910.25
+ORD-2024-10890,2024-06-27,CUST-294,Customer 101,Corporate,PROD-OFF-19,Binders Model 9,Office Supplies,Binders,North,Delhi,7,44854.18,11798.11
+ORD-2024-10891,2024-02-19,CUST-134,Customer 83,Home Office,PROD-OFF-16,Storage Model 5,Office Supplies,Storage,East,West Bengal,4,52180.92,11895.3
+ORD-2024-10892,2024-03-15,CUST-154,Customer 56,Home Office,PROD-FUR-35,Bookcases Model 1,Furniture,Bookcases,South,Karnataka,3,24943.14,5244.53
+ORD-2024-10893,2024-03-16,CUST-197,Customer 244,Corporate,PROD-FUR-96,Bookcases Model 3,Furniture,Bookcases,Central,Madhya Pradesh,2,25258.6,8761.97
+ORD-2024-10894,2024-09-20,CUST-267,Customer 87,Home Office,PROD-TEC-65,Phones Model 3,Technology,Phones,East,West Bengal,8,28226.4,2658.01
+ORD-2024-10895,2024-06-03,CUST-277,Customer 153,Consumer,PROD-OFF-93,Art Model 7,Office Supplies,Art,South,Karnataka,1,2418.15,452.42
+ORD-2024-10896,2024-07-07,CUST-103,Customer 31,Consumer,PROD-OFF-20,Paper Model 2,Office Supplies,Paper,West,Maharashtra,7,36908.83,9462.05
+ORD-2024-10897,2024-10-20,CUST-223,Customer 71,Home Office,PROD-FUR-22,Bookcases Model 3,Furniture,Bookcases,Central,Madhya Pradesh,4,2680.96,629.24
+ORD-2024-10898,2024-02-02,CUST-283,Customer 233,Home Office,PROD-FUR-33,Tables Model 7,Furniture,Tables,West,Maharashtra,5,53392.35,5704.93
+ORD-2024-10899,2024-10-02,CUST-283,Customer 210,Home Office,PROD-OFF-25,Paper Model 4,Office Supplies,Paper,West,Maharashtra,8,11334.0,3468.53
+ORD-2024-10900,2024-06-09,CUST-132,Customer 11,Consumer,PROD-OFF-83,Paper Model 4,Office Supplies,Paper,South,Karnataka,3,1041.48,209.08
+ORD-2024-10901,2024-03-04,CUST-230,Customer 77,Corporate,PROD-OFF-79,Binders Model 3,Office Supplies,Binders,North,Delhi,5,78944.8,7061.72
+ORD-2024-10902,2024-09-22,CUST-332,Customer 201,Corporate,PROD-FUR-94,Bookcases Model 9,Furniture,Bookcases,North,Delhi,4,22943.8,7697.14
+ORD-2024-10903,2024-06-29,CUST-256,Customer 138,Home Office,PROD-FUR-36,Chairs Model 2,Furniture,Chairs,Central,Madhya Pradesh,8,103484.8,22882.55
+ORD-2024-10904,2024-04-20,CUST-346,Customer 35,Home Office,PROD-OFF-80,Paper Model 4,Office Supplies,Paper,South,Karnataka,1,3682.34,592.57
+ORD-2024-10905,2024-10-08,CUST-166,Customer 67,Corporate,PROD-OFF-93,Storage Model 3,Office Supplies,Storage,East,West Bengal,3,40668.48,7887.41
+ORD-2024-10906,2024-03-14,CUST-238,Customer 53,Consumer,PROD-FUR-90,Tables Model 5,Furniture,Tables,North,Delhi,5,62982.95,21027.1
+ORD-2024-10907,2024-08-10,CUST-198,Customer 7,Home Office,PROD-OFF-41,Binders Model 2,Office Supplies,Binders,East,West Bengal,3,23727.84,2881.57
+ORD-2024-10908,2024-06-17,CUST-264,Customer 23,Corporate,PROD-FUR-52,Chairs Model 5,Furniture,Chairs,Central,Madhya Pradesh,2,25465.24,4834.09
+ORD-2024-10909,2024-04-23,CUST-197,Customer 244,Consumer,PROD-TEC-25,Phones Model 3,Technology,Phones,East,West Bengal,1,2037.53,701.85
+ORD-2024-10910,2024-10-19,CUST-322,Customer 73,Home Office,PROD-OFF-44,Storage Model 2,Office Supplies,Storage,Central,Madhya Pradesh,8,15948.96,2778.36
+ORD-2024-10911,2024-12-13,CUST-348,Customer 202,Home Office,PROD-TEC-80,Phones Model 7,Technology,Phones,East,West Bengal,7,24830.89,7390.74
+ORD-2024-10912,2024-03-20,CUST-269,Customer 33,Consumer,PROD-FUR-58,Bookcases Model 5,Furniture,Bookcases,South,Karnataka,5,2116.65,462.83
+ORD-2024-10913,2024-08-22,CUST-147,Customer 113,Corporate,PROD-TEC-69,Accessories Model 9,Technology,Accessories,East,West Bengal,4,50509.72,9744.63
+ORD-2024-10914,2024-06-05,CUST-205,Customer 198,Corporate,PROD-FUR-21,Tables Model 2,Furniture,Tables,West,Maharashtra,4,23278.68,7254.54
+ORD-2024-10915,2024-05-26,CUST-242,Customer 238,Corporate,PROD-TEC-11,Accessories Model 7,Technology,Accessories,South,Karnataka,2,6526.62,623.3
+ORD-2024-10916,2024-09-29,CUST-279,Customer 32,Corporate,PROD-OFF-11,Binders Model 4,Office Supplies,Binders,West,Maharashtra,8,77191.68,26974.45
+ORD-2024-10917,2024-09-27,CUST-276,Customer 156,Consumer,PROD-OFF-87,Paper Model 8,Office Supplies,Paper,West,Maharashtra,6,28242.78,7894.58
+ORD-2024-10918,2024-03-09,CUST-232,Customer 91,Consumer,PROD-TEC-64,Accessories Model 8,Technology,Accessories,Central,Madhya Pradesh,4,13761.44,2464.73
+ORD-2024-10919,2024-10-03,CUST-318,Customer 197,Consumer,PROD-FUR-47,Chairs Model 5,Furniture,Chairs,East,West Bengal,2,12835.48,3380.19
+ORD-2024-10920,2024-07-20,CUST-156,Customer 237,Corporate,PROD-FUR-92,Tables Model 9,Furniture,Tables,East,West Bengal,4,1163.12,291.27
+ORD-2024-10921,2024-08-23,CUST-185,Customer 77,Corporate,PROD-TEC-23,Laptops Model 1,Technology,Laptops,Central,Madhya Pradesh,8,10394.56,848.1
+ORD-2024-10922,2024-09-08,CUST-151,Customer 22,Home Office,PROD-FUR-75,Bookcases Model 3,Furniture,Bookcases,South,Karnataka,7,47041.47,5050.43
+ORD-2024-10923,2024-04-25,CUST-221,Customer 102,Corporate,PROD-FUR-48,Chairs Model 6,Furniture,Chairs,West,Maharashtra,1,3090.25,795.09
+ORD-2024-10924,2024-08-12,CUST-142,Customer 36,Corporate,PROD-FUR-65,Chairs Model 1,Furniture,Chairs,Central,Madhya Pradesh,5,11168.4,2215.97
+ORD-2024-10925,2024-07-21,CUST-208,Customer 191,Corporate,PROD-FUR-14,Bookcases Model 3,Furniture,Bookcases,South,Karnataka,2,7419.2,674.18
+ORD-2024-10926,2024-09-10,CUST-305,Customer 175,Home Office,PROD-OFF-26,Binders Model 6,Office Supplies,Binders,West,Maharashtra,5,12089.8,2563.62
+ORD-2024-10927,2024-01-11,CUST-133,Customer 40,Corporate,PROD-FUR-74,Bookcases Model 1,Furniture,Bookcases,West,Maharashtra,3,6757.86,737.47
+ORD-2024-10928,2024-01-05,CUST-212,Customer 123,Corporate,PROD-OFF-46,Binders Model 8,Office Supplies,Binders,North,Delhi,6,48548.34,11710.51
+ORD-2024-10929,2024-05-23,CUST-297,Customer 30,Corporate,PROD-TEC-99,Laptops Model 4,Technology,Laptops,South,Karnataka,3,40676.37,5306.32
+ORD-2024-10930,2024-12-24,CUST-287,Customer 129,Home Office,PROD-OFF-33,Art Model 4,Office Supplies,Art,South,Karnataka,8,105143.28,31404.95
+ORD-2024-10931,2024-04-08,CUST-338,Customer 38,Corporate,PROD-OFF-12,Binders Model 4,Office Supplies,Binders,South,Karnataka,2,5328.8,481.5
+ORD-2024-10932,2024-04-28,CUST-157,Customer 87,Corporate,PROD-TEC-71,Phones Model 1,Technology,Phones,West,Maharashtra,7,68815.04,18514.2
+ORD-2024-10933,2024-06-28,CUST-283,Customer 108,Consumer,PROD-OFF-50,Art Model 1,Office Supplies,Art,North,Delhi,5,11292.5,2011.93
+ORD-2024-10934,2024-05-26,CUST-221,Customer 72,Home Office,PROD-TEC-22,Phones Model 7,Technology,Phones,North,Delhi,1,12302.86,2052.64
+ORD-2024-10935,2024-12-08,CUST-104,Customer 175,Home Office,PROD-TEC-26,Laptops Model 6,Technology,Laptops,West,Maharashtra,6,38103.9,4195.72
+ORD-2024-10936,2024-10-26,CUST-199,Customer 23,Consumer,PROD-FUR-26,Bookcases Model 2,Furniture,Bookcases,East,West Bengal,6,27588.6,4262.6
+ORD-2024-10937,2024-02-08,CUST-342,Customer 140,Home Office,PROD-TEC-53,Accessories Model 5,Technology,Accessories,South,Karnataka,4,52440.2,17299.24
+ORD-2024-10938,2024-10-08,CUST-283,Customer 65,Home Office,PROD-OFF-54,Art Model 6,Office Supplies,Art,South,Karnataka,3,3148.65,414.87
+ORD-2024-10939,2024-09-14,CUST-303,Customer 6,Consumer,PROD-FUR-86,Bookcases Model 5,Furniture,Bookcases,North,Delhi,7,10399.76,2008.52
+ORD-2024-10940,2024-12-21,CUST-149,Customer 190,Corporate,PROD-OFF-73,Binders Model 9,Office Supplies,Binders,East,West Bengal,1,17693.4,1705.9
+ORD-2024-10941,2024-07-18,CUST-203,Customer 156,Corporate,PROD-OFF-36,Paper Model 3,Office Supplies,Paper,South,Karnataka,8,111606.24,20504.37
+ORD-2024-10942,2024-09-19,CUST-217,Customer 129,Home Office,PROD-TEC-77,Phones Model 5,Technology,Phones,Central,Madhya Pradesh,4,44224.24,3643.75
+ORD-2024-10943,2024-01-24,CUST-237,Customer 61,Corporate,PROD-FUR-15,Chairs Model 3,Furniture,Chairs,East,West Bengal,5,51633.75,6516.15
+ORD-2024-10944,2024-04-17,CUST-237,Customer 30,Consumer,PROD-FUR-93,Chairs Model 6,Furniture,Chairs,East,West Bengal,1,11974.04,1762.96
+ORD-2024-10945,2024-05-15,CUST-285,Customer 35,Corporate,PROD-OFF-88,Storage Model 5,Office Supplies,Storage,East,West Bengal,2,35044.62,11167.89
+ORD-2024-10946,2024-03-31,CUST-166,Customer 249,Consumer,PROD-FUR-78,Chairs Model 2,Furniture,Chairs,North,Delhi,6,25511.1,8689.37
+ORD-2024-10947,2024-05-17,CUST-153,Customer 149,Home Office,PROD-OFF-60,Art Model 3,Office Supplies,Art,East,West Bengal,4,60629.84,8462.26
+ORD-2024-10948,2024-09-10,CUST-147,Customer 118,Consumer,PROD-FUR-32,Chairs Model 4,Furniture,Chairs,West,Maharashtra,6,17742.6,3714.09
+ORD-2024-10949,2024-03-31,CUST-310,Customer 101,Home Office,PROD-OFF-87,Art Model 4,Office Supplies,Art,South,Karnataka,5,3170.55,393.11
+ORD-2024-10950,2024-07-25,CUST-126,Customer 186,Home Office,PROD-TEC-27,Phones Model 1,Technology,Phones,North,Delhi,7,33081.16,10766.77
+ORD-2024-10951,2024-11-25,CUST-340,Customer 12,Consumer,PROD-OFF-41,Paper Model 2,Office Supplies,Paper,West,Maharashtra,7,4396.49,1332.89
+ORD-2024-10952,2024-02-24,CUST-239,Customer 189,Corporate,PROD-FUR-20,Chairs Model 4,Furniture,Chairs,Central,Madhya Pradesh,1,14711.31,1214.23
+ORD-2024-10953,2024-09-02,CUST-140,Customer 63,Consumer,PROD-TEC-79,Laptops Model 5,Technology,Laptops,Central,Madhya Pradesh,8,121057.84,19731.7
+ORD-2024-10954,2024-09-18,CUST-327,Customer 215,Corporate,PROD-OFF-28,Paper Model 1,Office Supplies,Paper,North,Delhi,1,2126.38,340.47
+ORD-2024-10955,2024-05-26,CUST-158,Customer 236,Home Office,PROD-TEC-59,Phones Model 2,Technology,Phones,South,Karnataka,7,50982.68,8942.04
+ORD-2024-10956,2024-07-01,CUST-120,Customer 158,Corporate,PROD-FUR-25,Chairs Model 6,Furniture,Chairs,North,Delhi,4,8426.76,2848.91
+ORD-2024-10957,2024-11-03,CUST-147,Customer 174,Corporate,PROD-TEC-29,Phones Model 5,Technology,Phones,Central,Madhya Pradesh,3,10499.22,2343.74
+ORD-2024-10958,2024-07-07,CUST-339,Customer 68,Home Office,PROD-OFF-19,Storage Model 1,Office Supplies,Storage,East,West Bengal,2,10394.9,2232.8
+ORD-2024-10959,2024-09-01,CUST-309,Customer 18,Consumer,PROD-TEC-83,Accessories Model 7,Technology,Accessories,South,Karnataka,6,17681.94,3547.13
+ORD-2024-10960,2024-07-16,CUST-191,Customer 82,Corporate,PROD-OFF-64,Storage Model 8,Office Supplies,Storage,South,Karnataka,2,12291.44,1406.57
+ORD-2024-10961,2024-05-05,CUST-199,Customer 108,Home Office,PROD-OFF-73,Art Model 9,Office Supplies,Art,Central,Madhya Pradesh,6,16635.24,5570.95
+ORD-2024-10962,2024-08-03,CUST-235,Customer 148,Home Office,PROD-OFF-38,Art Model 2,Office Supplies,Art,Central,Madhya Pradesh,4,29077.8,6887.38
+ORD-2024-10963,2024-10-12,CUST-222,Customer 246,Consumer,PROD-TEC-24,Laptops Model 1,Technology,Laptops,North,Delhi,4,73555.08,6225.1
+ORD-2024-10964,2024-10-09,CUST-349,Customer 239,Corporate,PROD-FUR-41,Tables Model 4,Furniture,Tables,South,Karnataka,5,43260.45,13216.85
+ORD-2024-10965,2024-07-12,CUST-288,Customer 7,Home Office,PROD-TEC-64,Phones Model 6,Technology,Phones,South,Karnataka,2,35614.9,9618.52
+ORD-2024-10966,2024-03-21,CUST-108,Customer 38,Corporate,PROD-TEC-28,Accessories Model 2,Technology,Accessories,North,Delhi,2,17904.16,4303.44
+ORD-2024-10967,2024-03-12,CUST-292,Customer 136,Home Office,PROD-TEC-48,Phones Model 8,Technology,Phones,North,Delhi,7,20876.38,2698.37
+ORD-2024-10968,2024-05-26,CUST-129,Customer 40,Consumer,PROD-FUR-92,Bookcases Model 1,Furniture,Bookcases,East,West Bengal,8,116083.92,31077.6
+ORD-2024-10969,2024-12-14,CUST-343,Customer 225,Corporate,PROD-OFF-80,Binders Model 5,Office Supplies,Binders,Central,Madhya Pradesh,3,1344.99,409.98
+ORD-2024-10970,2024-02-17,CUST-234,Customer 97,Consumer,PROD-OFF-37,Storage Model 7,Office Supplies,Storage,South,Karnataka,7,120742.79,18521.15
+ORD-2024-10971,2024-10-13,CUST-255,Customer 216,Consumer,PROD-OFF-98,Paper Model 8,Office Supplies,Paper,South,Karnataka,7,25216.87,7096.5
+ORD-2024-10972,2024-11-27,CUST-209,Customer 50,Corporate,PROD-FUR-23,Tables Model 2,Furniture,Tables,West,Maharashtra,7,22806.28,6771.22
+ORD-2024-10973,2024-10-04,CUST-128,Customer 17,Consumer,PROD-TEC-86,Laptops Model 1,Technology,Laptops,Central,Madhya Pradesh,6,4571.34,714.02
+ORD-2024-10974,2024-05-17,CUST-122,Customer 146,Home Office,PROD-FUR-15,Chairs Model 8,Furniture,Chairs,Central,Madhya Pradesh,4,47602.4,4224.19
+ORD-2024-10975,2024-07-01,CUST-293,Customer 73,Corporate,PROD-TEC-74,Phones Model 4,Technology,Phones,East,West Bengal,2,34938.08,2875.03
+ORD-2024-10976,2024-07-27,CUST-330,Customer 190,Home Office,PROD-FUR-22,Tables Model 9,Furniture,Tables,East,West Bengal,3,39220.47,4168.84
+ORD-2024-10977,2024-01-20,CUST-175,Customer 42,Consumer,PROD-TEC-97,Phones Model 8,Technology,Phones,Central,Madhya Pradesh,7,62680.73,19718.06
+ORD-2024-10978,2024-11-30,CUST-137,Customer 197,Home Office,PROD-TEC-30,Accessories Model 9,Technology,Accessories,North,Delhi,4,65561.36,19538.5
+ORD-2024-10979,2024-08-08,CUST-111,Customer 229,Home Office,PROD-OFF-97,Storage Model 7,Office Supplies,Storage,West,Maharashtra,3,19311.39,3423.63
+ORD-2024-10980,2024-09-11,CUST-125,Customer 207,Consumer,PROD-TEC-28,Phones Model 5,Technology,Phones,Central,Madhya Pradesh,2,35467.58,8266.19
+ORD-2024-10981,2024-05-31,CUST-142,Customer 18,Corporate,PROD-OFF-83,Paper Model 6,Office Supplies,Paper,West,Maharashtra,2,17100.48,2151.65
+ORD-2024-10982,2024-08-30,CUST-166,Customer 196,Corporate,PROD-FUR-93,Chairs Model 3,Furniture,Chairs,North,Delhi,3,39658.35,8106.17
+ORD-2024-10983,2024-07-28,CUST-320,Customer 159,Home Office,PROD-TEC-26,Accessories Model 8,Technology,Accessories,West,Maharashtra,1,6883.37,1083.37
+ORD-2024-10984,2024-09-16,CUST-216,Customer 68,Home Office,PROD-FUR-15,Bookcases Model 1,Furniture,Bookcases,Central,Madhya Pradesh,6,42418.32,11206.68
+ORD-2024-10985,2024-07-11,CUST-141,Customer 146,Corporate,PROD-OFF-19,Binders Model 4,Office Supplies,Binders,Central,Madhya Pradesh,1,3070.76,332.96
+ORD-2024-10986,2024-08-26,CUST-128,Customer 22,Consumer,PROD-FUR-23,Tables Model 7,Furniture,Tables,North,Delhi,6,52513.62,13310.67
+ORD-2024-10987,2024-11-05,CUST-225,Customer 55,Home Office,PROD-FUR-70,Chairs Model 2,Furniture,Chairs,West,Maharashtra,6,8559.66,1476.15
+ORD-2024-10988,2024-04-19,CUST-182,Customer 146,Consumer,PROD-FUR-86,Tables Model 7,Furniture,Tables,North,Delhi,3,52682.22,6284.39
+ORD-2024-10989,2024-01-12,CUST-344,Customer 195,Home Office,PROD-TEC-64,Laptops Model 5,Technology,Laptops,West,Maharashtra,8,33159.44,4546.26
+ORD-2024-10990,2024-02-11,CUST-177,Customer 224,Home Office,PROD-FUR-67,Bookcases Model 7,Furniture,Bookcases,South,Karnataka,2,5673.44,873.45
+ORD-2024-10991,2024-08-07,CUST-188,Customer 247,Corporate,PROD-OFF-31,Binders Model 4,Office Supplies,Binders,East,West Bengal,3,46222.56,4851.48
+ORD-2024-10992,2024-12-22,CUST-212,Customer 91,Home Office,PROD-FUR-83,Tables Model 7,Furniture,Tables,West,Maharashtra,8,80183.92,23384.96
+ORD-2024-10993,2024-11-11,CUST-138,Customer 83,Home Office,PROD-TEC-50,Accessories Model 1,Technology,Accessories,Central,Madhya Pradesh,4,6680.04,1739.15
+ORD-2024-10994,2024-12-11,CUST-205,Customer 68,Home Office,PROD-TEC-10,Laptops Model 8,Technology,Laptops,South,Karnataka,8,128188.0,14187.06
+ORD-2024-10995,2024-04-06,CUST-208,Customer 179,Home Office,PROD-TEC-31,Accessories Model 7,Technology,Accessories,West,Maharashtra,2,1831.74,515.34
+ORD-2024-10996,2024-01-08,CUST-195,Customer 209,Corporate,PROD-TEC-12,Laptops Model 5,Technology,Laptops,South,Karnataka,4,71937.36,16958.93
+ORD-2024-10997,2024-07-29,CUST-191,Customer 91,Home Office,PROD-FUR-64,Bookcases Model 9,Furniture,Bookcases,North,Delhi,8,96741.12,19649.99
+ORD-2024-10998,2024-10-31,CUST-142,Customer 139,Corporate,PROD-FUR-58,Chairs Model 5,Furniture,Chairs,South,Karnataka,8,64544.0,8246.25
+ORD-2024-10999,2024-02-23,CUST-123,Customer 167,Consumer,PROD-OFF-88,Art Model 7,Office Supplies,Art,East,West Bengal,2,36830.76,10960.97
+ORD-2024-11000,2024-01-17,CUST-271,Customer 75,Corporate,PROD-TEC-37,Laptops Model 4,Technology,Laptops,Central,Madhya Pradesh,2,23623.66,5100.53

@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}Dataset Ingestion & Upload - DWDM Platform{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12">
+        <h4 class="fw-bold">Dataset Ingestion & Validation</h4>
+        <p class="text-muted">Upload enterprise CSV or Excel datasets for automated structural profiling, cleaning, and warehousing.</p>
+    </div>
+</div>
+
+<div class="row g-4">
+    <!-- File Upload Card -->
+    <div class="col-md-6">
+        <div class="card-custom h-100">
+            <div class="card-header">
+                <i class="fa-solid fa-file-arrow-up me-2 text-primary"></i> Upload Custom Dataset
+            </div>
+            <div class="card-body">
+                <form action="{{ url_for('upload_file_route') }}" method="POST" enctype="multipart/form-data">
+                    <div class="mb-3">
+                        <label for="dataset_file" class="form-label fw-bold">Select Dataset File (CSV, XLSX, XLS)</label>
+                        <input class="form-control" type="file" id="dataset_file" name="dataset_file" accept=".csv, .xlsx, .xls" required>
+                        <div class="form-text">Maximum allowed file size: 32MB. Validated for UTF-8 and standard tabular formats.</div>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="fa-solid fa-arrow-right-to-bracket me-2"></i> Ingest & Profile Dataset
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pre-packaged Sample Data Card -->
+    <div class="col-md-6">
+        <div class="card-custom h-100">
+            <div class="card-header">
+                <i class="fa-solid fa-cloud-arrow-down me-2 text-success"></i> Download Realistic Benchmark Datasets to Upload
+            </div>
+            <div class="card-body">
+                <p class="text-muted small">
+                    Download any of these pre-tested sample datasets to your computer, then upload them via the form on the left to observe automated profiling, cleaning, ETL, and warehouse loading on external data:
+                </p>
+                <div class="list-group mb-3">
+                    <a href="{{ url_for('download_sample_file', filename='electronics_sales_upload.csv') }}" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                        <div>
+                            <i class="fa-solid fa-file-csv text-primary me-2"></i>
+                            <strong>Electronics Retail Sales</strong> (1,215 rows)
+                            <div class="text-muted small">Has deliberate nulls & duplicate rows to test cleaning and ETL</div>
+                        </div>
+                        <span class="badge bg-primary rounded-pill"><i class="fa-solid fa-download"></i> CSV</span>
+                    </a>
+                    <a href="{{ url_for('download_sample_file', filename='superstore_sales_sample.csv') }}" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                        <div>
+                            <i class="fa-solid fa-file-csv text-info me-2"></i>
+                            <strong>Superstore Sales</strong> (1,000 rows)
+                            <div class="text-muted small">Clean multi-category retail dataset with Products, Regions, Profit</div>
+                        </div>
+                        <span class="badge bg-info rounded-pill"><i class="fa-solid fa-download"></i> CSV</span>
+                    </a>
+                    <a href="{{ url_for('download_sample_file', filename='healthcare_hospital_admissions.csv') }}" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                        <div>
+                            <i class="fa-solid fa-file-medical text-danger me-2"></i>
+                            <strong>Healthcare & Hospital Admissions</strong> (800 rows)
+                            <div class="text-muted small">Patients, Departments, Length of Stay, Treatment Costs</div>
+                        </div>
+                        <span class="badge bg-danger rounded-pill"><i class="fa-solid fa-download"></i> CSV</span>
+                    </a>
+                    <a href="{{ url_for('download_sample_file', filename='ecommerce_orders_sample.xlsx') }}" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                        <div>
+                            <i class="fa-solid fa-file-excel text-success me-2"></i>
+                            <strong>E-Commerce Order Transactions</strong> (500 rows)
+                            <div class="text-muted small">Excel spreadsheet format (.xlsx) to verify Excel parser</div>
+                        </div>
+                        <span class="badge bg-success rounded-pill"><i class="fa-solid fa-download"></i> XLSX</span>
+                    </a>
+                </div>
+                
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                    <span class="small text-muted">Or quick-load the standard retail benchmark:</span>
+                    <form action="{{ url_for('load_sample_data_route') }}" method="POST" class="d-inline">
+                        <button type="submit" class="btn btn-sm btn-outline-success">
+                            <i class="fa-solid fa-bolt me-1"></i> Quick Load 5,200 Rows
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

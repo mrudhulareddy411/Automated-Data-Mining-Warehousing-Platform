@@ -1,0 +1,293 @@
+{% extends "base.html" %}
+
+{% block title %}Data Warehouse & Star Schema - DWDM Platform{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12 d-flex justify-content-between align-items-center">
+        <div>
+            <h4 class="fw-bold">Star-Schema Data Warehouse</h4>
+            <p class="text-muted mb-0">Relational Star Schema architecture consisting of Fact_Sales and Dimension tables (Time, Product, Customer, Region).</p>
+        </div>
+        <div>
+            <a href="{{ url_for('olap_page') }}" class="btn btn-warning">
+                <i class="fa-solid fa-cubes me-1"></i> Explore OLAP Operations
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Warehouse Key Statistics Cards -->
+<div class="row g-3 mb-4">
+    <div class="col-md-2">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">{{ domain_schema.fact_title | default('FACT SALES') | replace('_', ' ') | upper }}</div>
+            <div class="kpi-value text-primary">{{ stats.fact_sales | default(0) }}</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">{{ domain_schema.dim_time_title | default('DIM TIME') | replace('_', ' ') | upper }}</div>
+            <div class="kpi-value text-info">{{ stats.dim_time | default(0) }}</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">{{ domain_schema.dim_product_title | default('DIM PRODUCT') | replace('_', ' ') | upper }}</div>
+            <div class="kpi-value text-success">{{ stats.dim_product | default(0) }}</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">{{ domain_schema.dim_customer_title | default('DIM CUSTOMER') | replace('_', ' ') | upper }}</div>
+            <div class="kpi-value text-dark">{{ stats.dim_customer | default(0) }}</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">{{ domain_schema.dim_region_title | default('DIM REGION') | replace('_', ' ') | upper }}</div>
+            <div class="kpi-value text-warning">{{ stats.dim_region | default(0) }}</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">TOTAL {{ domain_schema.measure_sales | default('REVENUE') | replace('_', ' ') | upper }}</div>
+            <div class="kpi-value text-danger" style="font-size: 1.25rem; margin-top: 10px;">
+                ₹{{ stats.total_sales | default(0) }}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Star Schema Relational Blueprint -->
+<div class="card-custom mb-4">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <span><i class="fa-solid fa-diagram-project me-2 text-primary"></i> Star-Schema Logical Model & Foreign Key Mappings</span>
+        <div class="d-flex align-items-center gap-2">
+            {% if domain_schema.domain_name %}
+            <span class="badge bg-success"><i class="fa-solid fa-layer-group me-1"></i> Domain: {{ domain_schema.domain_name }}</span>
+            {% endif %}
+            {% if dataset_name %}
+            <span class="badge bg-primary">Active Dataset: {{ dataset_name }}</span>
+            {% endif %}
+        </div>
+    </div>
+    <div class="card-body">
+        {% if mapping %}
+        <div class="alert alert-info py-2 small mb-3">
+            <i class="fa-solid fa-circle-info me-1"></i>
+            <strong>Active Dynamic Schema Binding:</strong> 
+            Measures derived from <code>{{ mapping.sales_amount }}</code> & <code>{{ mapping.profit }}</code> |
+            Categories derived from <code>{{ mapping.category }}</code> | 
+            Transactions mapped from <code>{{ mapping.order_date }}</code>
+        </div>
+        {% endif %}
+        <div class="row text-center g-3">
+            <!-- Dim Time -->
+            <div class="col-md-3">
+                <div class="border rounded p-3 bg-light h-100 shadow-sm text-start">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="badge bg-info">Dimension Table</span>
+                        <code class="text-muted small">dim_time</code>
+                    </div>
+                    <h6 class="fw-bold text-info-emphasis mb-2">{{ domain_schema.dim_time_title | default('Dim_Time') }}</h6>
+                    <hr class="my-2">
+                    <div class="fw-semibold small text-secondary mb-1"><i class="fa-solid fa-list-check me-1"></i> Table Attributes:</div>
+                    <ul class="list-unstyled small mb-0">
+                        <li><span class="badge bg-secondary-subtle text-dark me-1">PK</span><code>time_id</code> <span class="text-muted">(Integer)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-info me-1" style="font-size: 0.6rem;"></i><code>date</code> <span class="text-muted">(String)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-info me-1" style="font-size: 0.6rem;"></i><code>day</code> <span class="text-muted">(Integer)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-info me-1" style="font-size: 0.6rem;"></i><code>month</code> <span class="text-muted">(Integer)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-info me-1" style="font-size: 0.6rem;"></i><code>quarter</code> <span class="text-muted">(Integer)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-info me-1" style="font-size: 0.6rem;"></i><code>year</code> <span class="text-muted">(Integer)</span></li>
+                        {% if mapping.order_date %}
+                        <li class="mt-2 text-primary fw-semibold border-top pt-1 small">
+                            <i class="fa-solid fa-link me-1"></i> Source: <code>{{ mapping.order_date }}</code>
+                        </li>
+                        {% endif %}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Central Fact Table -->
+            <div class="col-md-6">
+                <div class="border border-primary rounded p-3 bg-primary-subtle h-100 shadow-sm text-start">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="badge bg-primary">Central Fact Table</span>
+                        <code class="text-primary small">fact_sales</code>
+                    </div>
+                    <h5 class="fw-bold text-primary mb-2">{{ domain_schema.fact_title | default('Fact_Sales') }}</h5>
+                    <hr class="my-2">
+                    <div class="row g-2 small">
+                        <div class="col-md-6">
+                            <div class="fw-semibold text-secondary mb-1"><i class="fa-solid fa-key me-1"></i> Keys & References:</div>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-1"><span class="badge bg-primary text-white me-1">PK</span><code>sales_id</code> <span class="text-muted">(Integer)</span></li>
+                                <li class="mb-1"><span class="badge bg-dark text-white me-1">FK</span><code>time_id</code> &rarr; <code>dim_time</code></li>
+                                <li class="mb-1"><span class="badge bg-dark text-white me-1">FK</span><code>product_id</code> &rarr; <code>dim_product</code></li>
+                                <li class="mb-1"><span class="badge bg-dark text-white me-1">FK</span><code>customer_id</code> &rarr; <code>dim_customer</code></li>
+                                <li class="mb-1"><span class="badge bg-dark text-white me-1">FK</span><code>region_id</code> &rarr; <code>dim_region</code></li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="fw-semibold text-secondary mb-1"><i class="fa-solid fa-calculator me-1"></i> Fact Measures / Metrics:</div>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-1">
+                                    <i class="fa-solid fa-gauge-high text-danger me-1"></i>
+                                    <code>quantity</code> <span class="text-muted">(Integer)</span>
+                                    {% if domain_schema.measure_qty and domain_schema.measure_qty != 'quantity' %}
+                                    <div class="text-primary small ms-3">&rarr; <em>{{ domain_schema.measure_qty }}</em></div>
+                                    {% endif %}
+                                </li>
+                                <li class="mb-1">
+                                    <i class="fa-solid fa-indian-rupee-sign text-success me-1"></i>
+                                    <code>sales_amount</code> <span class="text-muted">(Float)</span>
+                                    {% if domain_schema.measure_sales and domain_schema.measure_sales != 'sales_amount' %}
+                                    <div class="text-success small ms-3">&rarr; <em>{{ domain_schema.measure_sales }}</em></div>
+                                    {% endif %}
+                                </li>
+                                <li class="mb-1">
+                                    <i class="fa-solid fa-chart-line text-warning me-1"></i>
+                                    <code>profit</code> <span class="text-muted">(Float)</span>
+                                    {% if domain_schema.measure_profit and domain_schema.measure_profit != 'profit' %}
+                                    <div class="text-warning small ms-3">&rarr; <em>{{ domain_schema.measure_profit }}</em></div>
+                                    {% endif %}
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dim Product / Service / Entity -->
+            <div class="col-md-3">
+                <div class="border rounded p-3 bg-light h-100 shadow-sm text-start">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="badge bg-success">Dimension Table</span>
+                        <code class="text-muted small">dim_product</code>
+                    </div>
+                    <h6 class="fw-bold text-success-emphasis mb-2">{{ domain_schema.dim_product_title | default('Dim_Product') }}</h6>
+                    <hr class="my-2">
+                    <div class="fw-semibold small text-secondary mb-1"><i class="fa-solid fa-list-check me-1"></i> Table Attributes:</div>
+                    <ul class="list-unstyled small mb-0">
+                        <li><span class="badge bg-secondary-subtle text-dark me-1">PK</span><code>product_id</code> <span class="text-muted">(String)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-success me-1" style="font-size: 0.6rem;"></i><code>product_name</code> <span class="text-muted">(String)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-success me-1" style="font-size: 0.6rem;"></i><code>category</code> <span class="text-muted">(String)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-success me-1" style="font-size: 0.6rem;"></i><code>subcategory</code> <span class="text-muted">(String)</span></li>
+                        {% if mapping.category %}
+                        <li class="mt-2 text-success fw-semibold border-top pt-1 small">
+                            <i class="fa-solid fa-link me-1"></i> Source: <code>{{ mapping.category }}</code>
+                        </li>
+                        {% endif %}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Dim Customer / Patient / Account -->
+            <div class="col-md-6">
+                <div class="border rounded p-3 bg-light shadow-sm text-start">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="badge bg-secondary">Dimension Table</span>
+                        <code class="text-muted small">dim_customer</code>
+                    </div>
+                    <h6 class="fw-bold text-secondary-emphasis mb-2">{{ domain_schema.dim_customer_title | default('Dim_Customer') }}</h6>
+                    <hr class="my-2">
+                    <div class="fw-semibold small text-secondary mb-1"><i class="fa-solid fa-list-check me-1"></i> Table Attributes:</div>
+                    <ul class="list-unstyled small mb-0">
+                        <li><span class="badge bg-secondary-subtle text-dark me-1">PK</span><code>customer_id</code> <span class="text-muted">(String)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-secondary me-1" style="font-size: 0.6rem;"></i><code>customer_name</code> <span class="text-muted">(String)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-secondary me-1" style="font-size: 0.6rem;"></i><code>segment</code> <span class="text-muted">(String)</span></li>
+                        {% if mapping.customer_id %}
+                        <li class="mt-2 text-secondary fw-semibold border-top pt-1 small">
+                            <i class="fa-solid fa-link me-1"></i> Source: <code>{{ mapping.customer_id }}</code>
+                        </li>
+                        {% endif %}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Dim Region / Branch / Territory -->
+            <div class="col-md-6">
+                <div class="border rounded p-3 bg-light shadow-sm text-start">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="badge bg-warning text-dark">Dimension Table</span>
+                        <code class="text-muted small">dim_region</code>
+                    </div>
+                    <h6 class="fw-bold text-warning-emphasis mb-2">{{ domain_schema.dim_region_title | default('Dim_Region') }}</h6>
+                    <hr class="my-2">
+                    <div class="fw-semibold small text-secondary mb-1"><i class="fa-solid fa-list-check me-1"></i> Table Attributes:</div>
+                    <ul class="list-unstyled small mb-0">
+                        <li><span class="badge bg-secondary-subtle text-dark me-1">PK</span><code>region_id</code> <span class="text-muted">(Integer)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-warning me-1" style="font-size: 0.6rem;"></i><code>region_name</code> <span class="text-muted">(String)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-warning me-1" style="font-size: 0.6rem;"></i><code>state</code> <span class="text-muted">(String)</span></li>
+                        <li><i class="fa-solid fa-circle-dot text-warning me-1" style="font-size: 0.6rem;"></i><code>country</code> <span class="text-muted">(String)</span></li>
+                        {% if mapping.region %}
+                        <li class="mt-2 text-warning text-dark fw-semibold border-top pt-1 small">
+                            <i class="fa-solid fa-link me-1"></i> Source: <code>{{ mapping.region }}</code>
+                        </li>
+                        {% endif %}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Warehouse Table Browser -->
+<div class="card-custom">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <div>
+            <span><i class="fa-solid fa-table me-2 text-primary"></i> Browse Warehouse Table Records</span>
+            <span class="badge bg-secondary-subtle text-dark ms-2">Viewing: {{ selected_table }}</span>
+        </div>
+        <form method="GET" action="{{ url_for('warehouse_page') }}" class="d-flex gap-2">
+            <select name="table" class="form-select form-select-sm" onchange="this.form.submit()">
+                <option value="warehouse_dataset_raw" {% if selected_table == 'warehouse_dataset_raw' %}selected{% endif %}>
+                    warehouse_dataset_raw &mdash; (Full Cleaned Dataset: All Uploaded Columns)
+                </option>
+                <option value="fact_sales" {% if selected_table == 'fact_sales' %}selected{% endif %}>
+                    fact_sales &mdash; ({{ domain_schema.fact_title | default('Fact_Sales') }})
+                </option>
+                <option value="dim_time" {% if selected_table == 'dim_time' %}selected{% endif %}>
+                    dim_time &mdash; ({{ domain_schema.dim_time_title | default('Dim_Time') }})
+                </option>
+                <option value="dim_product" {% if selected_table == 'dim_product' %}selected{% endif %}>
+                    dim_product &mdash; ({{ domain_schema.dim_product_title | default('Dim_Product') }})
+                </option>
+                <option value="dim_customer" {% if selected_table == 'dim_customer' %}selected{% endif %}>
+                    dim_customer &mdash; ({{ domain_schema.dim_customer_title | default('Dim_Customer') }})
+                </option>
+                <option value="dim_region" {% if selected_table == 'dim_region' %}selected{% endif %}>
+                    dim_region &mdash; ({{ domain_schema.dim_region_title | default('Dim_Region') }})
+                </option>
+            </select>
+        </form>
+    </div>
+    <div class="card-body p-0">
+        {% if table_data %}
+        <div class="table-responsive">
+            <table class="table table-sm table-hover table-custom mb-0">
+                <thead>
+                    <tr>
+                        {% for col in table_data[0].keys() %}
+                        <th>{{ col }}</th>
+                        {% endfor %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for row in table_data %}
+                    <tr>
+                        {% for col in row.keys() %}
+                        <td>{{ row[col] }}</td>
+                        {% endfor %}
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="p-4 text-center text-muted">No records found in selected table.</div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

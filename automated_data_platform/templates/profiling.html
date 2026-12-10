@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+
+{% block title %}Automated Data Profiling - DWDM Platform{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12 d-flex justify-content-between align-items-center">
+        <div>
+            <h4 class="fw-bold">Dataset Profiling Report</h4>
+            <p class="text-muted mb-0">Structural inspection, schema classification, missing value detection, and statistical distribution.</p>
+        </div>
+        <div class="d-flex gap-2">
+            <a href="{{ url_for('etl_page') }}" class="btn btn-primary">
+                <i class="fa-solid fa-arrow-right me-1"></i> Proceed to Cleaning & ETL
+            </a>
+        </div>
+    </div>
+</div>
+
+{% if not profile %}
+<div class="alert alert-warning">
+    <i class="fa-solid fa-triangle-exclamation me-2"></i> No active dataset loaded yet. Please <a href="{{ url_for('upload_page') }}" class="alert-link">upload a dataset</a> or load the demo sample first.
+</div>
+{% else %}
+<!-- Summary Metric Badges -->
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">Total Records</div>
+            <div class="kpi-value text-primary">{{ profile.total_rows | default(0) }}</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">Total Columns</div>
+            <div class="kpi-value text-dark">{{ profile.total_cols | default(0) }}</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">Duplicate Rows</div>
+            <div class="kpi-value {% if profile.duplicate_rows > 0 %}text-danger{% else %}text-success{% endif %}">
+                {{ profile.duplicate_rows | default(0) }}
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">Data Types Identified</div>
+            <div class="kpi-value text-info" style="font-size: 1.25rem; margin-top: 10px;">
+                {{ profile.numerical_cols|length }} Num | {{ profile.categorical_cols|length }} Cat
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Detailed Column Profiling Table -->
+<div class="card-custom mb-4">
+    <div class="card-header">
+        <i class="fa-solid fa-table-columns me-2 text-primary"></i> Column Schema & Missing Values Analysis
+    </div>
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover table-custom mb-0 align-middle">
+                <thead>
+                    <tr>
+                        <th>Column Name</th>
+                        <th>Identified Type</th>
+                        <th>Unique Values</th>
+                        <th>Missing Count</th>
+                        <th>Missing %</th>
+                        <th>Distribution / Top Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for col in profile.column_details %}
+                    <tr>
+                        <td class="fw-bold">{{ col.name }}</td>
+                        <td>
+                            <span class="badge {% if col.type == 'Numerical' %}bg-primary{% elif col.type == 'DateTime' %}bg-info{% else %}bg-secondary{% endif %}">
+                                {{ col.type }}
+                            </span>
+                        </td>
+                        <td>{{ col.unique_values }}</td>
+                        <td>
+                            {% if col.missing > 0 %}
+                                <span class="badge bg-danger">{{ col.missing }}</span>
+                            {% else %}
+                                <span class="text-success"><i class="fa-solid fa-check"></i> 0</span>
+                            {% endif %}
+                        </td>
+                        <td>{{ col.missing_pct }}%</td>
+                        <td class="small">
+                            {% if col.type == 'Numerical' %}
+                                Min: {{ col.stats.min }} | Mean: {{ col.stats.mean }} | Max: {{ col.stats.max }}
+                            {% else %}
+                                Mode: <em>{{ col.stats.top_value }}</em>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Dataset Preview Table -->
+<div class="card-custom">
+    <div class="card-header">
+        <i class="fa-solid fa-table me-2 text-primary"></i> Raw Dataset Sample (First 10 Records)
+    </div>
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-sm table-striped table-custom mb-0">
+                <thead>
+                    <tr>
+                        {% for col in profile.columns %}
+                        <th>{{ col }}</th>
+                        {% endfor %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for row in profile.preview %}
+                    <tr>
+                        {% for col in profile.columns %}
+                        <td>{{ row[col] }}</td>
+                        {% endfor %}
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+
+{% block title %}System Overview - Automated DWDM Platform{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="p-4 bg-white rounded-3 border">
+            <h3 class="fw-bold text-dark">Automated Data Mining & Warehousing Platform</h3>
+            <p class="text-muted lead">
+                An intelligent end-to-end framework integrating automated Data Profiling, ETL Pipelines, Star-Schema Data Warehousing, OLAP Multidimensional Operations, and Machine Learning Mining Engines.
+            </p>
+            <div class="d-flex gap-2">
+                <a href="{{ url_for('upload_page') }}" class="btn btn-primary">
+                    <i class="fa-solid fa-upload me-2"></i> Ingest New Dataset
+                </a>
+                <a href="{{ url_for('dashboard_page') }}" class="btn btn-outline-secondary">
+                    <i class="fa-solid fa-gauge me-2"></i> View Warehouse Dashboard
+                </a>
+                <form action="{{ url_for('load_sample_data_route') }}" method="POST" class="d-inline">
+                    <button type="submit" class="btn btn-outline-primary">
+                        <i class="fa-solid fa-database me-2"></i> Load Demo Retail Dataset (5,200 rows)
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Architecture Pipeline Cards -->
+<div class="row g-4 mb-4">
+    <div class="col-md-3">
+        <div class="kpi-card text-center p-3">
+            <div class="kpi-icon bg-primary-subtle text-primary mx-auto mb-3">
+                <i class="fa-solid fa-file-import"></i>
+            </div>
+            <h6 class="fw-bold">1. Ingestion & Profiling</h6>
+            <p class="text-muted small">Upload CSV/Excel, validate formats, compute statistical distribution, detect missing & duplicate records.</p>
+            <a href="{{ url_for('upload_page') }}" class="btn btn-sm btn-outline-primary">Ingest Data</a>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="kpi-card text-center p-3">
+            <div class="kpi-icon bg-success-subtle text-success mx-auto mb-3">
+                <i class="fa-solid fa-broom"></i>
+            </div>
+            <h6 class="fw-bold">2. Cleaning & ETL</h6>
+            <p class="text-muted small">Impute missing entries, prune duplicates, apply feature scaling & categorical encoding before storage.</p>
+            <a href="{{ url_for('etl_page') }}" class="btn btn-sm btn-outline-success">Run ETL</a>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="kpi-card text-center p-3">
+            <div class="kpi-icon bg-warning-subtle text-warning mx-auto mb-3">
+                <i class="fa-solid fa-cubes"></i>
+            </div>
+            <h6 class="fw-bold">3. Warehouse & OLAP</h6>
+            <p class="text-muted small">Populate star-schema Fact & Dimension tables. Execute Roll-up, Drill-down, Slice, Dice, and Pivot.</p>
+            <a href="{{ url_for('olap_page') }}" class="btn btn-sm btn-outline-warning">Explore OLAP</a>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="kpi-card text-center p-3">
+            <div class="kpi-icon bg-danger-subtle text-danger mx-auto mb-3">
+                <i class="fa-solid fa-brain"></i>
+            </div>
+            <h6 class="fw-bold">4. Data Mining</h6>
+            <p class="text-muted small">Execute K-Means clustering, Decision Tree & Random Forest classification, and Apriori rule extraction.</p>
+            <a href="{{ url_for('mining_page') }}" class="btn btn-sm btn-outline-danger">Start Mining</a>
+        </div>
+    </div>
+</div>
+
+<!-- Architecture Diagram Card -->
+<div class="row">
+    <div class="col-12">
+        <div class="card-custom">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span><i class="fa-solid fa-diagram-project me-2 text-primary"></i> System Architecture & Pipeline Flow</span>
+                <span class="badge bg-secondary">End-to-End Capstone Design</span>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-custom align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Module</th>
+                                <th>Core Components & Algorithms</th>
+                                <th>Primary Inputs & Outputs</th>
+                                <th>Module Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-bold text-primary">Module 1: Ingestion & ETL</td>
+                                <td>File parsing (CSV/XLSX), Schema identification, Mean/Median/Mode Imputation, Duplicate removal, Label encoding, Standardization</td>
+                                <td>Raw files &rarr; Validated & Cleaned Pandas DataFrame</td>
+                                <td><span class="badge bg-success">Active & Operational</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold text-primary">Module 2: Data Warehouse</td>
+                                <td>Relational Star-Schema: Fact_Sales, Dim_Time, Dim_Product, Dim_Customer, Dim_Region with Foreign Key constraints</td>
+                                <td>Cleaned Data &rarr; Normalized Star-Schema SQLite DB</td>
+                                <td><span class="badge bg-success">Active & Operational</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold text-primary">Module 3: OLAP Engine</td>
+                                <td>SQL multidimensional aggregation: Roll-up (monthly/yearly), Drill-down (granular date), Slice (single dimension), Dice (multi-filter), Pivot matrix</td>
+                                <td>Fact table &rarr; Multidimensional analytical views</td>
+                                <td><span class="badge bg-success">Active & Operational</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold text-primary">Module 4: Data Mining</td>
+                                <td>K-Means (Elbow method & Silhouette Score), Decision Tree & Random Forest (Evaluation comparison & Confusion Matrix), Apriori (Support, Confidence, Lift)</td>
+                                <td>Features &rarr; Predictive models & Association rules</td>
+                                <td><span class="badge bg-success">Active & Operational</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold text-primary">Module 5: Analytics & Reports</td>
+                                <td>Plotly.js Interactive charts, KPI summary cards, dynamic filtering, CSV raw data export, PDF executive summary generation</td>
+                                <td>Warehouse aggregates &rarr; Interactive UI & Reports</td>
+                                <td><span class="badge bg-success">Active & Operational</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

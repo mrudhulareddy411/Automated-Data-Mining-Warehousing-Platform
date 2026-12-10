@@ -1,0 +1,181 @@
+{% extends "base.html" %}
+
+{% block title %}Classification Modeling - Decision Tree vs Random Forest{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12">
+        <h4 class="fw-bold">Predictive Classification & Model Benchmarking</h4>
+        <p class="text-muted">Train and rigorously compare <strong>Decision Tree</strong> vs. <strong>Random Forest</strong> models with real test-split performance metrics.</p>
+    </div>
+</div>
+
+<!-- Configuration Form -->
+<div class="card-custom mb-4">
+    <div class="card-header"><i class="fa-solid fa-gear me-2 text-primary"></i> Target Selection & Training Parameters</div>
+    <div class="card-body">
+        <form action="{{ url_for('run_classification_route') }}" method="POST" class="row g-3">
+            <div class="col-md-5">
+                <label class="form-label fw-bold">Select Target Column to Predict</label>
+                <select name="target_col" class="form-select" required>
+                    {% for t in candidate_targets %}
+                    <option value="{{ t.column }}" {% if t.column == selected_target %}selected{% endif %}>
+                        {{ t.column }} ({{ t.unique_classes }} unique classes)
+                    </option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label class="form-label fw-bold">Test Split Ratio</label>
+                <select name="test_size" class="form-select">
+                    <option value="0.2">20% Test, 80% Train</option>
+                    <option value="0.25" selected>25% Test, 75% Train</option>
+                    <option value="0.3">30% Test, 70% Train</option>
+                </select>
+            </div>
+            <div class="col-md-3 d-flex align-items-end">
+                <button type="submit" class="btn btn-success w-100 py-2">
+                    <i class="fa-solid fa-play me-1"></i> Train & Evaluate Models
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+{% if class_result %}
+<!-- Head-to-Head Comparison Card -->
+<div class="card-custom mb-4">
+    <div class="card-header bg-light d-flex justify-content-between align-items-center">
+        <span class="fw-bold"><i class="fa-solid fa-scale-balanced me-2 text-primary"></i> Head-to-Head Benchmark: Decision Tree vs Random Forest</span>
+        <span class="badge bg-primary">Target: {{ class_result.target_col }} (Train: {{ class_result.train_samples }}, Test: {{ class_result.test_samples }})</span>
+    </div>
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-bordered table-custom mb-0 text-center align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th class="text-start">Performance Metric</th>
+                        <th>Decision Tree</th>
+                        <th>Random Forest (Ensemble)</th>
+                        <th>Winner / Delta</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="fw-bold text-start">Accuracy</td>
+                        <td>{{ (class_result.decision_tree.accuracy * 100) | round(2) }}%</td>
+                        <td class="fw-bold text-success">{{ (class_result.random_forest.accuracy * 100) | round(2) }}%</td>
+                        <td>
+                            {% if class_result.random_forest.accuracy >= class_result.decision_tree.accuracy %}
+                            <span class="badge bg-success">+{{ ((class_result.random_forest.accuracy - class_result.decision_tree.accuracy)*100) | round(2) }}% RF</span>
+                            {% else %}
+                            <span class="badge bg-primary">+{{ ((class_result.decision_tree.accuracy - class_result.random_forest.accuracy)*100) | round(2) }}% DT</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-start">Precision (Weighted)</td>
+                        <td>{{ class_result.decision_tree.precision }}</td>
+                        <td class="fw-bold text-success">{{ class_result.random_forest.precision }}</td>
+                        <td><i class="fa-solid fa-check text-success"></i> High Precision</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-start">Recall (Weighted)</td>
+                        <td>{{ class_result.decision_tree.recall }}</td>
+                        <td class="fw-bold text-success">{{ class_result.random_forest.recall }}</td>
+                        <td><i class="fa-solid fa-check text-success"></i> Balanced Recall</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-start">F1-Score (Weighted)</td>
+                        <td>{{ class_result.decision_tree.f1_score }}</td>
+                        <td class="fw-bold text-success">{{ class_result.random_forest.f1_score }}</td>
+                        <td><span class="badge bg-success">Optimal Harmony</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Comparison Chart & Confusion Matrix -->
+<div class="row g-4 mb-4">
+    <div class="col-md-6">
+        <div class="card-custom h-100">
+            <div class="card-header"><i class="fa-solid fa-chart-column me-2 text-primary"></i> Benchmark Metrics Comparison</div>
+            <div class="card-body">
+                <div id="comparison-bar-chart" style="width: 100%; height: 320px;"></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card-custom h-100">
+            <div class="card-header"><i class="fa-solid fa-table-cells me-2 text-success"></i> Random Forest Confusion Matrix</div>
+            <div class="card-body">
+                <p class="small text-muted mb-2">Rows = True Classes, Columns = Predicted Classes: <strong>{{ class_result.classes | join(', ') }}</strong></p>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-sm text-center mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>True \ Pred</th>
+                                {% for c in class_result.classes %}
+                                <th>{{ c }}</th>
+                                {% endfor %}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for row in class_result.random_forest.confusion_matrix %}
+                            {% set outer_loop_index = loop.index0 %}
+                            <tr>
+                                <th class="table-light">{{ class_result.classes[outer_loop_index] }}</th>
+                                {% for val in row %}
+                                <td class="{% if loop.index0 == outer_loop_index %}bg-success-subtle fw-bold text-success{% endif %}">
+                                    {{ val }}
+                                </td>
+                                {% endfor %}
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+{% if class_result %}
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const metrics = {{ class_result.comparison.metric_names | tojson }};
+        const dtScores = {{ class_result.comparison.decision_tree | tojson }};
+        const rfScores = {{ class_result.comparison.random_forest | tojson }};
+
+        const trace1 = {
+            x: metrics,
+            y: dtScores,
+            name: 'Decision Tree',
+            type: 'bar',
+            marker: { color: '#3b82f6' }
+        };
+        const trace2 = {
+            x: metrics,
+            y: rfScores,
+            name: 'Random Forest',
+            type: 'bar',
+            marker: { color: '#10b981' }
+        };
+        const layout = {
+            barmode: 'group',
+            title: { text: 'Model Accuracy, Precision, Recall & F1-Score', font: { size: 13 } },
+            yaxis: { range: [0, 1.05] },
+            margin: { l: 40, r: 20, t: 40, b: 40 },
+            height: 320,
+            autosize: true
+        };
+        Plotly.newPlot('comparison-bar-chart', [trace1, trace2], layout, { responsive: true, displayModeBar: false });
+    });
+</script>
+{% endif %}
+{% endblock %}

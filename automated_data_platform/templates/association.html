@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+
+{% block title %}Association Rule Mining (Apriori) - DWDM Platform{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12">
+        <h4 class="fw-bold">Association Rule Mining (Apriori Algorithm)</h4>
+        <p class="text-muted">Extract cross-selling item dependencies, compute frequent itemsets, and generate affinity rules with <strong>Support, Confidence, and Lift</strong> metrics.</p>
+    </div>
+</div>
+
+<!-- Parameters Card -->
+<div class="card-custom mb-4">
+    <div class="card-header"><i class="fa-solid fa-sliders me-2 text-warning text-dark"></i> Apriori Threshold Parameters</div>
+    <div class="card-body">
+        <form action="{{ url_for('run_association_route') }}" method="POST" class="row g-3">
+            <div class="col-md-3">
+                <label class="form-label fw-bold">Min Support (0.001 - 0.5)</label>
+                <input type="number" step="0.005" min="0.001" max="0.5" name="min_support" class="form-control" value="{{ min_support | default(0.01) }}">
+            </div>
+            <div class="col-md-3">
+                <label class="form-label fw-bold">Min Confidence (0.05 - 1.0)</label>
+                <input type="number" step="0.05" min="0.05" max="1.0" name="min_confidence" class="form-control" value="{{ min_confidence | default(0.1) }}">
+            </div>
+            <div class="col-md-3">
+                <label class="form-label fw-bold">Min Lift Threshold</label>
+                <input type="number" step="0.1" min="0.5" max="10.0" name="min_lift" class="form-control" value="{{ min_lift | default(1.0) }}">
+            </div>
+            <div class="col-md-3 d-flex align-items-end">
+                <button type="submit" class="btn btn-warning text-dark w-100 py-2 fw-semibold">
+                    <i class="fa-solid fa-play me-1"></i> Mine Association Rules
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+{% if apriori_result %}
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">Transactions Processed</div>
+            <div class="kpi-value text-primary">{{ apriori_result.transaction_count }}</div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">Distinct Items</div>
+            <div class="kpi-value text-dark">{{ apriori_result.item_count }}</div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">Rules Generated</div>
+            <div class="kpi-value text-success">{{ apriori_result.total_rules }}</div>
+        </div>
+    </div>
+</div>
+
+<!-- Discovered Association Rules Table -->
+<div class="card-custom mb-4">
+    <div class="card-header bg-light d-flex justify-content-between align-items-center">
+        <span class="fw-bold"><i class="fa-solid fa-link me-2 text-warning"></i> Strongest Discovered Association Rules (Sorted by Lift)</span>
+        <span class="badge bg-secondary">Transaction: {{ apriori_result.transaction_col }}, Item: {{ apriori_result.item_col }}</span>
+    </div>
+    <div class="card-body p-0">
+        {% if apriori_result.rules %}
+        <div class="table-responsive">
+            <table class="table table-hover table-custom mb-0 align-middle">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Antecedent (If Bought)</th>
+                        <th>&rarr;</th>
+                        <th>Consequent (Also Bought)</th>
+                        <th>Support</th>
+                        <th>Confidence</th>
+                        <th>Lift</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for r in apriori_result.rules %}
+                    <tr>
+                        <td>{{ loop.index }}</td>
+                        <td class="fw-semibold text-primary">{{ r.antecedents }}</td>
+                        <td><i class="fa-solid fa-arrow-right text-muted"></i></td>
+                        <td class="fw-semibold text-success">{{ r.consequents }}</td>
+                        <td>{{ (r.support * 100) | round(2) }}%</td>
+                        <td>{{ (r.confidence * 100) | round(2) }}%</td>
+                        <td>
+                            <span class="badge {% if r.lift >= 2.0 %}bg-success{% elif r.lift >= 1.2 %}bg-primary{% else %}bg-secondary{% endif %}">
+                                {{ r.lift }}x
+                            </span>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="p-4 text-center text-muted">No rules satisfied the minimum support and confidence thresholds. Try lowering the support threshold.</div>
+        {% endif %}
+    </div>
+</div>
+{% endif %}
+{% endblock %}

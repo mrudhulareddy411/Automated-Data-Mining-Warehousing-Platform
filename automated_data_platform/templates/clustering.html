@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+
+{% block title %}K-Means Clustering Analysis - DWDM Platform{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12 d-flex justify-content-between align-items-center">
+        <div>
+            <h4 class="fw-bold">K-Means Customer & Transaction Clustering</h4>
+            <p class="text-muted mb-0">Feature scaling, Elbow Method evaluation, Silhouette Score calculation, and multidimensional cluster profiling.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Configuration Form Card -->
+<div class="card-custom mb-4">
+    <div class="card-header">
+        <i class="fa-solid fa-sliders me-2 text-primary"></i> Clustering Parameter Selection
+    </div>
+    <div class="card-body">
+        <form action="{{ url_for('run_clustering_route') }}" method="POST" class="row g-3">
+            <div class="col-md-4">
+                <label class="form-label fw-bold">Select Number of Clusters (k)</label>
+                <input type="number" name="n_clusters" class="form-control" value="{{ n_clusters | default(3) }}" min="2" max="8" required>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label fw-bold">Select Numerical Features (Hold Ctrl to select multiple)</label>
+                <select name="features" class="form-select" multiple size="3" required>
+                    {% for f in numeric_features %}
+                    <option value="{{ f }}" {% if f in selected_features or loop.index <= 3 %}selected{% endif %}>{{ f }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-2 d-flex align-items-end">
+                <button type="submit" class="btn btn-primary w-100 py-2">
+                    <i class="fa-solid fa-play me-1"></i> Execute Clustering
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+{% if cluster_result %}
+<!-- Metric Cards -->
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">Cluster Count (k)</div>
+            <div class="kpi-value text-primary">{{ cluster_result.n_clusters }}</div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">Silhouette Coefficient</div>
+            <div class="kpi-value {% if cluster_result.silhouette_score and cluster_result.silhouette_score > 0.4 %}text-success{% else %}text-info{% endif %}">
+                {{ cluster_result.silhouette_score if cluster_result.silhouette_score is not none else 'N/A' }}
+            </div>
+            <span class="text-muted small">Quality metric: -1.0 to +1.0</span>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="kpi-card text-center">
+            <div class="kpi-title">Features Analyzed</div>
+            <div class="kpi-value text-dark" style="font-size: 1.1rem; margin-top: 10px;">
+                {{ cluster_result.features_used | join(', ') }}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Interactive Plotly Visualizations -->
+<div class="row g-4 mb-4">
+    <div class="col-md-6">
+        <div class="card-custom">
+            <div class="card-header"><i class="fa-solid fa-chart-line me-2 text-primary"></i> Elbow Method Curve (Inertia vs. k)</div>
+            <div class="card-body">
+                <div id="elbow-chart" style="width: 100%; height: 320px;"></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card-custom">
+            <div class="card-header"><i class="fa-solid fa-circle-dot me-2 text-success"></i> 2D Cluster Space Scatter Plot</div>
+            <div class="card-body">
+                <div id="scatter-chart" style="width: 100%; height: 320px;"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Cluster Profiles Table -->
+<div class="card-custom">
+    <div class="card-header"><i class="fa-solid fa-users me-2 text-primary"></i> Segmented Cluster Summary & Profiles</div>
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover table-custom mb-0 align-middle">
+                <thead>
+                    <tr>
+                        <th>Cluster ID</th>
+                        <th>Member Count</th>
+                        <th>Share (%)</th>
+                        {% for f in cluster_result.features_used %}
+                        <th>Avg {{ f }}</th>
+                        {% endfor %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for p in cluster_result.cluster_profiles %}
+                    <tr>
+                        <td><span class="badge bg-primary">Cluster {{ p.cluster_id }}</span></td>
+                        <td class="fw-bold">{{ p.count }}</td>
+                        <td>{{ p.percentage }}%</td>
+                        {% for f in cluster_result.features_used %}
+                        <td>{{ p.means[f] }}</td>
+                        {% endfor %}
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+{% if cluster_result %}
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const elbowData = {{ cluster_result.elbow_data | tojson }};
+        renderElbowCurve('elbow-chart', elbowData);
+
+        const scatterPoints = {{ cluster_result.scatter_points | tojson }};
+        const centroids = {{ cluster_result.centroids | tojson }};
+        const xName = "{{ cluster_result.feature_names.x }}";
+        const yName = "{{ cluster_result.feature_names.y }}";
+        renderScatter2D('scatter-chart', scatterPoints, centroids, xName, yName, `Cluster Distribution (${xName} vs ${yName})`);
+    });
+</script>
+{% endif %}
+{% endblock %}

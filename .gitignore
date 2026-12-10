@@ -1,0 +1,26 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments & secrets
+.venv/
+venv/
+ENV/
+.env
+
+# Runtime data & generated database
+automated_data_platform/database/*.db
+automated_data_platform/database/*.sqlite*
+automated_data_platform/uploads/*
+automated_data_platform/processed/*
+!automated_data_platform/uploads/.gitkeep
+!automated_data_platform/processed/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,156 @@
+{% extends "base.html" %}
+
+{% block title %}Data Cleaning & ETL Pipeline - DWDM Platform{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12">
+        <h4 class="fw-bold">Data Cleaning & ETL Processing Pipeline</h4>
+        <p class="text-muted">Configure data cleaning rules, impute missing values, prune duplicate records, encode categoricals, and load into the Warehouse.</p>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <!-- ETL Configuration Form -->
+    <div class="col-md-5">
+        <div class="card-custom">
+            <div class="card-header">
+                <i class="fa-solid fa-gears me-2 text-primary"></i> ETL Pipeline Configuration
+            </div>
+            <div class="card-body">
+                <form action="{{ url_for('run_etl_route') }}" method="POST">
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Missing Value Handling Strategy</label>
+                        <select class="form-select" name="missing_strategy">
+                            <option value="mean" selected>Mean Imputation (Numerical) / Mode (Categorical)</option>
+                            <option value="median">Median Imputation (Numerical) / Mode (Categorical)</option>
+                            <option value="zero">Fill with Zero / Constant</option>
+                            <option value="drop">Drop Rows with Missing Values</option>
+                        </select>
+                    </div>
+
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input" type="checkbox" id="remove_dups" name="remove_dups" checked>
+                        <label class="form-check-label fw-semibold" for="remove_dups">Remove Duplicate Records</label>
+                    </div>
+
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input" type="checkbox" id="encode_cats" name="encode_cats">
+                        <label class="form-check-label fw-semibold" for="encode_cats">Perform Categorical Label Encoding</label>
+                    </div>
+
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input" type="checkbox" id="scale_numerics" name="scale_numerics">
+                        <label class="form-check-label fw-semibold" for="scale_numerics">Apply Numerical Feature Standardization</label>
+                    </div>
+
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input" type="checkbox" id="load_warehouse" name="load_warehouse" checked>
+                        <label class="form-check-label fw-semibold text-primary" for="load_warehouse">
+                            Auto-load processed data into Star-Schema Warehouse
+                        </label>
+                    </div>
+
+                    {% if columns %}
+                    <div class="border rounded p-3 mb-3 bg-light">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="fw-bold small text-dark"><i class="fa-solid fa-arrows-split-up-and-left me-1 text-primary"></i> Column Mapping (Optional)</span>
+                            <span class="badge bg-secondary-subtle text-secondary small">Auto-detected by default</span>
+                        </div>
+                        <p class="text-muted" style="font-size: 0.78rem;">If your uploaded dataset has custom names (e.g., patient, diagnosis, cost), verify or customize how columns map into the warehouse:</p>
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <label class="form-label" style="font-size: 0.75rem; margin-bottom: 2px;">Category / Dimension</label>
+                                <select name="map_category" class="form-select form-select-sm">
+                                    <option value="">Auto-Detect</option>
+                                    {% for c in columns %}
+                                    <option value="{{ c }}">{{ c }}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label" style="font-size: 0.75rem; margin-bottom: 2px;">Sales / Amount / Measure</label>
+                                <select name="map_sales" class="form-select form-select-sm">
+                                    <option value="">Auto-Detect</option>
+                                    {% for c in num_cols %}
+                                    <option value="{{ c }}">{{ c }}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    {% endif %}
+
+                    <button type="submit" class="btn btn-success w-100 py-2">
+                        <i class="fa-solid fa-play me-2"></i> Execute ETL Transformation
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ETL Processing Status & Log -->
+    <div class="col-md-7">
+        <div class="card-custom h-100">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span><i class="fa-solid fa-terminal me-2 text-dark"></i> ETL Execution Audit & Transformation Log</span>
+                {% if etl_result %}
+                    <span class="badge bg-success">Status: COMPLETED</span>
+                {% else %}
+                    <span class="badge bg-secondary">Status: PENDING</span>
+                {% endif %}
+            </div>
+            <div class="card-body">
+                {% if etl_result %}
+                    <div class="alert alert-success d-flex justify-content-between align-items-center py-2 mb-3">
+                        <span><i class="fa-solid fa-check-circle me-2"></i> Cleaned records: <strong>{{ etl_result.final_rows }}</strong> (Initial: {{ etl_result.initial_rows }})</span>
+                        <a href="{{ url_for('download_cleaned_dataset') }}" class="btn btn-sm btn-outline-success">
+                            <i class="fa-solid fa-download me-1"></i> Download Cleaned CSV
+                        </a>
+                    </div>
+                    <h6 class="fw-bold mb-2">Transformation Log:</h6>
+                    <ul class="list-group list-group-flush small border rounded">
+                        {% for item in etl_result.log %}
+                        <li class="list-group-item d-flex align-items-center">
+                            <i class="fa-solid fa-circle-check text-success me-2"></i> {{ item }}
+                        </li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p class="text-muted">Click <strong>"Execute ETL Transformation"</strong> to initiate data cleaning, imputation, transformation, and warehouse loading.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+{% if etl_result and etl_result.preview %}
+<div class="card-custom">
+    <div class="card-header">
+        <i class="fa-solid fa-table me-2 text-primary"></i> Processed & Cleaned Dataset Sample (First 10 Records)
+    </div>
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-sm table-striped table-custom mb-0">
+                <thead>
+                    <tr>
+                        {% for col in etl_result.columns %}
+                        <th>{{ col }}</th>
+                        {% endfor %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for row in etl_result.preview %}
+                    <tr>
+                        {% for col in etl_result.columns %}
+                        <td>{{ row[col] }}</td>
+                        {% endfor %}
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endif %}
+{% endblock %}

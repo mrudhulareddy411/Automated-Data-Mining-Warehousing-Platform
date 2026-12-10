@@ -1,0 +1,248 @@
+{% extends "base.html" %}
+
+{% block title %}Interactive Analytics Dashboard - DWDM Platform{% endblock %}
+
+{% block content %}
+<!-- Top Header & Filter Controls -->
+<div class="row mb-4">
+    <div class="col-12 d-flex justify-content-between align-items-center">
+        <div>
+            <h4 class="fw-bold">Enterprise Analytics & Warehouse Dashboard</h4>
+            <p class="text-muted mb-0">Live aggregated metrics and interactive visualizations queried directly from the Star-Schema Data Warehouse.</p>
+        </div>
+        <div class="d-flex gap-2">
+            <a href="{{ url_for('export_warehouse_csv') }}" class="btn btn-outline-primary btn-sm">
+                <i class="fa-solid fa-file-csv me-1"></i> Export Fact CSV
+            </a>
+            <a href="{{ url_for('download_pdf_report_route') }}" class="btn btn-danger btn-sm">
+                <i class="fa-solid fa-file-pdf me-1"></i> Export PDF Report
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Dynamic Filters Bar -->
+<div class="card-custom mb-4">
+    <div class="card-body py-3">
+        <form method="GET" action="{{ url_for('dashboard_page') }}" class="row g-2 align-items-center">
+            <div class="col-md-3">
+                <label class="form-label small fw-bold mb-1">Filter by Category</label>
+                <select name="f_cat" class="form-select form-select-sm" onchange="this.form.submit()">
+                    <option value="">All Categories</option>
+                    {% for cat in categories %}
+                    <option value="{{ cat }}" {% if selected_cat == cat %}selected{% endif %}>{{ cat }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label class="form-label small fw-bold mb-1">Filter by Region</label>
+                <select name="f_reg" class="form-select form-select-sm" onchange="this.form.submit()">
+                    <option value="">All Regions</option>
+                    {% for reg in regions %}
+                    <option value="{{ reg }}" {% if selected_reg == reg %}selected{% endif %}>{{ reg }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label class="form-label small fw-bold mb-1">Filter by Year</label>
+                <select name="f_yr" class="form-select form-select-sm" onchange="this.form.submit()">
+                    <option value="">All Years</option>
+                    {% for yr in years %}
+                    <option value="{{ yr }}" {% if selected_yr == yr|string %}selected{% endif %}>{{ yr }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-3 d-flex align-items-end">
+                <a href="{{ url_for('dashboard_page') }}" class="btn btn-sm btn-outline-secondary w-100">
+                    <i class="fa-solid fa-rotate-left me-1"></i> Reset Filters
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- 5 KPI Cards -->
+<div class="row g-3 mb-4">
+    <div class="col-md">
+        <div class="kpi-card">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="kpi-title">Total Sales Revenue</div>
+                    <div class="kpi-value text-primary">₹{{ "{:,.2f}".format(kpis.total_sales | default(0)) }}</div>
+                </div>
+                <div class="kpi-icon bg-primary-subtle text-primary">
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md">
+        <div class="kpi-card">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="kpi-title">Total Net Profit</div>
+                    <div class="kpi-value text-success">₹{{ "{:,.2f}".format(kpis.total_profit | default(0)) }}</div>
+                </div>
+                <div class="kpi-icon bg-success-subtle text-success">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md">
+        <div class="kpi-card">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="kpi-title">Total Orders</div>
+                    <div class="kpi-value text-dark">{{ "{:,}".format(kpis.total_orders | default(0)) }}</div>
+                </div>
+                <div class="kpi-icon bg-secondary-subtle text-dark">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md">
+        <div class="kpi-card">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="kpi-title">Total Customers</div>
+                    <div class="kpi-value text-info">{{ "{:,}".format(kpis.total_customers | default(0)) }}</div>
+                </div>
+                <div class="kpi-icon bg-info-subtle text-info">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md">
+        <div class="kpi-card">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="kpi-title">Avg Order Value (AOV)</div>
+                    <div class="kpi-value text-warning">₹{{ "{:,.2f}".format(kpis.avg_order_value | default(0)) }}</div>
+                </div>
+                <div class="kpi-icon bg-warning-subtle text-warning">
+                    <i class="fa-solid fa-receipt"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Interactive Chart Visualizations Grid -->
+<div class="row g-4 mb-4">
+    <!-- Sales by Category (Bar Chart) -->
+    <div class="col-md-6">
+        <div class="card-custom h-100">
+            <div class="card-header"><i class="fa-solid fa-chart-pie me-2 text-primary"></i> Sales by Product Category</div>
+            <div class="card-body">
+                <div id="chart-sales-category" style="width: 100%; height: 320px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Monthly Sales Trend (Line Chart) -->
+    <div class="col-md-6">
+        <div class="card-custom h-100">
+            <div class="card-header"><i class="fa-solid fa-chart-line me-2 text-success"></i> Monthly Sales & Profit Trend</div>
+            <div class="card-body">
+                <div id="chart-monthly-trend" style="width: 100%; height: 320px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profit by Region (Bar Chart) -->
+    <div class="col-md-6">
+        <div class="card-custom h-100">
+            <div class="card-header"><i class="fa-solid fa-map-location-dot me-2 text-warning"></i> Profit Distribution by Region</div>
+            <div class="card-body">
+                <div id="chart-profit-region" style="width: 100%; height: 320px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Customer Segment Share (Donut Chart) -->
+    <div class="col-md-6">
+        <div class="card-custom h-100">
+            <div class="card-header"><i class="fa-solid fa-user-tag me-2 text-info"></i> Customer Segmentation Breakdown</div>
+            <div class="card-body">
+                <div id="chart-customer-segment" style="width: 100%; height: 320px;"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Top-Selling Products Table -->
+<div class="card-custom">
+    <div class="card-header"><i class="fa-solid fa-trophy me-2 text-warning"></i> Top 10 Best-Selling Products</div>
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover table-custom mb-0 align-middle">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Product Name</th>
+                        <th>Category</th>
+                        <th>Subcategory</th>
+                        <th>Total Units Sold</th>
+                        <th>Total Revenue</th>
+                        <th>Total Profit</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for p in top_products %}
+                    <tr>
+                        <td class="fw-bold">#{{ loop.index }}</td>
+                        <td class="fw-semibold text-primary">{{ p.product_name }}</td>
+                        <td><span class="badge bg-light text-dark border">{{ p.category }}</span></td>
+                        <td>{{ p.subcategory }}</td>
+                        <td>{{ p.units_sold }}</td>
+                        <td class="fw-bold">₹{{ "{:,.2f}".format(p.revenue) }}</td>
+                        <td class="text-success fw-bold">₹{{ "{:,.2f}".format(p.profit) }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        // 1. Sales by Category
+        const catData = {{ charts.category_sales | tojson }};
+        renderBarChart('chart-sales-category', 
+            catData.map(d => d.category), 
+            catData.map(d => d.sales), 
+            'Revenue by Category', 'Category', 'Sales (₹)', '#2563eb'
+        );
+
+        // 2. Monthly Trend
+        const trendData = {{ charts.monthly_trend | tojson }};
+        renderLineChart('chart-monthly-trend',
+            trendData.map(d => d.period),
+            trendData.map(d => d.sales),
+            'Monthly Revenue Trajectory', 'Month', 'Sales (₹)', '#10b981'
+        );
+
+        // 3. Profit by Region
+        const regData = {{ charts.region_profit | tojson }};
+        renderBarChart('chart-profit-region',
+            regData.map(d => d.region),
+            regData.map(d => d.profit),
+            'Net Profit by Territory', 'Region', 'Profit (₹)', '#f59e0b'
+        );
+
+        // 4. Customer Segments
+        const segData = {{ charts.segment_share | tojson }};
+        renderPieChart('chart-customer-segment',
+            segData.map(d => d.segment),
+            segData.map(d => d.sales),
+            'Sales Volume by Customer Segment'
+        );
+    });
+</script>
+{% endblock %}
