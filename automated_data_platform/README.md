@@ -120,7 +120,7 @@ python -m unittest discover -s tests
 python app.py
 ```
 Open your browser and navigate to:
-**`http://localhost:5000`**
+**`http://localhost:5050`**
 
 ---
 
